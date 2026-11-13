@@ -1,0 +1,36 @@
+{
+  "experiment_id": "POSTW6_R7_LP_seed43_attempt01",
+  "phase": "POST_W6",
+  "status": "REGISTERED_FOR_MANUAL_EXECUTION_AFTER_PREFLIGHT_AND_SMOKE",
+  "authorization_basis": "TV3 user requested code and execution instructions under delegated experiment decisions; execution remains manual",
+  "tv2_independent_review": "PENDING",
+  "w6_attempts_added": 0,
+  "historical_policy": "R0-R6, R5 FAILED and historical ledgers remain unchanged",
+  "official_test_allowed": false,
+  "budget": {
+    "total_gpu_hours": 3,
+    "official_attempts": 1,
+    "smoke_max_seconds": 600
+  },
+  "budget_scope": "New post-W6 budget; counts smoke, feature extraction, training, full train/val epoch eval and reload; no new W6 allowance",
+  "comparison": "R7 versus R6 on the same expanded train and fixed validation, seed43. Strategy comparison with different head initialization, optimizer and augmentation; not a single-variable ablation.",
+  "selection": "Best image macro-F1; strict improvement; earliest epoch wins ties; stop after 5 epochs without improvement or 20 epochs.",
+  "metric_definition": "CE averaged within each parent over its crops, then over parents; image prediction uses mean crop probabilities; ties choose lowest class index.",
+  "initialization": "Frozen pretrained backbone from checksum-pinned R0; NEW Linear(384,8) head seeded43; no R6 checkpoint initialization.",
+  "limitations": [
+    "No guarantee of smoother loss, 88% accuracy or improvement over R6.",
+    "Validation has been used for multiple experiments; disclose cumulative selection and keep Official Test sealed.",
+    "No automatic promotion to demo model."
+  ],
+  "required_evidence": [
+    "source/config/runtime/data SHA binding",
+    "train-only smoke",
+    "per-epoch same-mode train/validation CE",
+    "best checkpoint",
+    "full train/val predictions",
+    "fresh-process exact reload",
+    "GPU usage",
+    "comparison to R6",
+    "artifact SHA-256"
+  ]
+}
