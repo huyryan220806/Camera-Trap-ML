@@ -1,0 +1,14 @@
+{
+  "schema": "TV3_HEAD_DROPOUT_V1",
+  "experiment_id": "R8_DROPOUT01_seed43_attempt01",
+  "reference": "TV1_R7_2026_11_15",
+  "reference_checkpoint_sha256": "8fcb6da373290a0a2da17ca8057bb7ad45792ddedb5ecc66760722d340c5de28",
+  "head_dropout": 0.1,
+  "completed_epochs": 11,
+  "scheduler_horizon_epochs": 20,
+  "stopping_policy": "fixed_11_completed_epochs_or_budget_or_error",
+  "campaign_cap_gpu_hours": 3.75,
+  "training_reserve_for_reload_seconds": 900,
+  "selection": "validation_image_macro_f1_then_earliest_epoch",
+  "test_allowed": false
+}
