@@ -1,0 +1,29 @@
+{
+  "status": "CODE_AND_CPU_CHECKS_READY_FOR_OPERATOR_REPLAY",
+  "tv2_local_commit_reported": "f170de6bf3f8af881097df394f1bb4b8a6c4a538",
+  "tv2_commit_pushed": false,
+  "provided_tv2_files_sha256": {
+    "EXPERIMENT_DECISION.md": "d419f3d6b1b5dfadf51d7d9b93eed5269f235334d2dca85c93c9dbd191478599",
+    "INTAKE_REVIEW.md": "453b7e4e517564f03d57f9529c6dc1432c43918c07c2176b608b8b1207391b9f",
+    "INTAKE_EVIDENCE.json": "734c4bb7f00d69f88e4de001b1cf9c7fb4e809a477db6c08aad2bfa4ec8ffe44"
+  },
+  "files_sha256": {
+    "scripts/replay_tv1_r7.py": "87ffba1c064bc741334f655104467772b9951bd7ffe7a0f69d79083d00c90299",
+    "src/training/replay_tv1_r7.py": "1fb1486de3fde809a8b449747f1d0368c31f7e604ecc70c974a0121eb28b416f",
+    "tests/test_replay_tv1_r7.py": "e42fae0bb59fec13f2f31655b568e742f0fe59a8f01928dfe1b82dbdd89ff513",
+    "docs/REPLAY_TV1_R7_20261115.md": "6a2da42be732eb6e3bc203f69f82349bdd96ea47126b9a73e4902322a622cbc2"
+  },
+  "cpu_tests_passed": 9,
+  "actual_checkpoint_cpu_strict_load": "PASS",
+  "actual_image_replay": "NOT_RUN",
+  "gpu_run": "NOT_RUN",
+  "tv2_independent_acceptance": "PENDING",
+  "training_performed": false,
+  "test_inference_performed": false,
+  "commit_push_performed": false,
+  "limitations": [
+    "Package pin is TV2 received SHA; publisher sidecar still unavailable.",
+    "CPU fixture metrics in test log are synthetic, not R7 results.",
+    "Different runtime measured status is not an acceptance decision."
+  ]
+}

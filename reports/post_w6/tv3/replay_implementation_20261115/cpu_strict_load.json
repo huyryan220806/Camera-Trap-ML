@@ -1,0 +1,22 @@
+{
+  "status": "CPU_STRICT_LOAD_AND_METADATA_PASS",
+  "checkpoint_sha256": "8fcb6da373290a0a2da17ca8057bb7ad45792ddedb5ecc66760722d340c5de28",
+  "epoch": 11,
+  "source_hashes_verified": true,
+  "counts": {
+    "train": {
+      "images": 4246,
+      "crops": 4729
+    },
+    "val": {
+      "images": 600,
+      "crops": 680
+    }
+  },
+  "checkpoint_format": "CAMERATRAP_POST_W6_V1",
+  "vendor_commit": "6876159a11b4df116f30f667f8c9888617df0751",
+  "model_state_sha256": "7db40fa03e5bce2e4bf88d74693f730dc155e701c7e8db9b9cacd04149a0221c",
+  "no_image_inference": true,
+  "no_training": true,
+  "not_independent_replay": true
+}

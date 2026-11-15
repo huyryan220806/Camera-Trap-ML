@@ -1,0 +1,10 @@
+{
+  "status": "INTAKE_CHECKSUM_VERIFIED",
+  "zip_sha256": "9781bfb8c86fd230b74b27acd6a8d2fcad5ea3261c641f43739ad7a1721546ca",
+  "payload_count": 120,
+  "checkpoint_sha256": "8fcb6da373290a0a2da17ca8057bb7ad45792ddedb5ecc66760722d340c5de28",
+  "publisher_sidecar_verified": false,
+  "reference": "TV2 supplied received-package SHA; sender sidecar unavailable",
+  "training_performed": false,
+  "test_inference_performed": false
+}
