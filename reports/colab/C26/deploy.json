@@ -1,0 +1,41 @@
+{
+  "selected_epoch": 1,
+  "select_history": [
+    {
+      "epoch": 1,
+      "training_objective": 0.1716698727711851,
+      "holdout_macro_f1": 0.9608347942668272,
+      "holdout_accuracy": 0.9619565217391305,
+      "holdout_ce": 0.11867857061476136
+    },
+    {
+      "epoch": 2,
+      "training_objective": 0.11764422149226654,
+      "holdout_macro_f1": 0.9589693781856472,
+      "holdout_accuracy": 0.9608695652173913,
+      "holdout_ce": 0.1169848851732627
+    },
+    {
+      "epoch": 3,
+      "training_objective": 0.11002905417103355,
+      "holdout_macro_f1": 0.9600438388835744,
+      "holdout_accuracy": 0.9608695652173913,
+      "holdout_ce": 0.1149594752193263
+    },
+    {
+      "epoch": 4,
+      "training_objective": 0.10333472482470016,
+      "holdout_macro_f1": 0.9595010314056849,
+      "holdout_accuracy": 0.9608695652173913,
+      "holdout_ce": 0.11433627761328148
+    }
+  ],
+  "refit_history": [
+    {
+      "epoch": 1,
+      "training_objective": 0.1504591017349169
+    }
+  ],
+  "adapter_sha256": "25f54e3bee204f4801e8f8eccaf4e19f6673621a448abbaea17f363b9d8ed33b",
+  "scores_sha256": "dfa17f78c12305af68a35ea4d0d86b2f8cd7e4e7264f8b6c04e841fc6b9ed65c"
+}
