@@ -35,6 +35,35 @@ def sha(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
+RELEASED = "outputs/speciesnet_colab_check/dussert_run01/mca_adapter.pt"
+STAGED = "outputs/c25/model/mca_adapter.pt"
+
+
+def adapter_path(root, expected=ADAPTER_SHA):
+    """The C25 copy of the session-03 adapter if staged, else the released file; SHA-256 checked."""
+    for rel in (STAGED, RELEASED):
+        path = Path(root) / rel
+        if path.is_file():
+            if sha(path) != expected:
+                raise ValueError(f"mca_adapter.pt SHA-256 mismatch: {path}")
+            return path
+    raise FileNotFoundError(f"No session-03 adapter at {STAGED} or {RELEASED} under {root}")
+
+
+def stage_adapter(root, expected=ADAPTER_SHA):
+    """Copy the verified released adapter to the C25 model folder used by predict_c25.py."""
+    import shutil
+    source = Path(root) / RELEASED
+    if sha(source) != expected:
+        raise ValueError("mca_adapter.pt SHA-256 mismatch")
+    target = Path(root) / STAGED
+    if not target.is_file() or sha(target) != expected:
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, target.with_suffix(".tmp"))
+        os.replace(target.with_suffix(".tmp"), target)
+    return target
+
+
 def extract_kit(zip_path, kit):
     if (kit / "rows.json").is_file() and (kit / ".complete").is_file():
         return
@@ -105,10 +134,7 @@ def main():
     print("validation features vs earlier replay:", feature_check, flush=True)
 
     # 2. Released adapter (fit on all 4,721 images): replay on validation and in-sample on train.
-    if sha(root / "outputs/speciesnet_colab_check/dussert_run01/mca_adapter.pt") != ADAPTER_SHA:
-        raise ValueError("mca_adapter.pt SHA-256 mismatch")
-    state = torch.load(root / "outputs/speciesnet_colab_check/dussert_run01/mca_adapter.pt",
-                       map_location="cpu", weights_only=True)
+    state = torch.load(stage_adapter(root), map_location="cpu", weights_only=True)
     released = mca.MultiCropAttention(head).to(device)
     released.block.load_state_dict(state["block"])
     train_all, val_all = mca.Sequences(train, x), mca.Sequences(val, vx)

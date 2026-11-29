@@ -245,9 +245,20 @@ def run_lock(args):
     print(json.dumps(lock, indent=1))
 
 
-def run_deploy(args):
-    if not (args.root / "outputs/c26/model/locked_config.json").is_file():
+def require_adopted(root):
+    """Deploy and evaluate only a C26 that the pre-registered train-only rule accepted."""
+    path = Path(root) / "outputs/c26/model/locked_config.json"
+    if not path.is_file():
         raise SystemExit("Run the lock phase first.")
+    lock = json.loads(path.read_bytes())
+    if lock.get("adopted") is not True:
+        raise SystemExit("The lock rejected C26 on camera-held train scores (adopted is not true); "
+                         "session 03 stays the model. Not deploying or evaluating C26.")
+    return lock
+
+
+def run_deploy(args):
+    require_adopted(args.root)
     torch, mca, kit, ctx, train, val, peers = load(args)
     device = "cuda"
     head, x, vx, px, pvx = features(args, torch, mca, kit, ctx, train, val, peers, device)
@@ -274,10 +285,10 @@ def run_deploy(args):
 
 
 def run_evaluate(args):
+    lock = require_adopted(args.root)
     import c25_fusion as f
     torch, mca, kit, ctx, train, val, peers = load(args)
     out = args.root / "outputs/c26/model"
-    lock = json.loads((out / "locked_config.json").read_bytes())
     if sha(args.root / "outputs/c26/oof/scores.npz") != lock["oof_scores_sha256"]:
         raise ValueError("OOF scores changed after locking")
     tm, vm = f.Images(train), f.Images(val)

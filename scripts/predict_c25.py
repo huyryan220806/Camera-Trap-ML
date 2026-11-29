@@ -93,7 +93,8 @@ def mca_scores(folder, rows, timing):
     srows = [dict(r, class_id=0, image_id="query", location="query", seq_id="query") for r in rows]
     x = mca.memory_bank(net, head, indices, folder, folder / "speciesnet", srows, 8, "cuda", 0)
     del net
-    state = torch.load(ROOT / "outputs/c25/model/mca_adapter.pt", map_location="cpu", weights_only=True)
+    from c25_mca_oof import adapter_path
+    state = torch.load(adapter_path(ROOT), map_location="cpu", weights_only=True)
     model = mca.MultiCropAttention(head).to("cuda")
     model.block.load_state_dict(state["block"])
     probs = mca.infer(model, mca.Sequences(srows, x), "cuda", 64)
@@ -112,7 +113,7 @@ def main():
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     from c25_fusion import require_runners
     require_runners(ROOT, ["scripts/predict_c24.py"] + ["scripts/dussert_mca_colab.py", "scripts/speciesnet_swg_colab.py", "outputs/speciesnet_colab_deps"] + ["outputs/c25/kit/class_map.json",
-                           "outputs/c25/model/locked_config.json", "outputs/c25/model/mca_adapter.pt"])
+                           "outputs/c25/model/locked_config.json"])
     sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "outputs/speciesnet_colab_deps")]
     import numpy as np
     from PIL import Image
