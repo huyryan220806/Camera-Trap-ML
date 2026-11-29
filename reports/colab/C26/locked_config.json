@@ -1,0 +1,42 @@
+{
+  "model": "C26",
+  "rule": "adopt C26 full only if camera-held train macro-F1 > nested 03 (pre-registered)",
+  "adopted": true,
+  "train_camera_held": {
+    "03 (C25 nested run)": {
+      "correct": 4528,
+      "accuracy": 0.9591188307561958,
+      "macro_f1": 0.9589654153479267,
+      "image_balanced_crop_ce": 0.12106260424757288
+    },
+    "C26 full": {
+      "correct": 4533,
+      "accuracy": 0.9601779284049989,
+      "macro_f1": 0.9600153292425635,
+      "image_balanced_crop_ce": 0.12089008836518993
+    },
+    "C26 peer_only": {
+      "correct": 4533,
+      "accuracy": 0.9601779284049989,
+      "macro_f1": 0.9600153292425635,
+      "image_balanced_crop_ce": 0.12190376858178921
+    },
+    "C26 sequence_only": {
+      "correct": 4531,
+      "accuracy": 0.9597542893454777,
+      "macro_f1": 0.9595557144783884,
+      "image_balanced_crop_ce": 0.12119579450714302
+    },
+    "C26 no_context": {
+      "correct": 4530,
+      "accuracy": 0.959542469815717,
+      "macro_f1": 0.9592741987796848,
+      "image_balanced_crop_ce": 0.12253564284758493
+    }
+  },
+  "deploy_rule": "03 protocol: epoch on train fold 0 (fit folds 1-4), refit on 4,721",
+  "oof_scores_sha256": "5388c4df528f2716493e656cb223010b74f988c2c6a721f01e883b0b98e2cb65",
+  "validation_opened": false,
+  "test_evaluated": false,
+  "code_sha256": "946a59401738549d6aed4c68576d281f71d2edaab06bc6678c24ce070eafd6b9"
+}

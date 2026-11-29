@@ -1,0 +1,322 @@
+{
+  "folds": [
+    {
+      "outer_fold": 0,
+      "inner_holdout": 1,
+      "selected_epoch": 3,
+      "select_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.17227123761200772,
+          "holdout_macro_f1": 0.954826569085603,
+          "holdout_accuracy": 0.9540816326530612,
+          "holdout_ce": 0.13655505991533756
+        },
+        {
+          "epoch": 2,
+          "training_objective": 0.11918766412823494,
+          "holdout_macro_f1": 0.959832993865594,
+          "holdout_accuracy": 0.9591836734693877,
+          "holdout_ce": 0.12542904179480618
+        },
+        {
+          "epoch": 3,
+          "training_objective": 0.10994001726144823,
+          "holdout_macro_f1": 0.9637239258660458,
+          "holdout_accuracy": 0.9630102040816326,
+          "holdout_ce": 0.1223118048300022
+        },
+        {
+          "epoch": 4,
+          "training_objective": 0.10310207505395248,
+          "holdout_macro_f1": 0.9637239258660458,
+          "holdout_accuracy": 0.9630102040816326,
+          "holdout_ce": 0.12171534013206599
+        },
+        {
+          "epoch": 5,
+          "training_objective": 0.09759202922540348,
+          "holdout_macro_f1": 0.9636133340234372,
+          "holdout_accuracy": 0.9630102040816326,
+          "holdout_ce": 0.12086805371024809
+        },
+        {
+          "epoch": 6,
+          "training_objective": 0.09253595615800422,
+          "holdout_macro_f1": 0.9636133340234372,
+          "holdout_accuracy": 0.9630102040816326,
+          "holdout_ce": 0.1196288858305601
+        }
+      ],
+      "refit_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.1716698727711851
+        },
+        {
+          "epoch": 2,
+          "training_objective": 0.11764422149226654
+        },
+        {
+          "epoch": 3,
+          "training_objective": 0.11002905417103355
+        }
+      ]
+    },
+    {
+      "outer_fold": 1,
+      "inner_holdout": 2,
+      "selected_epoch": 2,
+      "select_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.15546237173458327,
+          "holdout_macro_f1": 0.9488766483252781,
+          "holdout_accuracy": 0.948905109489051,
+          "holdout_ce": 0.16773116592525317
+        },
+        {
+          "epoch": 2,
+          "training_objective": 0.11019037400739476,
+          "holdout_macro_f1": 0.9526906778387279,
+          "holdout_accuracy": 0.954118873826903,
+          "holdout_ce": 0.14567753657590113
+        },
+        {
+          "epoch": 3,
+          "training_objective": 0.10371627977344315,
+          "holdout_macro_f1": 0.9473705673554327,
+          "holdout_accuracy": 0.948905109489051,
+          "holdout_ce": 0.14413478757692985
+        },
+        {
+          "epoch": 4,
+          "training_objective": 0.09834008520285181,
+          "holdout_macro_f1": 0.950967043786931,
+          "holdout_accuracy": 0.9520333680917622,
+          "holdout_ce": 0.1425465859979021
+        },
+        {
+          "epoch": 5,
+          "training_objective": 0.09308090944110826,
+          "holdout_macro_f1": 0.9518664311774478,
+          "holdout_accuracy": 0.9530761209593326,
+          "holdout_ce": 0.14119813740316678
+        }
+      ],
+      "refit_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.16159080060145442
+        },
+        {
+          "epoch": 2,
+          "training_objective": 0.11544110728363897
+        }
+      ]
+    },
+    {
+      "outer_fold": 2,
+      "inner_holdout": 3,
+      "selected_epoch": 6,
+      "select_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.15729609193065164,
+          "holdout_macro_f1": 0.9594772617345481,
+          "holdout_accuracy": 0.9574468085106383,
+          "holdout_ce": 0.1325576761456488
+        },
+        {
+          "epoch": 2,
+          "training_objective": 0.11224362775841813,
+          "holdout_macro_f1": 0.9612519146260737,
+          "holdout_accuracy": 0.9595744680851064,
+          "holdout_ce": 0.1211286302194553
+        },
+        {
+          "epoch": 3,
+          "training_objective": 0.10417258638088624,
+          "holdout_macro_f1": 0.96223323229216,
+          "holdout_accuracy": 0.9606382978723405,
+          "holdout_ce": 0.12005554350790554
+        },
+        {
+          "epoch": 4,
+          "training_objective": 0.09794829125779474,
+          "holdout_macro_f1": 0.9635608850373174,
+          "holdout_accuracy": 0.9617021276595744,
+          "holdout_ce": 0.11851827929900852
+        },
+        {
+          "epoch": 5,
+          "training_objective": 0.09246771205493864,
+          "holdout_macro_f1": 0.9613470261866863,
+          "holdout_accuracy": 0.9595744680851064,
+          "holdout_ce": 0.11819865416988924
+        },
+        {
+          "epoch": 6,
+          "training_objective": 0.08785858101915756,
+          "holdout_macro_f1": 0.9643100339278292,
+          "holdout_accuracy": 0.9627659574468085,
+          "holdout_ce": 0.11735731566146207
+        },
+        {
+          "epoch": 7,
+          "training_objective": 0.08331071392683845,
+          "holdout_macro_f1": 0.9634091166727237,
+          "holdout_accuracy": 0.9617021276595744,
+          "holdout_ce": 0.11709593404673965
+        },
+        {
+          "epoch": 8,
+          "training_objective": 0.07956256070600005,
+          "holdout_macro_f1": 0.9635381559422254,
+          "holdout_accuracy": 0.9617021276595744,
+          "holdout_ce": 0.11730177938137745
+        },
+        {
+          "epoch": 9,
+          "training_objective": 0.0752298478367141,
+          "holdout_macro_f1": 0.963615224199236,
+          "holdout_accuracy": 0.9617021276595744,
+          "holdout_ce": 0.11793165421868147
+        }
+      ],
+      "refit_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.14882148246952728
+        },
+        {
+          "epoch": 2,
+          "training_objective": 0.11054339927285989
+        },
+        {
+          "epoch": 3,
+          "training_objective": 0.103989093917472
+        },
+        {
+          "epoch": 4,
+          "training_objective": 0.09839352884551175
+        },
+        {
+          "epoch": 5,
+          "training_objective": 0.09340487290639182
+        },
+        {
+          "epoch": 6,
+          "training_objective": 0.08801542888734647
+        }
+      ]
+    },
+    {
+      "outer_fold": 3,
+      "inner_holdout": 4,
+      "selected_epoch": 1,
+      "select_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.1886486894780874,
+          "holdout_macro_f1": 0.9633794275643857,
+          "holdout_accuracy": 0.9660107334525939,
+          "holdout_ce": 0.1052792620605368
+        },
+        {
+          "epoch": 2,
+          "training_objective": 0.12321741219261648,
+          "holdout_macro_f1": 0.9565357552244043,
+          "holdout_accuracy": 0.9615384615384616,
+          "holdout_ce": 0.1087863956493842
+        },
+        {
+          "epoch": 3,
+          "training_objective": 0.11392216999370533,
+          "holdout_macro_f1": 0.9557021436246629,
+          "holdout_accuracy": 0.960644007155635,
+          "holdout_ce": 0.10959100244826728
+        },
+        {
+          "epoch": 4,
+          "training_objective": 0.10677354271099436,
+          "holdout_macro_f1": 0.9560362638221129,
+          "holdout_accuracy": 0.960644007155635,
+          "holdout_ce": 0.11020737567759457
+        }
+      ],
+      "refit_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.1638047825687936
+        }
+      ]
+    },
+    {
+      "outer_fold": 4,
+      "inner_holdout": 0,
+      "selected_epoch": 3,
+      "select_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.2000162354432688,
+          "holdout_macro_f1": 0.9615050710765939,
+          "holdout_accuracy": 0.9619565217391305,
+          "holdout_ce": 0.12157044087172027
+        },
+        {
+          "epoch": 2,
+          "training_objective": 0.12869602559530774,
+          "holdout_macro_f1": 0.9612624616117225,
+          "holdout_accuracy": 0.9619565217391305,
+          "holdout_ce": 0.11468011064862375
+        },
+        {
+          "epoch": 3,
+          "training_objective": 0.1174795120188073,
+          "holdout_macro_f1": 0.9628466350866058,
+          "holdout_accuracy": 0.9630434782608696,
+          "holdout_ce": 0.11368912115660457
+        },
+        {
+          "epoch": 4,
+          "training_objective": 0.10989129147865503,
+          "holdout_macro_f1": 0.961488373011444,
+          "holdout_accuracy": 0.9619565217391305,
+          "holdout_ce": 0.11329998459513596
+        },
+        {
+          "epoch": 5,
+          "training_objective": 0.10373157560492113,
+          "holdout_macro_f1": 0.9592092923373745,
+          "holdout_accuracy": 0.9597826086956521,
+          "holdout_ce": 0.11357054023063834
+        },
+        {
+          "epoch": 6,
+          "training_objective": 0.09801114756271015,
+          "holdout_macro_f1": 0.9594685398491034,
+          "holdout_accuracy": 0.9608695652173913,
+          "holdout_ce": 0.11387655877045132
+        }
+      ],
+      "refit_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.17346401708244516
+        },
+        {
+          "epoch": 2,
+          "training_objective": 0.1209741441402176
+        },
+        {
+          "epoch": 3,
+          "training_objective": 0.11254428589704664
+        }
+      ]
+    }
+  ],
+  "scores_sha256": "5388c4df528f2716493e656cb223010b74f988c2c6a721f01e883b0b98e2cb65",
+  "code_sha256": "946a59401738549d6aed4c68576d281f71d2edaab06bc6678c24ce070eafd6b9",
+  "test_evaluated": false
+}
