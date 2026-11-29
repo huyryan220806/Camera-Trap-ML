@@ -1,0 +1,110 @@
+{
+  "model": "C25",
+  "formula": "p_crop = (1-w) * C24core_sequence + w * MCA03_sequence; image = mean of crops",
+  "w": 0.75,
+  "seed": 43,
+  "folds": "frozen C22/C24 five camera groups (rows.json 'fold')",
+  "locked_config": {
+    "path": "outputs/c25/model/locked_config.json",
+    "sha256": "63e499cebdff21296b2ea6a8b16bdc549e64e81ce33e956f0401211f1aff574a",
+    "bytes": 9479
+  },
+  "google_inherited": {
+    "description": "Google SpeciesNet v4.0.3a always_crop: EfficientNetV2-M encoder và lớp phân loại; chỉ lấy lát 8 lớp SWG của lớp cuối, toàn bộ cố định",
+    "classifier": {
+      "path": "outputs/c25/kit/google/always_crop_99710272_22x8_v12_epoch_00148.pt",
+      "sha256": "d099632044e92a0446869e06e5eb282e24706d5266b4acf5b42f5f23e2b50ade",
+      "bytes": 224393837,
+      "note": "Kaggle google/speciesnet pyTorch v4.0.3a"
+    },
+    "taxonomy": {
+      "path": "outputs/c25/kit/google/always_crop_99710272_22x8_v12_epoch_00148.labels.20260609.txt",
+      "sha256": "e0c41415d9b29dfd6d2e2494205d1197d28595cc6f69cb129495f9827155547e",
+      "bytes": 255693
+    }
+  },
+  "team_learned": {
+    "mca_adapter": {
+      "path": "outputs/c25/model/mca_adapter.pt",
+      "sha256": "ea35ca2efc1f24ae4df5baf9da04184509d0d5e34226204a9454afef719ba82e",
+      "bytes": 78715389,
+      "note": "Khối Transformer 8 head (ý tưởng Dussert et al. 2026) học trên 4.721 ảnh train SWG, epoch 1; bản sao của outputs/speciesnet_colab_check/dussert_run01/mca_adapter.pt"
+    },
+    "c24_core_heads": {
+      "outputs/c24/kernel_2026/head.npz": {
+        "path": "outputs/c24/kernel_2026/head.npz",
+        "sha256": "2e21921877c494696af6ecc7d9c66ad4dc54c060f3f0ed779357b6e9e780f9a7"
+      },
+      "outputs/c24/kernel_2026/selection.json": {
+        "path": "outputs/c24/kernel_2026/selection.json",
+        "sha256": "8c793693c0ba948d9e03da40b570bfa97dc8b41c67065991444d7b674ad86d92"
+      },
+      "outputs/c23/benchmark/probe_0.npz": {
+        "path": "outputs/c23/benchmark/probe_0.npz",
+        "sha256": "ffc0713365577f5c11a3c71395b78023bd97f3817f723855c07a9022ccc15027"
+      },
+      "outputs/c24/bioclip25/probe.npz": {
+        "path": "outputs/c24/bioclip25/probe.npz",
+        "sha256": "b10cdac08c84d67b25617df415b156b44823756a4ada60e293b2f0b22dfbfd57"
+      },
+      "outputs/c24/dinov3/scores.npz": {
+        "path": "outputs/c24/dinov3/scores.npz",
+        "sha256": "b639acb3c2cd08061b095be562bbe72f2493cca46fc7c5da49e9718c45d3ae99"
+      }
+    },
+    "c24_core_pooling": {
+      "branches": [
+        "kernel",
+        "DINOv2",
+        "DINOv3",
+        "BioCLIP2.5"
+      ],
+      "coefficients": [
+        0.42899889097959926,
+        0.3441857034005881,
+        0.1533993469888831,
+        0.07341605863092959
+      ],
+      "source": "outputs/c24/fusion_full/head.json",
+      "sha256": "c8d1e2a2033d01b5b5e86764e3b63cf58f09eb58a145b5afb01489775b9aba9b"
+    },
+    "fusion_weight": {
+      "w": 0.75,
+      "selected_on": "train ngoài fold camera, trước validation"
+    }
+  },
+  "third_party_frozen_encoders_used_by_c24_core": [
+    "DINOv2-L/14 (Meta) outputs/c16/weights/model.safetensors",
+    "BioCLIP 2.5 Huge (Imageomics)",
+    "DINOv3-S/16 (Meta) outputs/c24/dinov3/model.safetensors"
+  ],
+  "not_included": "Nhánh C23 (25% của C24) bị bỏ vì không có điểm ngoài fold sạch (C16 chọn epoch bằng validation monitor)",
+  "outputs": {
+    "metrics": {
+      "path": "outputs/c25/model/metrics.json",
+      "sha256": "54f8a55ee23b6db362d61cd6a8466c50d2c62ef7501c447fa9088ae598894929",
+      "bytes": 39403
+    },
+    "validation_scores": {
+      "path": "outputs/c25/model/validation_scores.npz",
+      "sha256": "5c4ff609cef0d97ecd987d24b91ce0edf37c8c733e4608e3bbf3a3418ca74c8e",
+      "bytes": 561140
+    },
+    "train_scores": {
+      "path": "outputs/c25/model/train_scores.npz",
+      "sha256": "38f03998346810b378efb4ccf6b40436a5779d4adca52bc55458b7fd95775a14",
+      "bytes": 1727665
+    },
+    "validation_predictions": {
+      "path": "outputs/c25/model/validation_predictions.csv",
+      "sha256": "d1c2899de234ab6e5311142c151b6695a845ada0e88c2677dc58105a2b5dcbc7",
+      "bytes": 86646
+    },
+    "mca_oof_scores": {
+      "path": "outputs/c25/mca_oof/mca_scores.npz",
+      "sha256": "caea100beef02781d8758631280185cfd3cc1b1b84e6c9b528eca1ba97e35c2c",
+      "bytes": 857770
+    }
+  },
+  "test_evaluated": false
+}
