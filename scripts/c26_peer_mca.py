@@ -34,6 +34,9 @@ def sha(path):
 
 
 def env(root):
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from c25_fusion import require_runners
+    require_runners(root, ["scripts/dussert_mca_colab.py", "scripts/speciesnet_swg_colab.py", "outputs/speciesnet_colab_deps"] + ["outputs/c24/context", "outputs/c25/kit/rows.json"])
     sys.path[:0] = [str(root / "scripts"), str(root / "outputs/speciesnet_colab_deps"),
                     str(Path(__file__).resolve().parent)]
     import torch

@@ -52,6 +52,8 @@ def main():
         e = [r["epoch"] for r in h]
         ax[0].plot(e, [r["training_objective"] for r in h], color=BLUE, alpha=.35 + .13 * rec["outer_fold"], marker="o", ms=3)
         ax[1].plot(e, [100 * r["holdout_macro_f1"] for r in h], color=ORANGE, alpha=.35 + .13 * rec["outer_fold"], marker="o", ms=3)
+        sel = h[rec["selected_epoch"] - 1]
+        ax[1].plot(rec["selected_epoch"], 100 * sel["holdout_macro_f1"], "o", ms=8, mfc="none", mec=MUTED, mew=1.2)
         ax[1].annotate(f"fold {rec['outer_fold']}→{rec['selected_epoch']}", (e[-1], 100 * h[-1]["holdout_macro_f1"]),
                        xytext=(4, 0), textcoords="offset points", fontsize=7, color=MUTED, va="center")
     ax[0].set_title("CE huấn luyện (train của fold)", fontsize=10, loc="left")

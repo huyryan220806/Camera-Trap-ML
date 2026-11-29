@@ -27,6 +27,7 @@ def main():
         ax[0].plot(e, [r["training_objective"] for r in h], **style)
         style["color"] = ORANGE if not deploy else "#0b0b0b"
         ax[1].plot(e, [100 * r["holdout_macro_f1"] for r in h], **style)
+        ax[1].plot(best, 100 * h[best - 1]["holdout_macro_f1"], "o", ms=8, mfc="none", mec=MUTED, mew=1.2)
         ax[1].annotate(f"{name}→{best}", (e[-1], 100 * h[-1]["holdout_macro_f1"]), xytext=(4, -9 if deploy else 0),
                        textcoords="offset points", fontsize=7, color=MUTED, va="center")
     ax[0].set_title("CE huấn luyện trên camera train", fontsize=10, loc="left")

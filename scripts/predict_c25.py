@@ -109,6 +109,10 @@ def main():
     p.add_argument("--root", type=Path, default=ROOT, help="Project root with outputs/ (default: repo root)")
     a = p.parse_args()
     ROOT = a.root.resolve()
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from c25_fusion import require_runners
+    require_runners(ROOT, ["scripts/predict_c24.py"] + ["scripts/dussert_mca_colab.py", "scripts/speciesnet_swg_colab.py", "outputs/speciesnet_colab_deps"] + ["outputs/c25/kit/class_map.json",
+                           "outputs/c25/model/locked_config.json", "outputs/c25/model/mca_adapter.pt"])
     sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "outputs/speciesnet_colab_deps")]
     import numpy as np
     from PIL import Image
@@ -127,8 +131,11 @@ def main():
         core = core_scores(folder, rows, timing)
         mca = mca_scores(folder, rows, timing)
     timing["total s (incl. model loading)"] = time.perf_counter() - start
-    scores = (1 - w) * core + w * mca
     cmap = json.loads((p24.OUT / "fusion_full/head.json").read_bytes())["class_map"]
+    if cmap != json.loads((ROOT / "outputs/c25/kit/class_map.json").read_bytes()):
+        raise ValueError("C24 and SpeciesNet kit class orders differ; refusing to mix their scores")
+    assert core.shape == mca.shape == (len(a.box), 8)
+    scores = (1 - w) * core + w * mca
 
     def top(v):
         return [dict(species=cmap[str(i)], score=round(float(v[i]), 4)) for i in np.argsort(-v)[:3]]

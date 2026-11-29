@@ -103,12 +103,22 @@ class Images:
                     p_delta_macro_f1_le_0=float((d[:, 1] <= 0).mean()), delta_accuracy=float(point[0, 0]))
 
 
+def require_runners(root, names):
+    """These experiments import team runners that live in the CameraTrapML working copy, not in git."""
+    missing = [n for n in names if not (root / n).exists()]
+    if missing:
+        raise SystemExit("Missing team runners/inputs under --root " + str(root) + ": " + ", ".join(missing)
+                         + ". Run from (or pass --root to) the CameraTrapML working copy, e.g. --root D:/VLU/261/ML/CameraTrapML.")
+
+
 def mix(a, b, w):
     return (1 - w) * a + w * b
 
 
 def load_c24(root):
     """C24 core branches: camera-held (oof), deployed in-sample (train) and validation scores."""
+    require_runners(root, ["scripts/c24_fusion.py", "scripts/c24_kernel.py", "scripts/c19_balanced.py",
+                           "scripts/c22_deer.py", "outputs/c24/fusion_full/head.json"])
     sys.path.insert(0, str(root / "scripts"))
     import c24_fusion as c24
     from c24_kernel import OUT, cohort

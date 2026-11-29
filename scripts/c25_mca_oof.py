@@ -61,6 +61,8 @@ def main():
     a = p.parse_args()
     root = a.root.resolve()
     out = (a.out or root / "outputs/c25/mca_oof").resolve()
+    from c25_fusion import require_runners
+    require_runners(root, ["scripts/dussert_mca_colab.py", "scripts/speciesnet_swg_colab.py", "outputs/speciesnet_colab_deps"] + ["outputs/handoffs/2026-11-29/SpeciesNet_SWG_Colab/SWG_SpeciesNet_v1.zip"])
     sys.path[:0] = [str(root / "scripts"), str(root / "outputs/speciesnet_colab_deps")]
     import torch
     import dussert_mca_colab as mca
