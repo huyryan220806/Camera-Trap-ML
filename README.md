@@ -36,23 +36,35 @@ web demo, chuỗi mô hình C24 → C26 và báo cáo kết quả cuối.
 Toàn bộ báo cáo kiểm định từng tuần, tài liệu tiến độ, notebook và log cũ được giữ
 nguyên ở tag [`archive/pre-cleanup-2026-11-30`](https://github.com/huyryan220806/Camera-Trap-ML/tree/archive/pre-cleanup-2026-11-30).
 
-## Kết quả (600 ảnh validation, 8 loài × 75 ảnh)
+## Kết quả (8 loài × 75 ảnh; validation 600 ảnh, test 600 ảnh)
 
-| Mô hình | Đúng / 600 | Macro-F1 | Nguồn |
-| --- | ---: | ---: | --- |
-| B1 · ResNet18 toàn ảnh | – | 56,25% | [TV2_W3](reports/tv2/TV2_W3.md) |
-| B2 · ResNet18 trên crop | – | 74,55% | [B2](reports/tv4_w3_continuation/REPORT.md) · Test 72,63% ([TV2_W4](reports/tv2/TV2_W4_TEST_EVALUATION.md)) |
-| DINOv3 W6 R6, seed 43 | 519 | 86,42% | [R6](reports/tv2/TV2_W6_R6_INDEPENDENT_MODEL_REPLAY_2026-11-10.md) |
-| C24 · gộp chuỗi | 560 | 93,27% | [C24](reports/colab/C24/KET_QUA.md) |
-| 01 · SpeciesNet gốc, gộp chuỗi | 562 | 93,66% | [SpeciesNet](reports/colab/SpeciesNet/) |
-| 02 · SpeciesNet tinh chỉnh, gộp chuỗi | 576 | 96,01% | [SpeciesNet](reports/colab/SpeciesNet/) |
-| 03 · SpeciesNet + adapter MCA | 582 | 97,00% | [Bàn giao benchmark](docs/handoffs/2026-11-29/BENCHMARK_VA_BAN_GIAO_CLAUDE_CODE.md) |
-| C25 · 0,25·C24 + 0,75·03 | 582 | 97,00% | [C25](reports/colab/C25/KET_QUA.md) |
-| **C26 · 03 + token khung lân cận** | **583** | **97,16%** | [C26](reports/colab/C26/KET_QUA.md) |
+Test được chấm **một lần** sau khi khóa giao thức ([kết quả test](reports/benchmark_test/KET_QUA.md)).
+Cột test là số chính thức; validation đã được dùng qua nhiều vòng phát triển.
 
-Các số đo bộ phân loại với box ground truth. Tập test vẫn đóng cho chuỗi C24–C26.
-C26 hơn 03 một ảnh; KTC 95% của ΔMacro-F1 là [0,00; +0,58] điểm %, nên chỉ là
-mức tăng quan sát được trên validation.
+| Mô hình | Val: đúng / 600 | Val Macro-F1 | **Test: đúng / 600** | **Test Macro-F1** | Nguồn |
+| --- | ---: | ---: | ---: | ---: | --- |
+| B1 · ResNet18 toàn ảnh | – | 56,25% | – | – | [TV2_W3](reports/tv2/TV2_W3.md) |
+| B2 · ResNet18 trên crop | – | 74,55% | – | 72,63% | [B2](reports/tv4_w3_continuation/REPORT.md) · [TV2_W4](reports/tv2/TV2_W4_TEST_EVALUATION.md) |
+| DINOv3 W6 R6, seed 43 | 519 | 86,42% | – | – | [R6](reports/tv2/TV2_W6_R6_INDEPENDENT_MODEL_REPLAY_2026-11-10.md) |
+| C24 · gộp chuỗi (mô hình nhóm) | 560 | 93,27% | 563 | 93,85% | [C24](reports/colab/C24/KET_QUA.md) |
+| 01 · SpeciesNet gốc, gộp chuỗi | 562 | 93,66% | 569 | 94,87% | [SpeciesNet](reports/colab/SpeciesNet/) |
+| 02 · SpeciesNet tinh chỉnh, gộp chuỗi | 576 | 96,01% | 568 | 94,70% | [SpeciesNet](reports/colab/SpeciesNet/) |
+| 03 · SpeciesNet + adapter MCA | 582 | 97,00% | 579 | 96,50% | [Bàn giao benchmark](docs/handoffs/2026-11-29/BENCHMARK_VA_BAN_GIAO_CLAUDE_CODE.md) |
+| C25 · 0,25·lõi C24 + 0,75·03 | 582 | 97,00% | **581** | **96,83%** | [C25](reports/colab/C25/KET_QUA.md) |
+| C26 · 03 + token khung lân cận | **583** | **97,16%** | 579 | 96,50% | [C26](reports/colab/C26/KET_QUA.md) |
+
+Các số đo bộ phân loại với box ground truth, chưa phải đánh giá đầu–cuối có detector.
+KTC 95% lấy từ bootstrap ghép cặp theo địa điểm (4.000 lần, seed 43).
+
+- **Kết luận vững:** 03 tốt hơn C24 và 02 trên cả validation lẫn test. Trên test, KTC 95% của
+  ΔMacro-F1 là [−5,18; −0,82] điểm % cho C24 trừ 03, và [+0,38; +4,26] cho 03 trừ 02.
+- **C26**, mô hình được chọn từ validation, cho nhãn giống hệt 03 trên cả 600 ảnh test.
+  Mức tăng 1 ảnh trên validation là dao động.
+- **C25** hơn 03 hai ảnh trên test, không sai thêm ảnh nào, nhưng KTC [−0,03; +0,88] còn chạm 0.
+  Chỉ ghi nhận là mức tăng quan sát được, không dùng để đổi mô hình chính.
+- **02** hơn 01 trên validation nhưng không hơn trên test (568 so với 569).
+- Tập test từng được mở ở tuần 4 để chấm B2, nhưng không dùng để chọn mô hình nào trong chuỗi
+  C24–C26. Sau lần chấm này, test không còn độc lập cho thử nghiệm mới.
 
 ## Cấu trúc
 
@@ -63,7 +75,7 @@ scripts/             Lệnh chạy: dữ liệu, train/eval B1/B2/DINO, demo, ch
 configs/ contracts/  Cấu hình đã khóa và JSON Schema
 data/                Manifest/split đã khóa (ảnh tải về data/images/, không có trong Git)
 experiments/         Cấu hình và registry thí nghiệm W6
-reports/             Kết quả cuối: reports/colab/ (C01–C26, SpeciesNet) và bằng chứng mà mã đọc lại
+reports/             Kết quả cuối: reports/colab/ (C01–C26, SpeciesNet), reports/benchmark_test/ (test chấm một lần)
 tests/               Kiểm thử tự động
 outputs/             Trọng số, cache, log cục bộ (không đưa lên Git)
 ```
@@ -108,6 +120,10 @@ Kiểm lại bảng benchmark từ các tệp điểm đã lưu (cần `outputs/
 cho C24; 01–03 nằm trong `reports/colab/SpeciesNet/`): xem đoạn mã ở mục 3 của
 [bàn giao benchmark](docs/handoffs/2026-11-29/BENCHMARK_VA_BAN_GIAO_CLAUDE_CODE.md).
 Kỳ vọng 560 / 562 / 576 / 582; `reports/colab/C26/validation_predictions.csv` cho 03 = 582, C26 = 583.
+
+Kết quả test của 6 mô hình nằm ở `reports/benchmark_test/` (`test_metrics.json`, `test_predictions.csv`).
+Script `scripts/benchmark_test.py` ghi lại toàn bộ quy trình (prepare → features → check → lock → score).
+Bước `score` từ chối chạy lại khi đã có kết quả.
 
 ## Chạy lại C25 / C26
 
