@@ -12,11 +12,11 @@ Nhận dạng 8 loài từ dữ liệu [SWG](https://lila.science/datasets/swg-c
   | --- | --- |
   | Nguyễn Đình Huy | 2474802010140 |
   | Huỳnh Hữu Phúc | 2474802010314 |
-  | Huỳnh Hữu Phúc | 2474802010313 |
+  | Đỗ Hoàng Phúc | 2474802010313 |
   | Lê Quyết Tiến | 2474802010386 |
 
 - **Môn:** Học Máy Và Ứng Dụng
-- **LHP:** 261_71ITAI41203_0101
+- **LHP:** 261_71ITAI41203_01
 - **GVHD:** ThS. Nguyễn Thái Anh ([GitHub](https://github.com/AnhNguyenVLU))
 
 ## Công cụ và thư viện
