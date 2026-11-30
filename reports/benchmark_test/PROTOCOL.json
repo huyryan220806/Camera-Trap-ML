@@ -1,0 +1,130 @@
+{
+  "split": "comparison_v1 test (data/processed/comparison_v1/b2/test.jsonl)",
+  "prepare": {
+    "split": "test",
+    "crops": 680,
+    "images": 600,
+    "locations": 98,
+    "rows_sha256": "7aa24729cae5ac80cd16c0b5fc5862418e38b437d2346e60cd7dafb87c2bb3d2",
+    "source": "data/processed/comparison_v1/b2/test.jsonl",
+    "source_sha256": "2504cb38c946eba8a2e19cbcbe26f38973023a7bc4db32089a801ebde7bc9bbb",
+    "neighbours": {
+      "images_with_neighbour": 502,
+      "distinct_frames": 431,
+      "crops_with_neighbour": 568,
+      "peer_crops_sha256": "a2cfebe8866c24f09e9ab58c147045c430d211a13a7f4869594a22add5439b85"
+    }
+  },
+  "exposure": "Opened once before (week 4) for B2 ResNet18; not used to build or select any model scored here.",
+  "models": {
+    "01": "Google SpeciesNet v4.0.3a, 8-class slice, C24 sequence rule",
+    "02": "swg8_adapter.pt (block7, top_conv, 8-class head fine-tuned on SWG train), C24 sequence rule",
+    "03": "SpeciesNet + MCA adapter, attention over the (location, seq_id) group",
+    "C24": "C24 full (75 % core + 25 % C23), C24 sequence rule, no nearby frame",
+    "C25": "0.25 * C24 core (sequence rule) + 0.75 * 03, w locked on train",
+    "C26": "SpeciesNet + C26 MCA adapter with nearby-frame tokens; images without a frame use the sequence only"
+  },
+  "metrics": "image-level accuracy and macro-F1 (mean crop probabilities per image); CE per crop averaged per image",
+  "bootstrap": {
+    "unit": "test location",
+    "draws": 4000,
+    "seed": 43
+  },
+  "contrasts": [
+    "C26 vs 03",
+    "C24 vs 03",
+    "C25 vs 03",
+    "03 vs 02",
+    "02 vs 01",
+    "C26 vs C24",
+    "C24 vs 01"
+  ],
+  "primary": "C26 vs 03 (best validation model vs strongest baseline); C24 vs 03 for the team's own design",
+  "rule": "Every model and contrast is reported; no model, threshold or weight is changed after test scoring.",
+  "checkpoints": {
+    "outputs/c25/kit/google/always_crop_99710272_22x8_v12_epoch_00148.pt": "d099632044e92a0446869e06e5eb282e24706d5266b4acf5b42f5f23e2b50ade",
+    "outputs/speciesnet_colab_check/finetune_run01/swg8_adapter.pt": "71cc917b1801ee8ead8e07135401dc8ea8f98b26d11b65d4cf41a65b22cd0dcf",
+    "outputs/c25/model/mca_adapter.pt": "ea35ca2efc1f24ae4df5baf9da04184509d0d5e34226204a9454afef719ba82e",
+    "outputs/c26/model/c26_adapter.pt": "25f54e3bee204f4801e8f8eccaf4e19f6673621a448abbaea17f363b9d8ed33b",
+    "outputs/c25/model/locked_config.json": "63e499cebdff21296b2ea6a8b16bdc549e64e81ce33e956f0401211f1aff574a",
+    "outputs/c26/model/locked_config.json": "e0cad97402e6a69fede4965d2186b02ccaaafe518817a0e051fef6855a113c36",
+    "outputs/c24/fusion_full/head.json": "c8d1e2a2033d01b5b5e86764e3b63cf58f09eb58a145b5afb01489775b9aba9b",
+    "outputs/c24/kernel_2026/head.npz": "2e21921877c494696af6ecc7d9c66ad4dc54c060f3f0ed779357b6e9e780f9a7",
+    "outputs/c23/head.npz": "794fb45145da89d7700c25e341b0e3a77c9c21b50b75da69fbb79fc28410ea94",
+    "outputs/c23/benchmark/probe_0.npz": "ffc0713365577f5c11a3c71395b78023bd97f3817f723855c07a9022ccc15027",
+    "outputs/c24/dinov3/scores.npz": "b639acb3c2cd08061b095be562bbe72f2493cca46fc7c5da49e9718c45d3ae99",
+    "outputs/c24/bioclip25/probe.npz": "b10cdac08c84d67b25617df415b156b44823756a4ada60e293b2f0b22dfbfd57",
+    "outputs/c16/fit/C16_43/head.npz": "8657a9b7b8c6a49696a88d756bee66ce72f43defe47016bf6c3a471581c35181",
+    "outputs/c22/expanded/head.npz": "9e6154e8d957d839c9af2f932c063770744b4c1323d00498f4b6261a2887a70a"
+  },
+  "code_sha256": "a06c17f32e9574ceb427776471afd8bf6ebac00ed5a315b3ce2f38d9218d2a7a",
+  "validation_replay": {
+    "01": {
+      "correct": 562,
+      "macro_f1": 0.9366369835427463,
+      "ce": 0.22994868523391762,
+      "expected": 562
+    },
+    "02": {
+      "correct": 576,
+      "macro_f1": 0.9600510739665217,
+      "ce": 0.24207023031963676,
+      "expected": 576
+    },
+    "03": {
+      "correct": 582,
+      "macro_f1": 0.9699662996756747,
+      "ce": 0.14663540543969708,
+      "expected": 582,
+      "same_top1_as_saved": 600,
+      "changed_images": [],
+      "changes_only_between_wrong_labels": true,
+      "max_abs_crop_diff": 0.0015197396278381348
+    },
+    "C24": {
+      "correct": 560,
+      "macro_f1": 0.9326175792423945,
+      "ce": 0.24991848944348363,
+      "expected": 560,
+      "same_top1_as_saved": 599,
+      "changed_images": [
+        {
+          "image_id": "c8233778-8c29-11eb-91cb-000d3a74c7de",
+          "truth": 0,
+          "saved": 2,
+          "replay": 3
+        }
+      ],
+      "changes_only_between_wrong_labels": true,
+      "max_abs_crop_diff": 0.0029634334846921906
+    },
+    "C25": {
+      "correct": 582,
+      "macro_f1": 0.9699567215067284,
+      "ce": 0.14421587764937152,
+      "expected": 582,
+      "same_top1_as_saved": 600,
+      "changed_images": [],
+      "changes_only_between_wrong_labels": true,
+      "max_abs_crop_diff": 0.001267426690525042
+    },
+    "C26": {
+      "correct": 583,
+      "macro_f1": 0.9716321424819016,
+      "ce": 0.1468253746586037,
+      "expected": 583,
+      "same_top1_as_saved": 600,
+      "changed_images": [],
+      "changes_only_between_wrong_labels": true,
+      "max_abs_crop_diff": 0.0015241801738739014
+    },
+    "C24 core": {
+      "correct": 561,
+      "macro_f1": 0.9343585737270348,
+      "ce": 0.2449361462891332,
+      "expected": null
+    },
+    "passed": true
+  },
+  "created": "2026-11-30T23:29:02+07:00"
+}
