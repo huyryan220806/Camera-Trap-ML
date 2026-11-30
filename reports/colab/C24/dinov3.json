@@ -1,0 +1,66 @@
+{
+  "model": "vit_small_patch16_dinov3.lvd1689m",
+  "revision": "3bf4720a82ec2066db88137180ff1f83a675cef0",
+  "weight_sha256": "2a1ec16ae28ffa07bc0ead0241ee7df9fc26451fe6f9f839b7b3afa0a906b040",
+  "script_sha256": "36a135e7dc466d80e229f0912b3d9cd4f48961810695bda61caaa8f2758adc61",
+  "timm": "1.0.26",
+  "torch": "2.6.0+cu124",
+  "device": "cuda",
+  "train_rows": "f896f649bb96c742bfadc8836756e9490532cc19c5ba1c0f6aaf3b5fcb3f6ce5",
+  "supplement": "fe79eef9a20b465d359e232da65fc170bc61b05a78bec9ecf427980d06eae554",
+  "model_source": "https://huggingface.co/timm/vit_small_patch16_dinov3.lvd1689m/resolve/3bf4720a82ec2066db88137180ff1f83a675cef0/model.safetensors",
+  "year": 2025,
+  "selection": "max camera-held training single-image macro-F1, ties smaller C",
+  "n_train": 4721,
+  "n_val": 600,
+  "locations": 102,
+  "preprocessing": "Verified crop RGB, bilinear 256px square, ImageNet normalization, horizontal flip, unit-normalized CLS and mean patch tokens",
+  "C": 10.0,
+  "cv": {
+    "1.0": 0.8203136057125482,
+    "10.0": 0.833829821305327,
+    "100.0": 0.8220008328361706
+  },
+  "checkpoint": "b639acb3c2cd08061b095be562bbe72f2493cca46fc7c5da49e9718c45d3ae99",
+  "feature_sha256": {
+    "train": "8be0f12a8fb7c020ac68e8f317486b1448651ddf7a5cbd725e27ac4521fd008c",
+    "val": "3786b89cebd27c74c3c7a92928d94ebd28e8b0e943c26e4894174644777a6649"
+  },
+  "test_evaluated": false,
+  "single": {
+    "accuracy": 0.8583333333333333,
+    "macro_f1": 0.8584866131320418,
+    "image_balanced_crop_ce": 0.4342893470956225,
+    "images": 600,
+    "crops": 680,
+    "correct": 515,
+    "correct_by_class": [
+      58,
+      70,
+      63,
+      69,
+      63,
+      60,
+      72,
+      60
+    ]
+  },
+  "sequence": {
+    "accuracy": 0.8583333333333333,
+    "macro_f1": 0.8583807979454481,
+    "image_balanced_crop_ce": 0.4197956118281334,
+    "images": 600,
+    "crops": 680,
+    "correct": 515,
+    "correct_by_class": [
+      58,
+      71,
+      62,
+      69,
+      63,
+      60,
+      72,
+      60
+    ]
+  }
+}

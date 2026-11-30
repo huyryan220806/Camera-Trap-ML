@@ -1,0 +1,104 @@
+{
+  "C13_image": {
+    "epoch": 1,
+    "eligible_epochs": [],
+    "all_epochs": false,
+    "within_each": [
+      40,
+      0,
+      0
+    ],
+    "tail5": 0,
+    "worst_gaps": [
+      0.09162468729708856,
+      4.26116916553082,
+      4.5076823478194195
+    ],
+    "meets_at_checkpoint": false
+  },
+  "C13_sequence": {
+    "epoch": 1,
+    "eligible_epochs": [],
+    "all_epochs": false,
+    "within_each": [
+      40,
+      0,
+      0
+    ],
+    "tail5": 0,
+    "worst_gaps": [
+      0.09058898574557483,
+      3.260941996062394,
+      3.474695043308662
+    ],
+    "meets_at_checkpoint": false
+  },
+  "C16_image": {
+    "epoch": 3,
+    "eligible_epochs": [],
+    "all_epochs": false,
+    "within_each": [
+      40,
+      0,
+      0
+    ],
+    "tail5": 0,
+    "worst_gaps": [
+      0.08888453893027787,
+      4.525442980463423,
+      4.6493332962493366
+    ],
+    "meets_at_checkpoint": false
+  },
+  "C16_sequence": {
+    "epoch": 3,
+    "eligible_epochs": [],
+    "all_epochs": false,
+    "within_each": [
+      40,
+      0,
+      0
+    ],
+    "tail5": 0,
+    "worst_gaps": [
+      0.08585372206117092,
+      4.313115250643651,
+      4.459088469191686
+    ],
+    "meets_at_checkpoint": false
+  },
+  "burst_single": {
+    "epoch": 6,
+    "eligible_epochs": [],
+    "all_epochs": false,
+    "within_each": [
+      40,
+      0,
+      0
+    ],
+    "tail5": 0,
+    "worst_gaps": [
+      0.08341089921643102,
+      3.0108284113281814,
+      3.1391775612276906
+    ],
+    "meets_at_checkpoint": false
+  },
+  "burst_sequence": {
+    "epoch": 6,
+    "eligible_epochs": [],
+    "all_epochs": false,
+    "within_each": [
+      40,
+      0,
+      0
+    ],
+    "tail5": 0,
+    "worst_gaps": [
+      0.080080610118378,
+      2.9120854157201226,
+      3.092880665841291
+    ],
+    "meets_at_checkpoint": false
+  }
+}

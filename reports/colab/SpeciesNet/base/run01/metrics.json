@@ -1,0 +1,222 @@
+{
+  "single": {
+    "correct": 558,
+    "images": 600,
+    "crops": 680,
+    "accuracy": 0.93,
+    "macro_f1": 0.9299687778752517,
+    "image_balanced_crop_ce": 0.24309737153089192,
+    "correct_per_class": [
+      70,
+      73,
+      69,
+      57,
+      73,
+      69,
+      73,
+      74
+    ],
+    "confusion_matrix": [
+      [
+        70,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        73,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        69,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        9,
+        57,
+        0,
+        0,
+        0,
+        9
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        73,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        69,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        73,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        74
+      ]
+    ],
+    "native_taxonomy_correct": 470,
+    "native_taxonomy_accuracy": 0.7833333333333333
+  },
+  "sequence": {
+    "correct": 562,
+    "images": 600,
+    "crops": 680,
+    "accuracy": 0.9366666666666666,
+    "macro_f1": 0.9366369835427463,
+    "image_balanced_crop_ce": 0.22994697966586253,
+    "correct_per_class": [
+      70,
+      75,
+      69,
+      58,
+      73,
+      70,
+      73,
+      74
+    ],
+    "confusion_matrix": [
+      [
+        70,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        75,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        69,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        7,
+        58,
+        0,
+        0,
+        0,
+        10
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        73,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        70,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        73,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        74
+      ]
+    ],
+    "native_taxonomy_correct": 475,
+    "native_taxonomy_accuracy": 0.7916666666666666
+  },
+  "mode": "base",
+  "taxonomy": "eight SWG classes",
+  "test_evaluated": false,
+  "weights_sha256": "d099632044e92a0446869e06e5eb282e24706d5266b4acf5b42f5f23e2b50ade",
+  "device": "Tesla T4",
+  "torch_version": "2.14.1+cu130",
+  "class_order": [
+    "muntiacus;vuquangensis",
+    "nesolagus;timminsi",
+    "rusa;unicolor",
+    "capricornis;milneedwardsii",
+    "paradoxurus;hermaphroditus",
+    "paguma;larvata",
+    "lophura;nycthemera",
+    "sus;scrofa"
+  ]
+}

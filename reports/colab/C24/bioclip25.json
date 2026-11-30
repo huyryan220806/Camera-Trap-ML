@@ -1,0 +1,73 @@
+{
+  "model": "Imageomics BioCLIP 2.5 Huge ViT-H/14",
+  "release": "2026-02",
+  "revision": "6e3d04e3d6522012c88181085c5ae666e14c45cd",
+  "sha256": "ac2e37c2f89ef8e6b889176a9a3f418970ad9db15a218bd29e3321e95c46ae97",
+  "n_train": 4721,
+  "n_val": 600,
+  "class_map": {
+    "0": "large_antlered_muntjac",
+    "1": "annamite_striped_rabbit",
+    "2": "sambar",
+    "3": "chinese_serow",
+    "4": "common_palm_civet",
+    "5": "masked_palm_civet",
+    "6": "silver_pheasant",
+    "7": "eurasian_wild_pig"
+  },
+  "train_crops": 5211,
+  "val_crops": 680,
+  "train_manifest_sha256": "f896f649bb96c742bfadc8836756e9490532cc19c5ba1c0f6aaf3b5fcb3f6ce5",
+  "support_manifest_sha256": "fe79eef9a20b465d359e232da65fc170bc61b05a78bec9ecf427980d06eae554",
+  "probe": "multinomial logistic regression, C selected on single-image macro-F1 in five holdout camera folds",
+  "flip": false,
+  "pooling": "average unit embeddings of the same tight and expanded crop views used for BioCLIP 2",
+  "C": 10.0,
+  "cv_single_macro_f1": {
+    "1.0": 0.8276955308421439,
+    "10.0": 0.8369334411783451,
+    "100.0": 0.8226828988100328
+  },
+  "test_evaluated": false,
+  "single": {
+    "accuracy": 0.8333333333333334,
+    "macro_f1": 0.833028426508736,
+    "image_balanced_crop_ce": 0.47752873272934343,
+    "images": 600,
+    "crops": 680,
+    "correct": 500,
+    "correct_per_class": [
+      55,
+      63,
+      54,
+      65,
+      64,
+      58,
+      73,
+      68
+    ]
+  },
+  "sequence": {
+    "accuracy": 0.8466666666666667,
+    "macro_f1": 0.8463114761522448,
+    "image_balanced_crop_ce": 0.4620472563863787,
+    "images": 600,
+    "crops": 680,
+    "correct": 508,
+    "correct_per_class": [
+      56,
+      64,
+      55,
+      66,
+      66,
+      60,
+      73,
+      68
+    ]
+  },
+  "files": {
+    "train.npz": "0b6ffe30ff05d61efac912a1c13113a9f9b92b50f6819865c18e4e831ffb4409",
+    "val.npz": "94cf3afee8d7294561c0e28fe27617894ae214c420dbc478216990dd85514e77",
+    "probe.npz": "b10cdac08c84d67b25617df415b156b44823756a4ada60e293b2f0b22dfbfd57"
+  }
+}

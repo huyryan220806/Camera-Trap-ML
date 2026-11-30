@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "notebook_sha256": "673d01fca85d6639e6ae68210ec25b8d77b1d1968477065020e812fb47109656",
+  "notebook_bytes": 56208,
+  "cells": 21,
+  "code_cells": 10,
+  "trainer_sha256": "a13ffba1187b8fefcc5628caa7be2d1b47f43025999844351ab43ecbdb725cf6",
+  "original_kit_trainer_unchanged": true,
+  "checks": [
+    "all code cells AST",
+    "embedded source byte equality",
+    "idempotent install",
+    "reject modified trainer",
+    "three config files exact",
+    "one factor per ablation",
+    "check/smoke/train/replay commands point to new source and original kit"
+  ],
+  "full_training_executed": false,
+  "colab_runtime_executed": false,
+  "test_evaluated": false
+}

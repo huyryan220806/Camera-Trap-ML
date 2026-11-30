@@ -1,5 +1,8 @@
 .venv/
 .venv-w5/
+.venv-r7/
+.chart-data-*/
+.claude/worktrees/
 __pycache__/
 *.pyc
 data/raw/

@@ -1,0 +1,640 @@
+{
+  "primary_seed": 43,
+  "validation_sites": 102,
+  "benchmarks": {
+    "C13": {
+      "train": {
+        "accuracy": 0.9112105511069242,
+        "macro_f1": 0.9114616817698961,
+        "image_balanced_crop_ce": 0.30697973934988837,
+        "images": 4246,
+        "crops": 4729,
+        "correct": 3869
+      },
+      "val": {
+        "accuracy": 0.895,
+        "macro_f1": 0.8937287577455505,
+        "image_balanced_crop_ce": 0.3914644968318431,
+        "images": 600,
+        "crops": 680,
+        "correct": 537
+      }
+    },
+    "C14": {
+      "epoch": 15,
+      "train": {
+        "accuracy": 0.9086198775317946,
+        "macro_f1": 0.9091906060254866,
+        "image_balanced_crop_ce": 0.28376268193839843,
+        "images": 4246,
+        "crops": 4729,
+        "correct": 3858
+      },
+      "val": {
+        "accuracy": 0.89,
+        "macro_f1": 0.8894547206716779,
+        "image_balanced_crop_ce": 0.37424847498108665,
+        "images": 600,
+        "crops": 680,
+        "correct": 534
+      },
+      "loss_wait": 1,
+      "accuracy_down": 2,
+      "f1_down": 2,
+      "eligible": false,
+      "reason": "validation_score_decline"
+    }
+  },
+  "runs": {
+    "C15_43": {
+      "selected": 16,
+      "stopped": 18,
+      "point": {
+        "epoch": 16,
+        "train": {
+          "accuracy": 0.9396112910689496,
+          "macro_f1": 0.9397531013715548,
+          "image_balanced_crop_ce": 0.2764987883942451,
+          "images": 4322,
+          "crops": 4812,
+          "correct": 4061
+        },
+        "train_original": {
+          "accuracy": 0.9387658973151202,
+          "macro_f1": 0.9389250393889972,
+          "image_balanced_crop_ce": 0.2786223550737627,
+          "images": 4246,
+          "crops": 4729,
+          "correct": 3986
+        },
+        "val": {
+          "accuracy": 0.9,
+          "macro_f1": 0.899127450675691,
+          "image_balanced_crop_ce": 0.3840496100568537,
+          "images": 600,
+          "crops": 680,
+          "correct": 540
+        },
+        "loss_wait": 2,
+        "accuracy_down": 0,
+        "f1_down": 0,
+        "eligible": true,
+        "reason": null
+      },
+      "tail_max": [
+        0.1083738465282324,
+        3.961129106894956,
+        4.062565069586377
+      ],
+      "errors_per_species": [
+        15,
+        2,
+        14,
+        2,
+        6,
+        14,
+        1,
+        6
+      ],
+      "original_train_gaps": [
+        0.10542725498309097,
+        3.8765897315120146,
+        3.9797588713306187
+      ],
+      "fixed_tail_max": [
+        0.10625936209231485,
+        3.8765897315120146,
+        3.9797588713306187
+      ],
+      "gates": {
+        "lower_validation_ce": false,
+        "lower_ce_gap": false,
+        "maintain_c13": true,
+        "checkpoint_gap": false,
+        "each_final_epoch_gap": false,
+        "original_train_gap": false
+      },
+      "passed": false,
+      "fixed": 18,
+      "regressed": 15,
+      "paired_site_interval": [
+        [
+          -0.013559897556904845,
+          -0.013478217979421047,
+          -0.026062926088398185
+        ],
+        [
+          0.02401397967435701,
+          0.025276400969795134,
+          0.01049737835828581
+        ]
+      ]
+    },
+    "C15R_43": {
+      "selected": 10,
+      "stopped": 13,
+      "point": {
+        "epoch": 10,
+        "train": {
+          "accuracy": 0.9254974548819991,
+          "macro_f1": 0.926112156005416,
+          "image_balanced_crop_ce": 0.23792984847219348,
+          "images": 4322,
+          "crops": 4812,
+          "correct": 4000
+        },
+        "train_original": {
+          "accuracy": 0.924399434762129,
+          "macro_f1": 0.924954764744743,
+          "image_balanced_crop_ce": 0.24008033272756146,
+          "images": 4246,
+          "crops": 4729,
+          "correct": 3925
+        },
+        "val": {
+          "accuracy": 0.895,
+          "macro_f1": 0.8938012389701451,
+          "image_balanced_crop_ce": 0.3631917206449228,
+          "images": 600,
+          "crops": 680,
+          "correct": 537
+        },
+        "loss_wait": 1,
+        "accuracy_down": 0,
+        "f1_down": 0,
+        "eligible": true,
+        "reason": null
+      },
+      "tail_max": [
+        0.12642121837716935,
+        3.188570106432209,
+        3.371740932844547
+      ],
+      "errors_per_species": [
+        20,
+        3,
+        13,
+        2,
+        4,
+        13,
+        1,
+        7
+      ],
+      "original_train_gaps": [
+        0.12311138791736131,
+        2.939943476212903,
+        3.1153525774597957
+      ],
+      "fixed_tail_max": [
+        0.12425966788800707,
+        3.0812529439472436,
+        3.258283860492428
+      ],
+      "gates": {
+        "lower_validation_ce": true,
+        "lower_ce_gap": false,
+        "maintain_c13": true,
+        "checkpoint_gap": false,
+        "each_final_epoch_gap": false,
+        "original_train_gap": false
+      },
+      "passed": false,
+      "fixed": 13,
+      "regressed": 13,
+      "paired_site_interval": [
+        [
+          -0.016015664717844436,
+          -0.017609901117935565,
+          -0.05482728300936785
+        ],
+        [
+          0.016326715804289023,
+          0.017770714165566387,
+          0.0037317925037934625
+        ]
+      ]
+    },
+    "C15_base_43": {
+      "selected": 11,
+      "stopped": 11,
+      "point": {
+        "epoch": 11,
+        "train": {
+          "accuracy": 0.9347621290626472,
+          "macro_f1": 0.9350965558866825,
+          "image_balanced_crop_ce": 0.2852628528489428,
+          "images": 4246,
+          "crops": 4729,
+          "correct": 3969
+        },
+        "train_original": {
+          "accuracy": 0.9347621290626472,
+          "macro_f1": 0.9350965558866825,
+          "image_balanced_crop_ce": 0.2852628528489428,
+          "images": 4246,
+          "crops": 4729,
+          "correct": 3969
+        },
+        "val": {
+          "accuracy": 0.8966666666666666,
+          "macro_f1": 0.8953723806395253,
+          "image_balanced_crop_ce": 0.38825494730845556,
+          "images": 600,
+          "crops": 680,
+          "correct": 538
+        },
+        "loss_wait": 0,
+        "accuracy_down": 2,
+        "f1_down": 2,
+        "eligible": true,
+        "reason": "validation_score_decline"
+      },
+      "tail_max": [
+        0.10299209445951274,
+        3.8095462395980606,
+        3.972417524715721
+      ],
+      "errors_per_species": [
+        18,
+        2,
+        14,
+        1,
+        6,
+        14,
+        1,
+        6
+      ],
+      "original_train_gaps": [
+        0.10299209445951274,
+        3.8095462395980606,
+        3.972417524715721
+      ],
+      "fixed_tail_max": [
+        0.10299209445951274,
+        3.8095462395980606,
+        3.972417524715721
+      ],
+      "gates": {
+        "lower_validation_ce": false,
+        "lower_ce_gap": false,
+        "maintain_c13": true,
+        "checkpoint_gap": false,
+        "each_final_epoch_gap": false,
+        "original_train_gap": false
+      },
+      "passed": false,
+      "fixed": 17,
+      "regressed": 16,
+      "paired_site_interval": [
+        [
+          -0.014128867094540979,
+          -0.0153750305458942,
+          -0.022729530695496443
+        ],
+        [
+          0.018581238068924002,
+          0.02007406099299818,
+          0.015422410253673842
+        ]
+      ]
+    },
+    "C15_44": {
+      "selected": 14,
+      "stopped": 14,
+      "point": {
+        "epoch": 14,
+        "train": {
+          "accuracy": 0.9375289217954651,
+          "macro_f1": 0.9378956070183156,
+          "image_balanced_crop_ce": 0.27796687584019153,
+          "images": 4322,
+          "crops": 4812,
+          "correct": 4052
+        },
+        "train_original": {
+          "accuracy": 0.9364107395195478,
+          "macro_f1": 0.9367725057487157,
+          "image_balanced_crop_ce": 0.28010630431490613,
+          "images": 4246,
+          "crops": 4729,
+          "correct": 3976
+        },
+        "val": {
+          "accuracy": 0.9016666666666666,
+          "macro_f1": 0.900718433390269,
+          "image_balanced_crop_ce": 0.38539863186815054,
+          "images": 600,
+          "crops": 680,
+          "correct": 541
+        },
+        "loss_wait": 0,
+        "accuracy_down": 2,
+        "f1_down": 2,
+        "eligible": true,
+        "reason": "validation_score_decline"
+      },
+      "tail_max": [
+        0.10743175602795901,
+        3.586225512879848,
+        3.7177173628046623
+      ],
+      "errors_per_species": [
+        16,
+        2,
+        13,
+        2,
+        6,
+        14,
+        1,
+        5
+      ],
+      "original_train_gaps": [
+        0.10529232755324441,
+        3.474407285288117,
+        3.605407235844671
+      ],
+      "fixed_tail_max": [
+        0.10529232755324441,
+        3.474407285288117,
+        3.605407235844671
+      ],
+      "gates": {
+        "lower_validation_ce": false,
+        "lower_ce_gap": false,
+        "maintain_c13": true,
+        "checkpoint_gap": false,
+        "each_final_epoch_gap": false,
+        "original_train_gap": false
+      },
+      "passed": false,
+      "fixed": 17,
+      "regressed": 13,
+      "paired_site_interval": [
+        [
+          -0.010364431712006707,
+          -0.011503343404183183,
+          -0.02500212491759047
+        ],
+        [
+          0.024662765517409212,
+          0.026485950378061746,
+          0.011477478979009631
+        ]
+      ]
+    },
+    "C15_45": {
+      "selected": 11,
+      "stopped": 11,
+      "point": {
+        "epoch": 11,
+        "train": {
+          "accuracy": 0.9361406756131421,
+          "macro_f1": 0.936500264391251,
+          "image_balanced_crop_ce": 0.2827312006712238,
+          "images": 4322,
+          "crops": 4812,
+          "correct": 4046
+        },
+        "train_original": {
+          "accuracy": 0.9349976448422044,
+          "macro_f1": 0.9353573486675422,
+          "image_balanced_crop_ce": 0.284803612639726,
+          "images": 4246,
+          "crops": 4729,
+          "correct": 3970
+        },
+        "val": {
+          "accuracy": 0.9,
+          "macro_f1": 0.8992501277568528,
+          "image_balanced_crop_ce": 0.3868987580911434,
+          "images": 600,
+          "crops": 680,
+          "correct": 540
+        },
+        "loss_wait": 0,
+        "accuracy_down": 2,
+        "f1_down": 2,
+        "eligible": true,
+        "reason": "validation_score_decline"
+      },
+      "tail_max": [
+        0.10416755741991957,
+        3.6603424340583057,
+        3.774192218014827
+      ],
+      "errors_per_species": [
+        16,
+        2,
+        13,
+        2,
+        7,
+        13,
+        1,
+        6
+      ],
+      "original_train_gaps": [
+        0.1020951454514174,
+        3.4997644842204356,
+        3.610722091068941
+      ],
+      "fixed_tail_max": [
+        0.1020951454514174,
+        3.54686764013189,
+        3.6596693545282166
+      ],
+      "gates": {
+        "lower_validation_ce": false,
+        "lower_ce_gap": false,
+        "maintain_c13": true,
+        "checkpoint_gap": false,
+        "each_final_epoch_gap": false,
+        "original_train_gap": false
+      },
+      "passed": false,
+      "fixed": 17,
+      "regressed": 14,
+      "paired_site_interval": [
+        [
+          -0.012384587093516046,
+          -0.012757850815561453,
+          -0.024454617683463683
+        ],
+        [
+          0.023476092059604013,
+          0.024863025680068186,
+          0.013239958538391527
+        ]
+      ]
+    },
+    "C15R_44": {
+      "selected": 5,
+      "stopped": 5,
+      "point": {
+        "epoch": 5,
+        "train": {
+          "accuracy": 0.9201758445164275,
+          "macro_f1": 0.920608168403744,
+          "image_balanced_crop_ce": 0.24946057777631225,
+          "images": 4322,
+          "crops": 4812,
+          "correct": 3977
+        },
+        "train_original": {
+          "accuracy": 0.9189825718323128,
+          "macro_f1": 0.9193718258275633,
+          "image_balanced_crop_ce": 0.25192389413776545,
+          "images": 4246,
+          "crops": 4729,
+          "correct": 3902
+        },
+        "val": {
+          "accuracy": 0.8866666666666667,
+          "macro_f1": 0.8859468704443069,
+          "image_balanced_crop_ce": 0.37513244445839017,
+          "images": 600,
+          "crops": 680,
+          "correct": 532
+        },
+        "loss_wait": 0,
+        "accuracy_down": 2,
+        "f1_down": 2,
+        "eligible": false,
+        "reason": "validation_score_decline"
+      },
+      "tail_max": [
+        0.12567186668207792,
+        3.350917784976082,
+        3.4661297959437176
+      ],
+      "errors_per_species": [
+        20,
+        4,
+        13,
+        4,
+        5,
+        13,
+        1,
+        8
+      ],
+      "original_train_gaps": [
+        0.12320855032062472,
+        3.2315905165646086,
+        3.3424955383256405
+      ],
+      "fixed_tail_max": [
+        0.12320855032062472,
+        3.2315905165646086,
+        3.3424955383256405
+      ],
+      "gates": {
+        "lower_validation_ce": false,
+        "lower_ce_gap": false,
+        "maintain_c13": false,
+        "checkpoint_gap": false,
+        "each_final_epoch_gap": false,
+        "original_train_gap": false
+      },
+      "passed": false,
+      "fixed": 10,
+      "regressed": 15,
+      "paired_site_interval": [
+        [
+          -0.025242963616749946,
+          -0.025275165757941594,
+          -0.046127816285314524
+        ],
+        [
+          0.00823062216527342,
+          0.009709211335986645,
+          0.020610997992863547
+        ]
+      ]
+    },
+    "C15R_45": {
+      "selected": 6,
+      "stopped": 6,
+      "point": {
+        "epoch": 6,
+        "train": {
+          "accuracy": 0.9187875983341046,
+          "macro_f1": 0.9193734215709612,
+          "image_balanced_crop_ce": 0.2483109178504641,
+          "images": 4322,
+          "crops": 4812,
+          "correct": 3971
+        },
+        "train_original": {
+          "accuracy": 0.9180405087140838,
+          "macro_f1": 0.9185254048121054,
+          "image_balanced_crop_ce": 0.2505954135755484,
+          "images": 4246,
+          "crops": 4729,
+          "correct": 3898
+        },
+        "val": {
+          "accuracy": 0.8816666666666667,
+          "macro_f1": 0.880902455661962,
+          "image_balanced_crop_ce": 0.373842685105717,
+          "images": 600,
+          "crops": 680,
+          "correct": 529
+        },
+        "loss_wait": 0,
+        "accuracy_down": 2,
+        "f1_down": 2,
+        "eligible": false,
+        "reason": "validation_score_decline"
+      },
+      "tail_max": [
+        0.12638816097852051,
+        3.7120931667437906,
+        3.8470965908999233
+      ],
+      "errors_per_species": [
+        21,
+        4,
+        13,
+        4,
+        7,
+        13,
+        1,
+        8
+      ],
+      "original_train_gaps": [
+        0.12324727153016862,
+        3.6373842047417115,
+        3.7622949150143414
+      ],
+      "fixed_tail_max": [
+        0.12395008635368193,
+        3.6373842047417115,
+        3.7622949150143414
+      ],
+      "gates": {
+        "lower_validation_ce": true,
+        "lower_ce_gap": false,
+        "maintain_c13": false,
+        "checkpoint_gap": false,
+        "each_final_epoch_gap": false,
+        "original_train_gap": false
+      },
+      "passed": false,
+      "fixed": 11,
+      "regressed": 19,
+      "paired_site_interval": [
+        [
+          -0.030857347348939485,
+          -0.03138382704213806,
+          -0.04691581070995123
+        ],
+        [
+          0.004026421905921157,
+          0.0064619257226330076,
+          0.019335252937901424
+        ]
+      ]
+    }
+  },
+  "approved_primary": [],
+  "test_evaluated": false
+}

@@ -1,0 +1,49 @@
+{
+  "model": "vit_small_patch16_dinov3.lvd1689m",
+  "context_manifest": "4b76a5685c9fb88dcca204e438f6e4cd5991705952c4483f0651aa2ed9f65062",
+  "available_crops": 587,
+  "available_images": 520,
+  "images": 600,
+  "crops": 680,
+  "peer_fraction": 0.25,
+  "test_evaluated": false,
+  "predictions": "be294ca6efb0bb432ce05cff0a900cb690403899a8384fcff516b5c0ea405596",
+  "focal_scores": "b639acb3c2cd08061b095be562bbe72f2493cca46fc7c5da49e9718c45d3ae99",
+  "code": "b5c198033ccd745681e65adfdf30f7dcbfad39096bb037d51025a86e285dba7f",
+  "single": {
+    "accuracy": 0.865,
+    "macro_f1": 0.865187662088067,
+    "image_balanced_crop_ce": 0.45634618021304085,
+    "images": 600,
+    "crops": 680,
+    "correct": 519,
+    "correct_by_class": [
+      57,
+      68,
+      64,
+      69,
+      66,
+      63,
+      72,
+      60
+    ]
+  },
+  "sequence": {
+    "accuracy": 0.8683333333333333,
+    "macro_f1": 0.8683366155697727,
+    "image_balanced_crop_ce": 0.4430471811556625,
+    "images": 600,
+    "crops": 680,
+    "correct": 521,
+    "correct_by_class": [
+      57,
+      70,
+      65,
+      69,
+      65,
+      63,
+      72,
+      60
+    ]
+  }
+}

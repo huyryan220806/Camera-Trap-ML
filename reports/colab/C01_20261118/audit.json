@@ -1,0 +1,263 @@
+{
+  "status": "PASS",
+  "archive_sha256": "da36d22297bf2997582a19b1862ab181bae155626cbb1f68212412b4f5a74645",
+  "best_model_sha256": "355f2b031079723cddc0183bafec5da3ae82c8aef050ada9c528ae9471d82498",
+  "original_code_sha256": "62e8159db3ed06ca0afeee8c51a81d83ee730049c051a55eefeb2762268a99b1",
+  "checkpoint_epoch": 15,
+  "best_epoch": {
+    "epoch": 15,
+    "train_loss_online": 0.22838805664432807,
+    "train_eval": {
+      "image_balanced_crop_ce": 0.22251106432647552,
+      "accuracy": 0.9408855393311352,
+      "macro_f1": 0.9415626214974897,
+      "images": 4246,
+      "crops": 4729
+    },
+    "validation": {
+      "image_balanced_crop_ce": 0.4221086330697013,
+      "accuracy": 0.865,
+      "macro_f1": 0.8639925461798844,
+      "images": 600,
+      "crops": 680
+    },
+    "learning_rates": [
+      1.7860619515673034e-06,
+      1.7860619515673034e-06,
+      1.7860619515673033e-05,
+      1.7860619515673033e-05
+    ],
+    "seconds": 147.19367545399973
+  },
+  "minimum_val_ce_epoch": 13,
+  "train_val_accuracy_gap_pp": 7.588553933113518,
+  "errors": 81,
+  "correct": 519,
+  "errors_with_score_at_least_090": 5,
+  "train_eval_seconds_excluding_checkpoint_plot_drive": 2981.3969736929994,
+  "frozen_tensors_unchanged": true,
+  "updated_tensor_count": 30,
+  "zero_lr_epochs": [
+    20
+  ],
+  "colab_replay_status": "PASS",
+  "colab_replay_max_abs_logit_delta": 0.0,
+  "local_audit": "Recomputed metrics from saved crop logits; checked safe checkpoint tensors, hashes, IDs and freezing. Not a fresh model inference replay.",
+  "completion_replay_field_is_stale": true,
+  "test_evaluated": false,
+  "confusion_pairs": [
+    {
+      "true_label": "large_antlered_muntjac",
+      "predicted_label": "sambar",
+      "count": 10
+    },
+    {
+      "true_label": "masked_palm_civet",
+      "predicted_label": "common_palm_civet",
+      "count": 8
+    },
+    {
+      "true_label": "common_palm_civet",
+      "predicted_label": "masked_palm_civet",
+      "count": 7
+    },
+    {
+      "true_label": "large_antlered_muntjac",
+      "predicted_label": "eurasian_wild_pig",
+      "count": 5
+    },
+    {
+      "true_label": "sambar",
+      "predicted_label": "large_antlered_muntjac",
+      "count": 4
+    },
+    {
+      "true_label": "sambar",
+      "predicted_label": "eurasian_wild_pig",
+      "count": 4
+    },
+    {
+      "true_label": "masked_palm_civet",
+      "predicted_label": "eurasian_wild_pig",
+      "count": 4
+    },
+    {
+      "true_label": "chinese_serow",
+      "predicted_label": "sambar",
+      "count": 3
+    },
+    {
+      "true_label": "chinese_serow",
+      "predicted_label": "eurasian_wild_pig",
+      "count": 3
+    },
+    {
+      "true_label": "masked_palm_civet",
+      "predicted_label": "annamite_striped_rabbit",
+      "count": 3
+    },
+    {
+      "true_label": "silver_pheasant",
+      "predicted_label": "eurasian_wild_pig",
+      "count": 3
+    },
+    {
+      "true_label": "eurasian_wild_pig",
+      "predicted_label": "large_antlered_muntjac",
+      "count": 3
+    },
+    {
+      "true_label": "large_antlered_muntjac",
+      "predicted_label": "masked_palm_civet",
+      "count": 2
+    },
+    {
+      "true_label": "sambar",
+      "predicted_label": "masked_palm_civet",
+      "count": 2
+    },
+    {
+      "true_label": "common_palm_civet",
+      "predicted_label": "chinese_serow",
+      "count": 2
+    },
+    {
+      "true_label": "masked_palm_civet",
+      "predicted_label": "chinese_serow",
+      "count": 2
+    },
+    {
+      "true_label": "eurasian_wild_pig",
+      "predicted_label": "sambar",
+      "count": 2
+    },
+    {
+      "true_label": "eurasian_wild_pig",
+      "predicted_label": "silver_pheasant",
+      "count": 2
+    },
+    {
+      "true_label": "large_antlered_muntjac",
+      "predicted_label": "annamite_striped_rabbit",
+      "count": 1
+    },
+    {
+      "true_label": "large_antlered_muntjac",
+      "predicted_label": "chinese_serow",
+      "count": 1
+    },
+    {
+      "true_label": "large_antlered_muntjac",
+      "predicted_label": "common_palm_civet",
+      "count": 1
+    },
+    {
+      "true_label": "large_antlered_muntjac",
+      "predicted_label": "silver_pheasant",
+      "count": 1
+    },
+    {
+      "true_label": "annamite_striped_rabbit",
+      "predicted_label": "chinese_serow",
+      "count": 1
+    },
+    {
+      "true_label": "annamite_striped_rabbit",
+      "predicted_label": "common_palm_civet",
+      "count": 1
+    },
+    {
+      "true_label": "annamite_striped_rabbit",
+      "predicted_label": "masked_palm_civet",
+      "count": 1
+    },
+    {
+      "true_label": "sambar",
+      "predicted_label": "chinese_serow",
+      "count": 1
+    },
+    {
+      "true_label": "sambar",
+      "predicted_label": "silver_pheasant",
+      "count": 1
+    },
+    {
+      "true_label": "common_palm_civet",
+      "predicted_label": "annamite_striped_rabbit",
+      "count": 1
+    },
+    {
+      "true_label": "masked_palm_civet",
+      "predicted_label": "large_antlered_muntjac",
+      "count": 1
+    },
+    {
+      "true_label": "eurasian_wild_pig",
+      "predicted_label": "masked_palm_civet",
+      "count": 1
+    }
+  ],
+  "per_class": {
+    "large_antlered_muntjac": {
+      "precision": 0.8709677419354839,
+      "recall": 0.72,
+      "f1-score": 0.7883211678832117,
+      "support": 75.0
+    },
+    "annamite_striped_rabbit": {
+      "precision": 0.935064935064935,
+      "recall": 0.96,
+      "f1-score": 0.9473684210526315,
+      "support": 75.0
+    },
+    "sambar": {
+      "precision": 0.8076923076923077,
+      "recall": 0.84,
+      "f1-score": 0.8235294117647058,
+      "support": 75.0
+    },
+    "chinese_serow": {
+      "precision": 0.9078947368421053,
+      "recall": 0.92,
+      "f1-score": 0.9139072847682119,
+      "support": 75.0
+    },
+    "common_palm_civet": {
+      "precision": 0.8666666666666667,
+      "recall": 0.8666666666666667,
+      "f1-score": 0.8666666666666667,
+      "support": 75.0
+    },
+    "masked_palm_civet": {
+      "precision": 0.8142857142857143,
+      "recall": 0.76,
+      "f1-score": 0.7862068965517242,
+      "support": 75.0
+    },
+    "silver_pheasant": {
+      "precision": 0.9473684210526315,
+      "recall": 0.96,
+      "f1-score": 0.9536423841059603,
+      "support": 75.0
+    },
+    "eurasian_wild_pig": {
+      "precision": 0.7790697674418605,
+      "recall": 0.8933333333333333,
+      "f1-score": 0.8322981366459627,
+      "support": 75.0
+    },
+    "accuracy": 0.865,
+    "macro avg": {
+      "precision": 0.8661262863727132,
+      "recall": 0.865,
+      "f1-score": 0.8639925461798844,
+      "support": 600.0
+    },
+    "weighted avg": {
+      "precision": 0.8661262863727132,
+      "recall": 0.865,
+      "f1-score": 0.8639925461798843,
+      "support": 600.0
+    }
+  }
+}

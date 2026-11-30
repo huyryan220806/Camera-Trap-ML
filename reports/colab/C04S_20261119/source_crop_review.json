@@ -1,0 +1,44 @@
+[
+  {
+    "image_id": "ccd27735-8c29-11eb-8d7a-000d3a74c7de",
+    "crop_id": "ccd27735-8c29-11eb-8d7a-000d3a74c7de_30b79d53-6670-11ec-836f-c82158b0a9cc",
+    "label": "sambar",
+    "bbox_xyxy": [
+      2383,
+      1066,
+      3042,
+      1603
+    ],
+    "source_sha_pass": true,
+    "crop_rgb_byte_equality": true,
+    "labels_changed": false
+  },
+  {
+    "image_id": "c8233763-8c29-11eb-a067-000d3a74c7de",
+    "crop_id": "c8233763-8c29-11eb-a067-000d3a74c7de_3087f239-6670-11ec-89f5-c82158b0a9cc",
+    "label": "common_palm_civet",
+    "bbox_xyxy": [
+      479,
+      2164,
+      2302,
+      2347
+    ],
+    "source_sha_pass": true,
+    "crop_rgb_byte_equality": true,
+    "labels_changed": false
+  },
+  {
+    "image_id": "cc07d08e-8c29-11eb-96ed-000d3a74c7de",
+    "crop_id": "cc07d08e-8c29-11eb-96ed-000d3a74c7de_30b07725-6670-11ec-8033-c82158b0a9cc",
+    "label": "large_antlered_muntjac",
+    "bbox_xyxy": [
+      1093,
+      1563,
+      1701,
+      2320
+    ],
+    "source_sha_pass": true,
+    "crop_rgb_byte_equality": true,
+    "labels_changed": false
+  }
+]

@@ -1,0 +1,91 @@
+{
+  "status": "NO_EXACT_CROSS_SPLIT_OVERLAP",
+  "cross_split_overlap": {
+    "train__val": {
+      "image_id": 0,
+      "seq_id": 0,
+      "location": 0,
+      "file_name": 0,
+      "crop_id": 0,
+      "source_sha256": 0,
+      "source_pixel_sha256": 0
+    },
+    "train__test": {
+      "image_id": 0,
+      "seq_id": 0,
+      "location": 0,
+      "file_name": 0,
+      "crop_id": 0,
+      "source_sha256": 0,
+      "source_pixel_sha256": 0
+    },
+    "val__test": {
+      "image_id": 0,
+      "seq_id": 0,
+      "location": 0,
+      "file_name": 0,
+      "crop_id": 0,
+      "source_sha256": 0,
+      "source_pixel_sha256": 0
+    }
+  },
+  "crop_png_hash_overlap": 0,
+  "crop_rgb_hash_overlap": 0,
+  "crop_train_val_near_candidate_pairs": 0,
+  "source_near_candidate_pairs": {
+    "train__val": 0,
+    "train__test": 0,
+    "val__test": 0
+  },
+  "near_rule": "pHash64 distance<=4 AND dHash128 distance<=6; candidates only, visual review needed; not exhaustive",
+  "source_features_role": "Verified historical hashes/features against current source manifests. No fresh Test pixel access.",
+  "source_provenance": {
+    "comparison_v1": "d9fd5461e47be8b75cb214b988632405bcf3e629e258e35066115470b84b0a5f",
+    "train_expansion_w6_v1": "a6ac6933062b51280ad66dbca07853005007cc8da09848adcbe84ed83be9dda5"
+  },
+  "all_portable_crop_files_rehashed_and_decoded": 5409,
+  "r0_train_images": 2800,
+  "r0_train_subset_of_current_train": true,
+  "r0_train_val_test_overlap": 0,
+  "r0_source_sha256_matches_receipt": true,
+  "r0_training_source_review": "train_head uses train_x and train labels for backward; val_x only in inference_mode for selection; no fitted dataset normalization",
+  "r0_feature_cache_shards_available_for_independent_recheck": false,
+  "limitations": [
+    "Cannot prove foundation-model pretraining did not include any SWG image.",
+    "Historical test has been used earlier in this project; not a new untouched final benchmark.",
+    "Validation reused for multiple model selections; avoid unbounded search on the same 600 images.",
+    "Perceptual hash scan may miss near duplicates, and similar animals can be false positives."
+  ],
+  "crop_quality": {
+    "train": {
+      "crops": 4729,
+      "min_side_lt32": 1,
+      "grayscale_proxy_crops": 2019,
+      "median_brightness": 95.02392578125
+    },
+    "val": {
+      "crops": 680,
+      "min_side_lt32": 0,
+      "grayscale_proxy_crops": 344,
+      "median_brightness": 93.77587890625
+    }
+  },
+  "c04s_validation_error_groups": {
+    "any_crop_min_side_lt32": {
+      "images": 0,
+      "errors": 0
+    },
+    "all_crops_grayscale_proxy": {
+      "images": 323,
+      "errors": 63
+    },
+    "any_color_crop_proxy": {
+      "images": 277,
+      "errors": 20
+    }
+  },
+  "test_pixels_opened": false,
+  "test_evaluated": false,
+  "labels_changed": 0,
+  "splits_changed": 0
+}

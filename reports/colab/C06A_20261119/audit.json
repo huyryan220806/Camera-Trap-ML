@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "archive_sha256": "700e7b02d29259537d8f48bc1aa4137822d1436f7bc367d097e3b22bf22002cd",
+  "best_model_sha256": "6b7ba4d12f4374bd5ef331b2d278ba1cc71b25581a5382b1d417f5e354013dd0",
+  "code_sha256": "dfc4e7d32e19c8bcfa97006fc933b562a7c9ba24f5fb415761a1071f1b245e05",
+  "run_id": "COLAB_C06A_photo_oneblock_seed43",
+  "completed_epochs": 20,
+  "best_epoch": {
+    "epoch": 17,
+    "train_loss_online": 0.33238955566848516,
+    "train_eval": {
+      "image_balanced_crop_ce": 0.31220063442435503,
+      "accuracy": 0.9069712670748941,
+      "macro_f1": 0.9076180504012835,
+      "images": 4246,
+      "crops": 4729
+    },
+    "validation": {
+      "image_balanced_crop_ce": 0.4354031984373747,
+      "accuracy": 0.8566666666666667,
+      "macro_f1": 0.855905883381273,
+      "images": 600,
+      "crops": 680
+    },
+    "learning_rates": [
+      1.0542974530180327e-06,
+      1.0542974530180327e-06,
+      1.0542974530180327e-05,
+      1.0542974530180327e-05
+    ],
+    "seconds": 157.75694062799994
+  },
+  "minimum_val_ce_epoch": 20,
+  "correct": 514,
+  "errors": 86,
+  "gap_accuracy_pp": 5.030460040822737,
+  "frozen_tensors_unchanged": true,
+  "updated_tensor_count": 17,
+  "zero_lr_epochs": [],
+  "colab_replay": "PASS",
+  "colab_replay_max_logit_delta": 0.0,
+  "audit_scope": "Hashes, safe checkpoint tensors, freezing, metrics recomputed from saved logits. No fresh inference.",
+  "test_evaluated": false,
+  "comparison": {
+    "reference": "COLAB_C05A_photo_seed43",
+    "metric_delta": {
+      "image_balanced_crop_ce": 0.014724623135131176,
+      "accuracy": -0.010000000000000009,
+      "macro_f1": -0.009790564287164627
+    },
+    "different_predictions": 11,
+    "fixed_errors": 1,
+    "new_errors": 7
+  }
+}

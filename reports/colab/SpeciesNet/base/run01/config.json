@@ -1,0 +1,13 @@
+{
+  "mode": "base",
+  "seed": 43,
+  "model_sha256": "d099632044e92a0446869e06e5eb282e24706d5266b4acf5b42f5f23e2b50ade",
+  "manifest_sha256": "27f26baf1e3f517e4ae6108e6114cbd06f1155d038afb371e2dfc30a2d5cf7bc",
+  "script_sha256": "9647a677a46ab89e714d84f430107fb372cb8cfa478f983d1fc3493889cbe087",
+  "batch": 8,
+  "epochs": 10,
+  "workers": 2,
+  "version": "4.0.3a",
+  "selection_fold": 0,
+  "test_evaluated": false
+}

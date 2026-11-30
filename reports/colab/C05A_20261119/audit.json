@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "archive_sha256": "590a3afc453b2f252ad43c86b5652cf8c448e21a175cfff5e83b4283359080eb",
+  "best_model_sha256": "041ea0c96d77f26544b11c515370bdb3496f928eb7c2d5f9add61e1e9e1e5351",
+  "code_sha256": "dfc4e7d32e19c8bcfa97006fc933b562a7c9ba24f5fb415761a1071f1b245e05",
+  "run_id": "COLAB_C05A_photo_seed43",
+  "completed_epochs": 17,
+  "best_epoch": {
+    "epoch": 12,
+    "train_loss_online": 0.26670173435636546,
+    "train_eval": {
+      "image_balanced_crop_ce": 0.23969531117490936,
+      "accuracy": 0.9326424870466321,
+      "macro_f1": 0.933412807005318,
+      "images": 4246,
+      "crops": 4729
+    },
+    "validation": {
+      "image_balanced_crop_ce": 0.4206785753022435,
+      "accuracy": 0.8666666666666667,
+      "macro_f1": 0.8656964476684377,
+      "images": 600,
+      "crops": 680
+    },
+    "learning_rates": [
+      4.587103272638339e-06,
+      4.587103272638339e-06,
+      4.5871032726383386e-05,
+      4.5871032726383386e-05
+    ],
+    "seconds": 156.63231199899974
+  },
+  "minimum_val_ce_epoch": 13,
+  "correct": 520,
+  "errors": 80,
+  "gap_accuracy_pp": 6.597582037996541,
+  "frozen_tensors_unchanged": true,
+  "updated_tensor_count": 30,
+  "zero_lr_epochs": [],
+  "colab_replay": "PASS",
+  "colab_replay_max_logit_delta": 0.0,
+  "audit_scope": "Hashes, safe checkpoint tensors, freezing, metrics recomputed from saved logits. No fresh inference.",
+  "test_evaluated": false,
+  "comparison": {
+    "reference": "COLAB_C01S_seed43",
+    "metric_delta": {
+      "image_balanced_crop_ce": 0.00046338798931178093,
+      "accuracy": 0.0016666666666667052,
+      "macro_f1": 0.0015803951978248243
+    },
+    "different_predictions": 1,
+    "fixed_errors": 1,
+    "new_errors": 0
+  }
+}

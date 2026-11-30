@@ -1,0 +1,16 @@
+{
+  "train": {
+    "total": 4721,
+    "eligible": 3862,
+    "distinct": 3488
+  },
+  "val": {
+    "total": 600,
+    "eligible": 520,
+    "distinct": 458
+  },
+  "remaining": {
+    "total": 18,
+    "eligible": 15
+  }
+}

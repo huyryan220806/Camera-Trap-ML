@@ -1,0 +1,13 @@
+{
+  "seed": 43,
+  "epochs": 10,
+  "sequence_batch": 64,
+  "extract_batch": 8,
+  "lr": 2e-06,
+  "patience": 3,
+  "fold": 0,
+  "manifest": "27f26baf1e3f517e4ae6108e6114cbd06f1155d038afb371e2dfc30a2d5cf7bc",
+  "model_sha256": "d099632044e92a0446869e06e5eb282e24706d5266b4acf5b42f5f23e2b50ade",
+  "binding": "ca336fb8d9997a13cab98eff53c7321dba03a75de4e81c1ac830e828d1c8a6af",
+  "method": "SWG SpeciesNet v4.0.3a + Dussert-style MCA (1 block, 8 heads)"
+}

@@ -1,0 +1,19 @@
+{
+  "notebook_sha256": "f752026f42095b3e13f5eb97f4bc907eb8c9c765e90e4a687e39c50471e535fa",
+  "code_cells": 9,
+  "embedded_sources": {
+    "colab_base.py": "dfc4e7d32e19c8bcfa97006fc933b562a7c9ba24f5fb415761a1071f1b245e05",
+    "colab_multiview.py": "ed2e561d15abec5cdbbc296f192b0f8d3725c912e6b3ae36bbff3a0b2f46d155",
+    "predict_colab_multiview.py": "ee18fb433ce051fed616b03799e2285dbec463e041cdee4a28614e60f3011089"
+  },
+  "local_full_replay": "PASS",
+  "colab_runtime_executed": false,
+  "test_evaluated": false,
+  "optional_prediction": {
+    "crops": 2,
+    "top3_species_match": true,
+    "max_abs_top3_score_delta": 1.6376146205754338e-07
+  },
+  "status": "PASS",
+  "local_install_and_export_with_actual_C05A_zip": true
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "command": ".venv-r7/Scripts/python.exe -X utf8 -m unittest tests.test_colab_dino -v",
+  "tests_passed": 9,
+  "tests_seconds": 6.354,
+  "covered": [
+    "scheduler final epoch updates",
+    "parent-balanced microbatch gradients",
+    "parent metrics and 8 classes",
+    "resume committed epoch",
+    "resume partial epoch",
+    "corrupt backup fallback",
+    "freezing/dropout/eval RNG",
+    "healing interrupted best export",
+    "config validation"
+  ],
+  "full_training_executed": false,
+  "test_evaluated": false
+}

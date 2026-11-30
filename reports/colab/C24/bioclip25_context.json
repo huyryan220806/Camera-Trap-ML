@@ -1,0 +1,47 @@
+{
+  "model": "BioCLIP 2.5 Huge",
+  "protocol": "0.75 focal + 0.25 own peer where present, then within-burst pool",
+  "fraction": 0.25,
+  "peers_sha256": "4b76a5685c9fb88dcca204e438f6e4cd5991705952c4483f0651aa2ed9f65062",
+  "probe_sha256": "b10cdac08c84d67b25617df415b156b44823756a4ada60e293b2f0b22dfbfd57",
+  "available_crops": 587,
+  "available_images": 520,
+  "test_evaluated": false,
+  "single": {
+    "accuracy": 0.84,
+    "macro_f1": 0.8395798960433438,
+    "image_balanced_crop_ce": 0.4858617923304093,
+    "images": 600,
+    "crops": 680,
+    "correct": 504,
+    "correct_per_class": [
+      56,
+      65,
+      54,
+      65,
+      64,
+      60,
+      74,
+      66
+    ]
+  },
+  "sequence": {
+    "accuracy": 0.8483333333333334,
+    "macro_f1": 0.8480946170633692,
+    "image_balanced_crop_ce": 0.47290372444783885,
+    "images": 600,
+    "crops": 680,
+    "correct": 509,
+    "correct_per_class": [
+      57,
+      65,
+      55,
+      66,
+      65,
+      61,
+      74,
+      66
+    ]
+  },
+  "predictions_sha256": "0669aa3daa26d8f26cb5d6c8728700e6d837db117700f18d0058540690f310b6"
+}

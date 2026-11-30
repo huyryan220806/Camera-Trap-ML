@@ -1,0 +1,122 @@
+test_none_and_eval_are_identical_to_frozen_preprocessing (tests.test_colab_dino_augment.AugmentTests.test_none_and_eval_are_identical_to_frozen_preprocessing) ... ok
+COLAB_AUG_TEST epoch 1/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+COLAB_AUG_TEST epoch 2/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+COLAB_AUG_TEST epoch 3/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+Epoch 0 audit: R0 train/validation, eval mode; no optimizer update
+COLAB_AUG_TEST epoch 1/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+COLAB_AUG_TEST epoch 2/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+COLAB_AUG_TEST epoch 3/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+test_none_training_matches_C01S_despite_epoch_zero_evaluation (tests.test_colab_dino_augment.AugmentTests.test_none_training_matches_C01S_despite_epoch_zero_evaluation) ... ok
+Epoch 0 audit: R0 train/validation, eval mode; no optimizer update
+COLAB_AUG_TEST epoch 1/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+COLAB_AUG_TEST epoch 2/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+COLAB_AUG_TEST epoch 3/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+Epoch 0 audit: R0 train/validation, eval mode; no optimizer update
+COLAB_AUG_TEST epoch 1/3
+COLAB_AUG_TEST epoch 1/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+COLAB_AUG_TEST epoch 2/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+COLAB_AUG_TEST epoch 3/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+Epoch 0 audit: R0 train/validation, eval mode; no optimizer update
+COLAB_AUG_TEST epoch 1/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.0000, val F1=0.000000, best epoch=1
+COLAB_AUG_TEST epoch 2/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.0000, val F1=0.000000, best epoch=1
+COLAB_AUG_TEST epoch 3/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.0000, val F1=0.000000, best epoch=1
+Epoch 0 audit: R0 train/validation, eval mode; no optimizer update
+COLAB_AUG_TEST epoch 1/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.0000, val F1=0.000000, best epoch=1
+COLAB_AUG_TEST epoch 2/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.0000, val F1=0.000000, best epoch=1
+COLAB_AUG_TEST epoch 3/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.0000, val F1=0.000000, best epoch=1
+test_photometric_resume_after_partial_and_completed_epoch (tests.test_colab_dino_augment.AugmentTests.test_photometric_resume_after_partial_and_completed_epoch) ... ok
+Epoch 0 audit: R0 train/validation, eval mode; no optimizer update
+COLAB_AUG_TEST epoch 1/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+COLAB_AUG_TEST epoch 2/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+COLAB_AUG_TEST epoch 3/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+test_recipe_change_is_rejected_for_resume (tests.test_colab_dino_augment.AugmentTests.test_recipe_change_is_rejected_for_resume) ... ok
+Epoch 0 audit: R0 train/validation, eval mode; no optimizer update
+COLAB_AUG_TEST epoch 1/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+COLAB_AUG_TEST epoch 2/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+COLAB_AUG_TEST epoch 3/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+Epoch 0 audit: R0 train/validation, eval mode; no optimizer update
+Epoch 0 audit: R0 train/validation, eval mode; no optimizer update
+COLAB_AUG_TEST epoch 1/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+COLAB_AUG_TEST epoch 2/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+COLAB_AUG_TEST epoch 3/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+test_resume_interrupted_epoch_zero_audit (tests.test_colab_dino_augment.AugmentTests.test_resume_interrupted_epoch_zero_audit) ... ok
+Epoch 0 audit: R0 train/validation, eval mode; no optimizer update
+COLAB_AUG_TEST epoch 1/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+COLAB_AUG_TEST epoch 2/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+COLAB_AUG_TEST epoch 3/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.2000, val F1=0.041667, best epoch=1
+Epoch 0 audit: R0 train/validation, eval mode; no optimizer update
+COLAB_AUG_TEST epoch 1/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.0000, val F1=0.000000, best epoch=1
+COLAB_AUG_TEST epoch 2/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.0000, val F1=0.000000, best epoch=1
+COLAB_AUG_TEST epoch 3/3
+  full train eval + validation (FP32, no augmentation)
+  train acc=0.1250, val acc=0.0000, val F1=0.000000, best epoch=1
+test_validation_labels_cannot_change_optimizer_updates (tests.test_colab_dino_augment.AugmentTests.test_validation_labels_cannot_change_optimizer_updates) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 10.990s
+
+OK

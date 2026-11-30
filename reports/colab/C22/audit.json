@@ -1,0 +1,224 @@
+{
+  "c21_changes": {
+    "fixed": 8,
+    "regressed": 12,
+    "paired_site_interval": [
+      [
+        -0.024712036316237328,
+        -0.02566868369763993,
+        -0.05372894927828815
+      ],
+      [
+        0.011828117413821037,
+        0.0148547028468898,
+        0.002208292745715189
+      ]
+    ]
+  },
+  "runs": {
+    "control": {
+      "single": {
+        "fixed": 4,
+        "regressed": 1,
+        "paired_site_interval": [
+          [
+            -0.0017543859649122862,
+            -0.0035090753947673915,
+            -0.014097929663587023
+          ],
+          [
+            0.01245551601423489,
+            0.015397517160125149,
+            -0.0018208983510127966
+          ]
+        ],
+        "pair_confusions": [
+          8,
+          2
+        ],
+        "passes_original": 0,
+        "passes_expanded": 0,
+        "checkpoint_passes": false,
+        "epoch": 28
+      },
+      "sequence": {
+        "fixed": 3,
+        "regressed": 1,
+        "paired_site_interval": [
+          [
+            -0.003115508177570092,
+            -0.004646797247480161,
+            -0.013975874058990355
+          ],
+          [
+            0.009724755028481392,
+            0.012041358881181664,
+            -0.0017963807055705976
+          ]
+        ],
+        "pair_confusions": [
+          8,
+          2
+        ],
+        "passes_original": 0,
+        "passes_expanded": 0,
+        "checkpoint_passes": false,
+        "epoch": 28
+      }
+    },
+    "expanded": {
+      "single": {
+        "fixed": 3,
+        "regressed": 1,
+        "paired_site_interval": [
+          [
+            -0.0030771604938271717,
+            -0.0050432195937843375,
+            -0.01239351661842277
+          ],
+          [
+            0.00990099009900991,
+            0.011902008131411805,
+            -0.0012263234373781043
+          ]
+        ],
+        "pair_confusions": [
+          9,
+          2
+        ],
+        "passes_original": 0,
+        "passes_expanded": 0,
+        "checkpoint_passes": false,
+        "epoch": 31
+      },
+      "sequence": {
+        "fixed": 2,
+        "regressed": 1,
+        "paired_site_interval": [
+          [
+            -0.003643153444218494,
+            -0.006310368329695123,
+            -0.012361113397770284
+          ],
+          [
+            0.0069453534031413385,
+            0.008371341657140378,
+            -0.001168133133129133
+          ]
+        ],
+        "pair_confusions": [
+          9,
+          2
+        ],
+        "passes_original": 0,
+        "passes_expanded": 0,
+        "checkpoint_passes": false,
+        "epoch": 31
+      }
+    },
+    "independent": {
+      "single": {
+        "fixed": 2,
+        "regressed": 4,
+        "paired_site_interval": [
+          [
+            -0.007669301557338323,
+            -0.0089709381008078,
+            -0.001231269692407144
+          ],
+          [
+            0.0,
+            0.0,
+            0.01065362229148607
+          ]
+        ],
+        "pair_confusions": [
+          12,
+          3
+        ],
+        "passes_original": 0,
+        "passes_expanded": 0,
+        "checkpoint_passes": false,
+        "epoch": 40
+      },
+      "sequence": {
+        "fixed": 2,
+        "regressed": 4,
+        "paired_site_interval": [
+          [
+            -0.007669301557338323,
+            -0.008999336185718479,
+            -0.001218474374573783
+          ],
+          [
+            0.0,
+            0.0,
+            0.010593356315615851
+          ]
+        ],
+        "pair_confusions": [
+          12,
+          2
+        ],
+        "passes_original": 0,
+        "passes_expanded": 0,
+        "checkpoint_passes": false,
+        "epoch": 40
+      }
+    },
+    "C13_expanded": {
+      "single": {
+        "fixed": 5,
+        "regressed": 5,
+        "paired_site_interval": [
+          [
+            -0.012759680205451101,
+            -0.013675969529626757,
+            -0.02047107172848621
+          ],
+          [
+            0.013207937002962732,
+            0.01599908476003077,
+            0.0010259744985788848
+          ]
+        ],
+        "pair_confusions": [
+          7,
+          2
+        ],
+        "passes_original": 0,
+        "passes_expanded": 0,
+        "checkpoint_passes": false,
+        "epoch": 31
+      },
+      "sequence": {
+        "fixed": 3,
+        "regressed": 6,
+        "paired_site_interval": [
+          [
+            -0.018868610136024568,
+            -0.01968392766785919,
+            -0.019925425027946496
+          ],
+          [
+            0.0082375721097646,
+            0.010764649566091708,
+            0.0014409245313241274
+          ]
+        ],
+        "pair_confusions": [
+          8,
+          2
+        ],
+        "passes_original": 0,
+        "passes_expanded": 0,
+        "checkpoint_passes": false,
+        "epoch": 31
+      }
+    }
+  },
+  "screen": {
+    "duplicate_frame": 65,
+    "retained": 319
+  }
+}
