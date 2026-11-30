@@ -1,7 +1,35 @@
-# CameraTrapML
+![Python](https://img.shields.io/badge/Python_3.12-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![torchvision](https://img.shields.io/badge/torchvision-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square) ![Pillow](https://img.shields.io/badge/Pillow-3776AB?style=flat-square) ![timm](https://img.shields.io/badge/timm-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![OpenCLIP](https://img.shields.io/badge/OpenCLIP-412991?style=flat-square) ![safetensors](https://img.shields.io/badge/safetensors-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![MegaDetector](https://img.shields.io/badge/MegaDetector_v5a-2E7D32?style=flat-square) ![DINOv3](https://img.shields.io/badge/DINOv3-0467DF?style=flat-square&logo=meta&logoColor=white) ![SpeciesNet](https://img.shields.io/badge/SpeciesNet-4285F4?style=flat-square&logo=google&logoColor=white) ![JSON Schema](https://img.shields.io/badge/JSON_Schema-000000?style=flat-square&logo=json&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-Đồ án **Học máy và ứng dụng**: nhận dạng 8 loài động vật từ ảnh bẫy camera tại
-Trường Sơn (dữ liệu [SWG](https://lila.science/datasets/swg-camera-traps)).
+# CameraTrapML — Học Máy Và Ứng Dụng
+
+Đồ án môn Học Máy Và Ứng Dụng tại Trường Đại học Văn Lang: **ứng dụng học máy trong
+giám sát và nhận dạng động vật quý hiếm tại khu vực Trường Sơn từ ảnh bẫy camera**.
+Nhận dạng 8 loài từ dữ liệu [SWG](https://lila.science/datasets/swg-camera-traps).
+
+- **Thành viên:**
+
+  | Họ và tên | MSSV |
+  | --- | --- |
+  | Nguyễn Đình Huy | 2474802010140 |
+  | Huỳnh Hữu Phúc | 2474802010314 |
+  | Huỳnh Hữu Phúc | 2474802010313 |
+  | Lê Quyết Tiến | 2474802010386 |
+
+- **Môn:** Học Máy Và Ứng Dụng
+- **LHP:** 261_71ITAI41203_0101
+- **GVHD:** ThS. Nguyễn Thái Anh ([GitHub](https://github.com/AnhNguyenVLU))
+
+## Công cụ và thư viện
+
+| Nhóm | Sử dụng |
+| --- | --- |
+| Ngôn ngữ | Python 3.12; HTML, CSS, JavaScript cho web demo |
+| Học sâu | PyTorch, torchvision, timm, OpenCLIP, safetensors |
+| Mô hình nền | MegaDetector v5a (phát hiện động vật), ResNet18 (B1/B2), DINOv3/DINOv2, BioCLIP 2, SigLIP 2, Google SpeciesNet v4.0.3a |
+| Xử lý dữ liệu và học máy | NumPy, Pandas, SciPy, scikit-learn, threadpoolctl, Pillow, ijson |
+| Trực quan hóa | Matplotlib, Seaborn |
+| Kiểm tra và hạ tầng | unittest, JSON Schema (jsonschema), requests, Google Colab (GPU), Git/GitHub |
+
 Nhánh `main` chỉ giữ phần lõi để chạy: dữ liệu đã khóa, mã huấn luyện/đánh giá,
 web demo, chuỗi mô hình C24 → C26 và báo cáo kết quả cuối.
 
