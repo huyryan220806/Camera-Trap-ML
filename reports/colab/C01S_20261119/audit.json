@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "archive_sha256": "c20963444cfed7d5687c443f4ff2f38732930a7946560588199df5124faaa9fd",
+  "best_model_sha256": "887ef5eb4fd7d1fb3c9897261b40b59bd26b398106cc7a922c6ef4ac414565da",
+  "code_sha256": "a13ffba1187b8fefcc5628caa7be2d1b47f43025999844351ab43ecbdb725cf6",
+  "run_id": "COLAB_C01S_seed43",
+  "completed_epochs": 18,
+  "best_epoch": {
+    "epoch": 13,
+    "train_loss_online": 0.2338050144491858,
+    "train_eval": {
+      "image_balanced_crop_ce": 0.22513126988718166,
+      "accuracy": 0.9404145077720207,
+      "macro_f1": 0.941165486887807,
+      "images": 4246,
+      "crops": 4729
+    },
+    "validation": {
+      "image_balanced_crop_ce": 0.4202151873129317,
+      "accuracy": 0.865,
+      "macro_f1": 0.8641160524706128,
+      "images": 600,
+      "crops": 680
+    },
+    "learning_rates": [
+      3.7725725642960047e-06,
+      3.7725725642960047e-06,
+      3.772572564296005e-05,
+      3.772572564296005e-05
+    ],
+    "seconds": 151.2926601869999
+  },
+  "minimum_val_ce_epoch": 13,
+  "correct": 519,
+  "errors": 81,
+  "gap_accuracy_pp": 7.5414507772020745,
+  "frozen_tensors_unchanged": true,
+  "updated_tensor_count": 30,
+  "zero_lr_epochs": [],
+  "colab_replay": "PASS",
+  "colab_replay_max_logit_delta": 0.0,
+  "audit_scope": "Hashes, safe checkpoint tensors, freezing, metrics recomputed from saved logits. No fresh inference.",
+  "test_evaluated": false,
+  "comparison": {
+    "reference": "COLAB_C01_seed43",
+    "metric_delta": {
+      "image_balanced_crop_ce": -0.001893445756769585,
+      "accuracy": 0.0,
+      "macro_f1": 0.00012350629072843677
+    },
+    "different_predictions": 3,
+    "fixed_errors": 1,
+    "new_errors": 1
+  }
+}

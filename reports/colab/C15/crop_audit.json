@@ -1,0 +1,8 @@
+{
+  "locked_crops": 5409,
+  "added_crops": 83,
+  "all_locked_train_val_frame_hashes_covered": true,
+  "phash_max": 4,
+  "dhash_max": 8,
+  "pairs": []
+}

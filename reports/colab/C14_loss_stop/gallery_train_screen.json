@@ -1,0 +1,53 @@
+{
+  "train_reference": {
+    "accuracy": 0.9112105511069242,
+    "macro_f1": 0.9114616817698961,
+    "image_balanced_crop_ce": 0.30697973934988837,
+    "images": 4246,
+    "crops": 4729,
+    "correct": 3869
+  },
+  "train_held_site_gallery": {
+    "accuracy": 0.9112105511069242,
+    "macro_f1": 0.9114616817698961,
+    "image_balanced_crop_ce": 0.30697973934988837,
+    "images": 4246,
+    "crops": 4729,
+    "correct": 3869
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "temperature": 0.041972025391207396,
+      "alpha": 0.0,
+      "held_locations": 108
+    },
+    {
+      "fold": 1,
+      "temperature": 0.04177307075686785,
+      "alpha": 0.0,
+      "held_locations": 106
+    },
+    {
+      "fold": 2,
+      "temperature": 0.0418090987447758,
+      "alpha": 0.0,
+      "held_locations": 106
+    },
+    {
+      "fold": 3,
+      "temperature": 0.04187641555012111,
+      "alpha": 0.0,
+      "held_locations": 107
+    },
+    {
+      "fold": 4,
+      "temperature": 0.042234021829785966,
+      "alpha": 0.0,
+      "held_locations": 113
+    }
+  ],
+  "advance": false,
+  "validation_scores_used": false,
+  "test_used": false
+}

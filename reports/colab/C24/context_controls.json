@@ -1,0 +1,238 @@
+{
+  "models": {
+    "DINOv2-L/14": {
+      "single": {
+        "accuracy": 0.9116666666666666,
+        "macro_f1": 0.9110331838341316,
+        "image_balanced_crop_ce": 0.308780096000982,
+        "images": 600,
+        "crops": 680,
+        "correct": 547,
+        "correct_per_class": [
+          59,
+          67,
+          64,
+          72,
+          72,
+          66,
+          74,
+          73
+        ]
+      },
+      "sequence": {
+        "accuracy": 0.9233333333333333,
+        "macro_f1": 0.9226689711961824,
+        "image_balanced_crop_ce": 0.30063282443494854,
+        "images": 600,
+        "crops": 680,
+        "correct": 554,
+        "correct_per_class": [
+          59,
+          69,
+          64,
+          73,
+          74,
+          68,
+          74,
+          73
+        ]
+      }
+    },
+    "BioCLIP 2": {
+      "single": {
+        "accuracy": 0.8383333333333334,
+        "macro_f1": 0.8395836132487888,
+        "image_balanced_crop_ce": 0.49771532076500574,
+        "images": 600,
+        "crops": 680,
+        "correct": 503,
+        "correct_per_class": [
+          56,
+          61,
+          58,
+          66,
+          64,
+          59,
+          73,
+          66
+        ]
+      },
+      "sequence": {
+        "accuracy": 0.8583333333333333,
+        "macro_f1": 0.8589765766363705,
+        "image_balanced_crop_ce": 0.48490629207990243,
+        "images": 600,
+        "crops": 680,
+        "correct": 515,
+        "correct_per_class": [
+          56,
+          65,
+          59,
+          68,
+          68,
+          60,
+          73,
+          66
+        ]
+      }
+    },
+    "SigLIP 2 B/16": {
+      "single": {
+        "accuracy": 0.8033333333333333,
+        "macro_f1": 0.8043829709677877,
+        "image_balanced_crop_ce": 0.6633437702202167,
+        "images": 600,
+        "crops": 680,
+        "correct": 482,
+        "correct_per_class": [
+          54,
+          63,
+          53,
+          60,
+          60,
+          56,
+          70,
+          66
+        ]
+      },
+      "sequence": {
+        "accuracy": 0.81,
+        "macro_f1": 0.8107646524842536,
+        "image_balanced_crop_ce": 0.645285122585555,
+        "images": 600,
+        "crops": 680,
+        "correct": 486,
+        "correct_per_class": [
+          53,
+          62,
+          53,
+          61,
+          60,
+          60,
+          71,
+          66
+        ]
+      }
+    },
+    "DINOv2 + BioCLIP 2": {
+      "single": {
+        "accuracy": 0.9166666666666666,
+        "macro_f1": 0.9161303446621671,
+        "image_balanced_crop_ce": 0.3195112613186919,
+        "images": 600,
+        "crops": 680,
+        "correct": 550,
+        "correct_per_class": [
+          61,
+          67,
+          63,
+          72,
+          73,
+          67,
+          74,
+          73
+        ]
+      },
+      "sequence": {
+        "accuracy": 0.9283333333333333,
+        "macro_f1": 0.9276210203302709,
+        "image_balanced_crop_ce": 0.3106060530572154,
+        "images": 600,
+        "crops": 680,
+        "correct": 557,
+        "correct_per_class": [
+          61,
+          70,
+          63,
+          73,
+          74,
+          69,
+          74,
+          73
+        ]
+      }
+    },
+    "C23": {
+      "single": {
+        "accuracy": 0.9116666666666666,
+        "macro_f1": 0.911486933948322,
+        "image_balanced_crop_ce": 0.3191479390222694,
+        "images": 600,
+        "crops": 680,
+        "correct": 547,
+        "correct_per_class": [
+          60,
+          69,
+          63,
+          71,
+          74,
+          65,
+          73,
+          72
+        ]
+      },
+      "sequence": {
+        "accuracy": 0.92,
+        "macro_f1": 0.9196128220161354,
+        "image_balanced_crop_ce": 0.31184587876651326,
+        "images": 600,
+        "crops": 680,
+        "correct": 552,
+        "correct_per_class": [
+          60,
+          71,
+          63,
+          72,
+          74,
+          67,
+          73,
+          72
+        ]
+      }
+    },
+    "BioCLIP 2 zero-shot": {
+      "single": {
+        "accuracy": 0.6866666666666666,
+        "macro_f1": 0.695884616963006,
+        "image_balanced_crop_ce": 0.805541800930242,
+        "images": 600,
+        "crops": 680,
+        "correct": 412,
+        "correct_per_class": [
+          54,
+          48,
+          37,
+          47,
+          62,
+          39,
+          71,
+          54
+        ]
+      },
+      "sequence": {
+        "accuracy": 0.705,
+        "macro_f1": 0.7124682816806249,
+        "image_balanced_crop_ce": 0.7764506007798603,
+        "images": 600,
+        "crops": 680,
+        "correct": 423,
+        "correct_per_class": [
+          54,
+          54,
+          39,
+          46,
+          66,
+          38,
+          72,
+          54
+        ]
+      }
+    }
+  },
+  "protocol": "Common peer predictions from the same frozen DINOv2-L/14 probe for all focal classifiers",
+  "peer_view": 0.25,
+  "fallback": "Original scores when no peer",
+  "prediction_sha": "367c7c0c06174fb23d0fc8a35b796192c86ff7241deeeffdb371e50124d12359",
+  "evidence_sha": "77a53b6db2cd731b3f090683c7795138d123151a9f99b0436fde6b5ae1d8afbe",
+  "test_evaluated": false
+}

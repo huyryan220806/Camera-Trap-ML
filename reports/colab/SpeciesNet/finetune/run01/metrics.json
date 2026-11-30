@@ -1,0 +1,219 @@
+{
+  "single": {
+    "correct": 573,
+    "images": 600,
+    "crops": 680,
+    "accuracy": 0.955,
+    "macro_f1": 0.9551168365264904,
+    "image_balanced_crop_ce": 0.2540566813698518,
+    "correct_per_class": [
+      69,
+      72,
+      71,
+      74,
+      71,
+      71,
+      74,
+      71
+    ],
+    "confusion_matrix": [
+      [
+        69,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        72,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        71,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        74,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        71,
+        3,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        2,
+        71,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        74,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        71
+      ]
+    ]
+  },
+  "sequence": {
+    "correct": 576,
+    "images": 600,
+    "crops": 680,
+    "accuracy": 0.96,
+    "macro_f1": 0.9600510739665217,
+    "image_balanced_crop_ce": 0.24203941429587156,
+    "correct_per_class": [
+      69,
+      74,
+      71,
+      74,
+      72,
+      71,
+      74,
+      71
+    ],
+    "confusion_matrix": [
+      [
+        69,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        74,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        71,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        74,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        72,
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        2,
+        71,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        74,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        71
+      ]
+    ]
+  },
+  "selected_epoch": 5,
+  "mode": "finetune",
+  "taxonomy": "eight SWG classes",
+  "test_evaluated": false,
+  "weights_sha256": "d099632044e92a0446869e06e5eb282e24706d5266b4acf5b42f5f23e2b50ade",
+  "device": "NVIDIA L4",
+  "torch_version": "2.14.1+cu130",
+  "class_order": [
+    "muntiacus;vuquangensis",
+    "nesolagus;timminsi",
+    "rusa;unicolor",
+    "capricornis;milneedwardsii",
+    "paradoxurus;hermaphroditus",
+    "paguma;larvata",
+    "lophura;nycthemera",
+    "sus;scrofa"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "counts": {
+    "train": {
+      "images": 4721,
+      "focal_crops": 5211,
+      "distinct_peer_frames": 3488,
+      "available_images": 3862,
+      "available_crops": 4279,
+      "fallback_images": 859,
+      "fallback_crops": 932
+    },
+    "val": {
+      "images": 600,
+      "focal_crops": 680,
+      "distinct_peer_frames": 458,
+      "available_images": 520,
+      "available_crops": 587,
+      "fallback_images": 80,
+      "fallback_crops": 93
+    }
+  },
+  "cross_split_exact": {
+    "frames_sha256": [],
+    "frames_pixel_sha256": [],
+    "crops_sha256": [],
+    "crops_pixel_sha256": []
+  },
+  "cross_split_full_frame_near_pairs": [],
+  "near_rule": "pHash64 distance <=4 and dHash128 distance <=8; candidate, requires inspection",
+  "geometry": "Reprojected every selected focal box and compared saved peer crop decoded RGB",
+  "peer_selection": "No neighbor species labels and no neighbor ground-truth boxes",
+  "bounds_limit": "Crop projected from the focal frame; moving animal can leave it",
+  "source_files": {
+    "train": "748e8b08f4f08c269383b638c5c049eac4c7f8be3d83f57e4042fd69053bdfbc",
+    "val": "4b76a5685c9fb88dcca204e438f6e4cd5991705952c4483f0651aa2ed9f65062"
+  },
+  "inventory_sha256": "26df45f10c37d781aefddf0f43bac032c555144ed928132e88a9e88fbc78fe03",
+  "test_evaluated": false
+}

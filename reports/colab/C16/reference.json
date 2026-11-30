@@ -1,0 +1,386 @@
+{
+  "C15_43": {
+    "point": {
+      "epoch": 16,
+      "train": {
+        "accuracy": 0.9396112910689496,
+        "macro_f1": 0.9397531013715548,
+        "image_balanced_crop_ce": 0.2764987883942451,
+        "images": 4322,
+        "crops": 4812,
+        "correct": 4061
+      },
+      "train_original": {
+        "accuracy": 0.9387658973151202,
+        "macro_f1": 0.9389250393889972,
+        "image_balanced_crop_ce": 0.2786223550737627,
+        "images": 4246,
+        "crops": 4729,
+        "correct": 3986
+      },
+      "val": {
+        "accuracy": 0.9,
+        "macro_f1": 0.899127450675691,
+        "image_balanced_crop_ce": 0.3840496100568537,
+        "images": 600,
+        "crops": 680,
+        "correct": 540
+      },
+      "loss_wait": 2,
+      "accuracy_down": 0,
+      "f1_down": 0,
+      "eligible": true,
+      "reason": null
+    },
+    "val": {
+      "by_class": {
+        "0": {
+          "images": 75,
+          "errors": 15,
+          "ce": 0.5869318715690098
+        },
+        "1": {
+          "images": 75,
+          "errors": 2,
+          "ce": 0.2433276246265908
+        },
+        "2": {
+          "images": 75,
+          "errors": 14,
+          "ce": 0.641952201041752
+        },
+        "3": {
+          "images": 75,
+          "errors": 2,
+          "ce": 0.2204282581949309
+        },
+        "4": {
+          "images": 75,
+          "errors": 6,
+          "ce": 0.33824568701440616
+        },
+        "5": {
+          "images": 75,
+          "errors": 14,
+          "ce": 0.4764722311021213
+        },
+        "6": {
+          "images": 75,
+          "errors": 1,
+          "ce": 0.13712116075547398
+        },
+        "7": {
+          "images": 75,
+          "errors": 6,
+          "ce": 0.4279178461505448
+        }
+      },
+      "sites": 102,
+      "sites_with_errors": 33,
+      "highest_error_counts": [
+        {
+          "location": "loc_0506",
+          "errors": 5,
+          "images": 22
+        },
+        {
+          "location": "loc_0287",
+          "errors": 5,
+          "images": 13
+        },
+        {
+          "location": "loc_0236",
+          "errors": 5,
+          "images": 17
+        },
+        {
+          "location": "loc_0537",
+          "errors": 4,
+          "images": 12
+        },
+        {
+          "location": "loc_0248",
+          "errors": 3,
+          "images": 19
+        }
+      ]
+    },
+    "train": {
+      "by_class": {
+        "0": {
+          "images": 605,
+          "errors": 42,
+          "ce": 0.2994647624950864
+        },
+        "1": {
+          "images": 360,
+          "errors": 6,
+          "ce": 0.16428466473576617
+        },
+        "2": {
+          "images": 598,
+          "errors": 53,
+          "ce": 0.3639779956679135
+        },
+        "3": {
+          "images": 514,
+          "errors": 32,
+          "ce": 0.3059235001253245
+        },
+        "4": {
+          "images": 547,
+          "errors": 34,
+          "ce": 0.29223607731012524
+        },
+        "5": {
+          "images": 521,
+          "errors": 48,
+          "ce": 0.3396576597313038
+        },
+        "6": {
+          "images": 570,
+          "errors": 9,
+          "ce": 0.11014278080982003
+        },
+        "7": {
+          "images": 607,
+          "errors": 37,
+          "ce": 0.29688537837089385
+        }
+      },
+      "sites": 540,
+      "sites_with_errors": 183,
+      "highest_error_counts": [
+        {
+          "location": "loc_0175",
+          "errors": 6,
+          "images": 68
+        },
+        {
+          "location": "loc_0978",
+          "errors": 5,
+          "images": 17
+        },
+        {
+          "location": "loc_0312",
+          "errors": 4,
+          "images": 73
+        },
+        {
+          "location": "loc_0322",
+          "errors": 4,
+          "images": 16
+        },
+        {
+          "location": "loc_0146",
+          "errors": 4,
+          "images": 38
+        }
+      ]
+    },
+    "distribution": {
+      "supported": true,
+      "train_ce": 0.2764987889471564,
+      "validation_ce": 0.3840496100568538,
+      "standardized_train_ce": 0.28208197142125563,
+      "ce_mix_component": 0.005583182474099224,
+      "ce_within_strata": 0.10196763863559816,
+      "standardized_train_acc": 0.938169973376183,
+      "standardized_train_f1": 0.9381420808668647,
+      "train_mono_share": 0.46217029153169864,
+      "val_mono_share": 0.5516666666666661
+    }
+  },
+  "C15R_43": {
+    "point": {
+      "epoch": 10,
+      "train": {
+        "accuracy": 0.9254974548819991,
+        "macro_f1": 0.926112156005416,
+        "image_balanced_crop_ce": 0.23792984847219348,
+        "images": 4322,
+        "crops": 4812,
+        "correct": 4000
+      },
+      "train_original": {
+        "accuracy": 0.924399434762129,
+        "macro_f1": 0.924954764744743,
+        "image_balanced_crop_ce": 0.24008033272756146,
+        "images": 4246,
+        "crops": 4729,
+        "correct": 3925
+      },
+      "val": {
+        "accuracy": 0.895,
+        "macro_f1": 0.8938012389701451,
+        "image_balanced_crop_ce": 0.3631917206449228,
+        "images": 600,
+        "crops": 680,
+        "correct": 537
+      },
+      "loss_wait": 1,
+      "accuracy_down": 0,
+      "f1_down": 0,
+      "eligible": true,
+      "reason": null
+    },
+    "val": {
+      "by_class": {
+        "0": {
+          "images": 75,
+          "errors": 20,
+          "ce": 0.6061136761642779
+        },
+        "1": {
+          "images": 75,
+          "errors": 3,
+          "ce": 0.21002490587984662
+        },
+        "2": {
+          "images": 75,
+          "errors": 13,
+          "ce": 0.7012704805669727
+        },
+        "3": {
+          "images": 75,
+          "errors": 2,
+          "ce": 0.15781739950422052
+        },
+        "4": {
+          "images": 75,
+          "errors": 4,
+          "ce": 0.2276953802762316
+        },
+        "5": {
+          "images": 75,
+          "errors": 13,
+          "ce": 0.4924081262938392
+        },
+        "6": {
+          "images": 75,
+          "errors": 1,
+          "ce": 0.12599237980037806
+        },
+        "7": {
+          "images": 75,
+          "errors": 7,
+          "ce": 0.384211416673616
+        }
+      },
+      "sites": 102,
+      "sites_with_errors": 32,
+      "highest_error_counts": [
+        {
+          "location": "loc_0506",
+          "errors": 5,
+          "images": 22
+        },
+        {
+          "location": "loc_0287",
+          "errors": 5,
+          "images": 13
+        },
+        {
+          "location": "loc_0236",
+          "errors": 5,
+          "images": 17
+        },
+        {
+          "location": "loc_0511",
+          "errors": 4,
+          "images": 43
+        },
+        {
+          "location": "loc_0537",
+          "errors": 4,
+          "images": 12
+        }
+      ]
+    },
+    "train": {
+      "by_class": {
+        "0": {
+          "images": 605,
+          "errors": 59,
+          "ce": 0.25882725285549296
+        },
+        "1": {
+          "images": 360,
+          "errors": 12,
+          "ce": 0.12460077209239515
+        },
+        "2": {
+          "images": 598,
+          "errors": 69,
+          "ce": 0.3577683060563503
+        },
+        "3": {
+          "images": 514,
+          "errors": 39,
+          "ce": 0.2545953173968903
+        },
+        "4": {
+          "images": 547,
+          "errors": 39,
+          "ce": 0.22311773049549155
+        },
+        "5": {
+          "images": 521,
+          "errors": 49,
+          "ce": 0.2916942073840749
+        },
+        "6": {
+          "images": 570,
+          "errors": 11,
+          "ce": 0.0941072398865961
+        },
+        "7": {
+          "images": 607,
+          "errors": 44,
+          "ce": 0.2543976820119635
+        }
+      },
+      "sites": 540,
+      "sites_with_errors": 216,
+      "highest_error_counts": [
+        {
+          "location": "loc_0146",
+          "errors": 7,
+          "images": 38
+        },
+        {
+          "location": "loc_0107",
+          "errors": 6,
+          "images": 16
+        },
+        {
+          "location": "loc_0175",
+          "errors": 5,
+          "images": 68
+        },
+        {
+          "location": "loc_0262",
+          "errors": 5,
+          "images": 41
+        },
+        {
+          "location": "loc_0978",
+          "errors": 5,
+          "images": 17
+        }
+      ]
+    },
+    "distribution": {
+      "supported": true,
+      "train_ce": 0.23792984878280732,
+      "validation_ce": 0.36319172064492283,
+      "standardized_train_ce": 0.24354237635212456,
+      "ce_mix_component": 0.005612527569317238,
+      "ce_within_strata": 0.11964934429279828,
+      "standardized_train_acc": 0.9236223505426316,
+      "standardized_train_f1": 0.9236852365179399,
+      "train_mono_share": 0.46217029153169864,
+      "val_mono_share": 0.5516666666666661
+    }
+  }
+}

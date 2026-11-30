@@ -1,0 +1,48 @@
+{
+  "reference": "C05A one view",
+  "method": "C07TTA",
+  "images": 600,
+  "locations": 102,
+  "fixed_image_ids": [
+    "c96f21f3-8c29-11eb-83f0-000d3a74c7de",
+    "c97833ef-8c29-11eb-90f7-000d3a74c7de",
+    "ca87fdf4-8c29-11eb-84d6-000d3a74c7de",
+    "cc0a314e-8c29-11eb-9392-000d3a74c7de",
+    "cc246b06-8c29-11eb-9781-000d3a74c7de",
+    "ce191d46-8c29-11eb-8e8d-000d3a74c7de",
+    "cf2db3a4-8c29-11eb-b392-000d3a74c7de",
+    "cfabb4ca-8c29-11eb-ad6e-000d3a74c7de",
+    "d0934cbd-8c29-11eb-91af-000d3a74c7de",
+    "d0ad8884-8c29-11eb-b9a9-000d3a74c7de",
+    "d0bbd317-8c29-11eb-a456-000d3a74c7de",
+    "d111ac09-8c29-11eb-8c3b-000d3a74c7de",
+    "d2158774-8c29-11eb-b197-000d3a74c7de",
+    "d22172f7-8c29-11eb-adca-000d3a74c7de"
+  ],
+  "new_error_image_ids": [
+    "c89809d0-8c29-11eb-a74e-000d3a74c7de",
+    "c96f491f-8c29-11eb-9655-000d3a74c7de",
+    "ccd276a3-8c29-11eb-8566-000d3a74c7de",
+    "cf301233-8c29-11eb-ba3f-000d3a74c7de",
+    "d0934c21-8c29-11eb-8514-000d3a74c7de",
+    "d0e6bb26-8c29-11eb-a906-000d3a74c7de",
+    "d118d19d-8c29-11eb-88c8-000d3a74c7de"
+  ],
+  "wrong_to_different_wrong": 7,
+  "C07P_vs_C05A": {
+    "fixed": 10,
+    "new_errors": 8
+  },
+  "paired_location_bootstrap": {
+    "metric": "change in image accuracy (percentage points)",
+    "estimate": 1.1666666666666667,
+    "percentile95_pp": [
+      -0.1610305958132045,
+      2.5263347900436997
+    ],
+    "seed": 43,
+    "resamples": 20000,
+    "unit": "sample 102 validation locations with replacement; retain all their images and use the same draw for both models",
+    "scope": "descriptive conditional on the models; selection on this validation is not accounted for"
+  }
+}

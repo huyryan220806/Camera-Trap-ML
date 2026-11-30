@@ -1,0 +1,30 @@
+[
+  {
+    "epoch": 1,
+    "training_objective": 0.17091124997393642,
+    "holdout_macro_f1": 0.9595717541512788,
+    "holdout_accuracy": 0.9608695652173913,
+    "holdout_ce": 0.11901034785771718
+  },
+  {
+    "epoch": 2,
+    "training_objective": 0.11729549740653576,
+    "holdout_macro_f1": 0.9579316719956326,
+    "holdout_accuracy": 0.9597826086956521,
+    "holdout_ce": 0.11799652834818584
+  },
+  {
+    "epoch": 3,
+    "training_objective": 0.10997385302520808,
+    "holdout_macro_f1": 0.957509368893554,
+    "holdout_accuracy": 0.9586956521739131,
+    "holdout_ce": 0.11629788624551936
+  },
+  {
+    "epoch": 4,
+    "training_objective": 0.10344420681185422,
+    "holdout_macro_f1": 0.9570832013279729,
+    "holdout_accuracy": 0.9586956521739131,
+    "holdout_ce": 0.11594060988815752
+  }
+]

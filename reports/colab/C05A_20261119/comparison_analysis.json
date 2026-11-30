@@ -1,0 +1,211 @@
+{
+  "pairwise": {
+    "C01S": {
+      "different_predictions": 1,
+      "fixed": 1,
+      "regressions": 0,
+      "changes": [
+        {
+          "image_id": "c89809d0-8c29-11eb-a74e-000d3a74c7de",
+          "true": 4,
+          "old": 7,
+          "new": 4
+        }
+      ]
+    },
+    "C04S": {
+      "different_predictions": 9,
+      "fixed": 5,
+      "regressions": 2,
+      "changes": [
+        {
+          "image_id": "c82a66d8-8c29-11eb-95ec-000d3a74c7de",
+          "true": 0,
+          "old": 2,
+          "new": 0
+        },
+        {
+          "image_id": "c97833ef-8c29-11eb-90f7-000d3a74c7de",
+          "true": 3,
+          "old": 3,
+          "new": 2
+        },
+        {
+          "image_id": "cc22080d-8c29-11eb-b109-000d3a74c7de",
+          "true": 1,
+          "old": 5,
+          "new": 1
+        },
+        {
+          "image_id": "cf1ef238-8c29-11eb-8cf0-000d3a74c7de",
+          "true": 7,
+          "old": 4,
+          "new": 7
+        },
+        {
+          "image_id": "cfabb4ca-8c29-11eb-ad6e-000d3a74c7de",
+          "true": 4,
+          "old": 4,
+          "new": 5
+        },
+        {
+          "image_id": "d0be372c-8c29-11eb-b45e-000d3a74c7de",
+          "true": 2,
+          "old": 7,
+          "new": 0
+        },
+        {
+          "image_id": "d0e6bb26-8c29-11eb-a906-000d3a74c7de",
+          "true": 4,
+          "old": 5,
+          "new": 4
+        },
+        {
+          "image_id": "d118d583-8c29-11eb-a7b0-000d3a74c7de",
+          "true": 3,
+          "old": 1,
+          "new": 3
+        },
+        {
+          "image_id": "d7ff7cb3-8c29-11eb-be9e-000d3a74c7de",
+          "true": 7,
+          "old": 5,
+          "new": 6
+        }
+      ]
+    }
+  },
+  "error_groups": {
+    "C01S": {
+      "all_grayscale_proxy": {
+        "images": 323,
+        "errors": 60
+      },
+      "any_color": {
+        "images": 277,
+        "errors": 21
+      }
+    },
+    "C04S": {
+      "all_grayscale_proxy": {
+        "images": 323,
+        "errors": 63
+      },
+      "any_color": {
+        "images": 277,
+        "errors": 20
+      }
+    },
+    "C05A": {
+      "all_grayscale_proxy": {
+        "images": 323,
+        "errors": 60
+      },
+      "any_color": {
+        "images": 277,
+        "errors": 20
+      }
+    }
+  },
+  "persistent_errors_all_three": 78,
+  "top_confusions": [
+    {
+      "true": "large_antlered_muntjac",
+      "predicted": "sambar",
+      "count": 10
+    },
+    {
+      "true": "masked_palm_civet",
+      "predicted": "common_palm_civet",
+      "count": 8
+    },
+    {
+      "true": "common_palm_civet",
+      "predicted": "masked_palm_civet",
+      "count": 7
+    },
+    {
+      "true": "large_antlered_muntjac",
+      "predicted": "eurasian_wild_pig",
+      "count": 5
+    },
+    {
+      "true": "sambar",
+      "predicted": "large_antlered_muntjac",
+      "count": 4
+    },
+    {
+      "true": "sambar",
+      "predicted": "eurasian_wild_pig",
+      "count": 4
+    },
+    {
+      "true": "masked_palm_civet",
+      "predicted": "eurasian_wild_pig",
+      "count": 4
+    },
+    {
+      "true": "chinese_serow",
+      "predicted": "eurasian_wild_pig",
+      "count": 3
+    }
+  ],
+  "per_class_comparison": {
+    "large_antlered_muntjac": {
+      "support": 75,
+      "C01S_correct": 54,
+      "C04S_correct": 53,
+      "C05A_correct": 54,
+      "C05A_f1": 0.7883211678832117
+    },
+    "annamite_striped_rabbit": {
+      "support": 75,
+      "C01S_correct": 72,
+      "C04S_correct": 71,
+      "C05A_correct": 72,
+      "C05A_f1": 0.9473684210526315
+    },
+    "sambar": {
+      "support": 75,
+      "C01S_correct": 63,
+      "C04S_correct": 63,
+      "C05A_correct": 63,
+      "C05A_f1": 0.8289473684210527
+    },
+    "chinese_serow": {
+      "support": 75,
+      "C01S_correct": 69,
+      "C04S_correct": 69,
+      "C05A_correct": 69,
+      "C05A_f1": 0.92
+    },
+    "common_palm_civet": {
+      "support": 75,
+      "C01S_correct": 65,
+      "C04S_correct": 66,
+      "C05A_correct": 66,
+      "C05A_f1": 0.8741721854304636
+    },
+    "masked_palm_civet": {
+      "support": 75,
+      "C01S_correct": 57,
+      "C04S_correct": 57,
+      "C05A_correct": 57,
+      "C05A_f1": 0.7808219178082192
+    },
+    "silver_pheasant": {
+      "support": 75,
+      "C01S_correct": 72,
+      "C04S_correct": 72,
+      "C05A_correct": 72,
+      "C05A_f1": 0.9536423841059603
+    },
+    "eurasian_wild_pig": {
+      "support": 75,
+      "C01S_correct": 67,
+      "C04S_correct": 66,
+      "C05A_correct": 67,
+      "C05A_f1": 0.8322981366459627
+    }
+  }
+}

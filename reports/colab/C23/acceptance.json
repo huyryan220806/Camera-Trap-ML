@@ -1,0 +1,42 @@
+{
+  "single": {
+    "original": {
+      "per_metric": [
+        40,
+        0,
+        0
+      ],
+      "all_epochs": 0,
+      "last_five": 0
+    },
+    "expanded": {
+      "per_metric": [
+        40,
+        0,
+        0
+      ],
+      "all_epochs": 0,
+      "last_five": 0
+    }
+  },
+  "sequence": {
+    "original": {
+      "per_metric": [
+        40,
+        0,
+        0
+      ],
+      "all_epochs": 0,
+      "last_five": 0
+    },
+    "expanded": {
+      "per_metric": [
+        40,
+        0,
+        0
+      ],
+      "all_epochs": 0,
+      "last_five": 0
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "train_review": 48,
+  "train_review_by_class": {
+    "large_antlered_muntjac": 6,
+    "annamite_striped_rabbit": 6,
+    "sambar": 6,
+    "chinese_serow": 6,
+    "common_palm_civet": 6,
+    "masked_palm_civet": 6,
+    "silver_pheasant": 6,
+    "eurasian_wild_pig": 6
+  },
+  "reserve": 142,
+  "reserve_by_class": {
+    "common_palm_civet": 22,
+    "eurasian_wild_pig": 40,
+    "large_antlered_muntjac": 40,
+    "sambar": 40
+  },
+  "new_sequences": 142,
+  "new_images_used_in_c14": 0
+}

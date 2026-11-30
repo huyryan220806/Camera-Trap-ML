@@ -1,0 +1,33 @@
+{
+  "source_log_sha256": "eddc9eff4a54695a119f35122e1165e66d564b4c5e642ea2ecdcace439308c44",
+  "run_id": "COLAB_C01S_seed43",
+  "epochs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "best_epoch": 13,
+  "selected_by": "maximum validation macro_f1, earliest tie",
+  "smoothed": false,
+  "training_curve": "train_eval, dropout disabled, no augmentation",
+  "files": [
+    "training_history.png",
+    "training_history_full_scale.png"
+  ],
+  "test_evaluated": false
+}

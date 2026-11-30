@@ -1,0 +1,33 @@
+{
+  "baseline_name": "C14B_ValStop_43",
+  "baseline_history_sha256": "5d20377e9da1030ecc6d1501fbe68e2e9838296c1a684725e4e04c7c54a81944",
+  "at_checkpoint": {
+    "epoch": 15,
+    "train": {
+      "accuracy": 0.9086198775317946,
+      "macro_f1": 0.9091906060254866,
+      "image_balanced_crop_ce": 0.28376268193839843,
+      "images": 4246,
+      "crops": 4729,
+      "correct": 3858
+    },
+    "val": {
+      "accuracy": 0.89,
+      "macro_f1": 0.8894547206716779,
+      "image_balanced_crop_ce": 0.37424847498108665,
+      "images": 600,
+      "crops": 680,
+      "correct": 534
+    },
+    "loss_wait": 1,
+    "accuracy_down": 2,
+    "f1_down": 2,
+    "eligible": false,
+    "reason": "validation_score_decline"
+  },
+  "visual_targets": {
+    "loss": 0.29,
+    "accuracy": 0.908,
+    "macro_f1": 0.908
+  }
+}

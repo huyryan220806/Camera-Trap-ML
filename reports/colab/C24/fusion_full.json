@@ -1,0 +1,753 @@
+{
+  "phase": "full",
+  "primary": "sequence",
+  "train_images": 4721,
+  "val_images": 600,
+  "val_sites": 102,
+  "weights": {
+    "branches": [
+      "kernel",
+      "DINOv2",
+      "DINOv3",
+      "BioCLIP2.5"
+    ],
+    "coefficients": [
+      0.42899889097959926,
+      0.3441857034005881,
+      0.1533993469888831,
+      0.07341605863092959
+    ],
+    "c23_fraction": 0.25,
+    "peer_fraction": 0.25,
+    "sources": {
+      "kernel": {
+        "path": "outputs/c24/kernel_2026/predictions.npz",
+        "sha256": "1691798e49c3bbf2a25fc0895da784186f1f407d6888ffce111c2f563752927c"
+      },
+      "DINOv2": {
+        "path": "outputs/c24/kernel/linear.npz",
+        "sha256": "4b69165efbeb81055dbc958555c959b0f8475f5b175b609c6229bab832302ab2"
+      },
+      "DINOv3": {
+        "path": "outputs/c24/dinov3/scores.npz",
+        "sha256": "b639acb3c2cd08061b095be562bbe72f2493cca46fc7c5da49e9718c45d3ae99"
+      },
+      "BioCLIP2.5": {
+        "path": "outputs/c24/bioclip25/probe.npz",
+        "sha256": "b10cdac08c84d67b25617df415b156b44823756a4ada60e293b2f0b22dfbfd57"
+      }
+    },
+    "code": "4461600776d225a3af179d303ad18e19fc2d47a32ad15e597846d5a1a4cce148",
+    "deployment_files": {
+      "outputs/c24/kernel_2026/head.npz": "2e21921877c494696af6ecc7d9c66ad4dc54c060f3f0ed779357b6e9e780f9a7",
+      "outputs/c24/kernel_2026/selection.json": "8c793693c0ba948d9e03da40b570bfa97dc8b41c67065991444d7b674ad86d92",
+      "outputs/c23/head.npz": "794fb45145da89d7700c25e341b0e3a77c9c21b50b75da69fbb79fc28410ea94",
+      "outputs/c22/expanded/head.npz": "9e6154e8d957d839c9af2f932c063770744b4c1323d00498f4b6261a2887a70a",
+      "outputs/c16/fit/C16_43/head.npz": "8657a9b7b8c6a49696a88d756bee66ce72f43defe47016bf6c3a471581c35181",
+      "outputs/c23/benchmark/probe_0.npz": "ffc0713365577f5c11a3c71395b78023bd97f3817f723855c07a9022ccc15027",
+      "outputs/c16/expanded/pack/text.npz": "09595d9f2fe322a73e1f8c205db60ed5f75d2030308ede332a2f97c67698e0e6",
+      "outputs/c13_es_20261122/fit/C13_ES_43/head.npz": "2f397b7ff307338f791a47ee6dc13300a2ca8e6ad9e6b8af8f22f9a384b4557e",
+      "outputs/c24/bioclip25/probe.npz": "b10cdac08c84d67b25617df415b156b44823756a4ada60e293b2f0b22dfbfd57",
+      "outputs/c24/dinov3/scores.npz": "b639acb3c2cd08061b095be562bbe72f2493cca46fc7c5da49e9718c45d3ae99"
+    },
+    "class_map": {
+      "0": "large_antlered_muntjac",
+      "1": "annamite_striped_rabbit",
+      "2": "sambar",
+      "3": "chinese_serow",
+      "4": "common_palm_civet",
+      "5": "masked_palm_civet",
+      "6": "silver_pheasant",
+      "7": "eurasian_wild_pig"
+    },
+    "c23_head_sha": "794fb45145da89d7700c25e341b0e3a77c9c21b50b75da69fbb79fc28410ea94"
+  },
+  "test_evaluated": false,
+  "modes": {
+    "single": {
+      "candidate": {
+        "accuracy": 0.925,
+        "macro_f1": 0.9243847089817957,
+        "image_balanced_crop_ce": 0.2574356816660039,
+        "images": 600,
+        "crops": 680,
+        "correct": 555
+      },
+      "counts": {
+        "images": [
+          75,
+          75,
+          75,
+          75,
+          75,
+          75,
+          75,
+          75
+        ],
+        "correct": [
+          63,
+          70,
+          63,
+          73,
+          74,
+          65,
+          74,
+          73
+        ],
+        "recall": [
+          0.84,
+          0.9333333333333333,
+          0.84,
+          0.9733333333333334,
+          0.9866666666666667,
+          0.8666666666666667,
+          0.9866666666666667,
+          0.9733333333333334
+        ]
+      },
+      "comparisons": {
+        "C23": {
+          "scores": {
+            "accuracy": 0.9066666666666666,
+            "macro_f1": 0.9062394263266793,
+            "image_balanced_crop_ce": 0.31841157982848345,
+            "images": 600,
+            "crops": 680,
+            "correct": 544
+          },
+          "fixed": 15,
+          "regressed": 4,
+          "paired_site_interval": [
+            [
+              0.0016360672614961966,
+              0.0009545574884741039,
+              -0.08719567872240384
+            ],
+            [
+              0.03678779396905519,
+              0.03616716792588309,
+              -0.03580711906566966
+            ]
+          ]
+        },
+        "DINOv2-L/14": {
+          "scores": {
+            "accuracy": 0.905,
+            "macro_f1": 0.9044960020372232,
+            "image_balanced_crop_ce": 0.2884987804411759,
+            "images": 600,
+            "crops": 680,
+            "correct": 543
+          },
+          "fixed": 15,
+          "regressed": 3,
+          "paired_site_interval": [
+            [
+              0.004377369130039803,
+              0.004307034591842124,
+              -0.055811003994379584
+            ],
+            [
+              0.03545135083623199,
+              0.035320000002457955,
+              -0.008510416932406168
+            ]
+          ]
+        },
+        "BioCLIP 2": {
+          "scores": {
+            "accuracy": 0.7966666666666666,
+            "macro_f1": 0.7972760592842081,
+            "image_balanced_crop_ce": 0.5677231565011115,
+            "images": 600,
+            "crops": 680,
+            "correct": 478
+          },
+          "fixed": 81,
+          "regressed": 4,
+          "paired_site_interval": [
+            [
+              0.09615240240240239,
+              0.0976127537624216,
+              -0.36138863966074153
+            ],
+            [
+              0.16042111967664818,
+              0.16375757981316952,
+              -0.2565248702528712
+            ]
+          ]
+        },
+        "SigLIP 2 B/16": {
+          "scores": {
+            "accuracy": 0.7033333333333334,
+            "macro_f1": 0.704454933717023,
+            "image_balanced_crop_ce": 0.8140738920616756,
+            "images": 600,
+            "crops": 680,
+            "correct": 422
+          },
+          "fixed": 137,
+          "regressed": 4,
+          "paired_site_interval": [
+            [
+              0.18359224244210978,
+              0.18751499230301139,
+              -0.6330547634206929
+            ],
+            [
+              0.26037917854759457,
+              0.26495418490669626,
+              -0.4856424488295222
+            ]
+          ]
+        },
+        "DINOv2 + BioCLIP 2": {
+          "scores": {
+            "accuracy": 0.8966666666666666,
+            "macro_f1": 0.8960614264568743,
+            "image_balanced_crop_ce": 0.30174372974223795,
+            "images": 600,
+            "crops": 680,
+            "correct": 538
+          },
+          "fixed": 19,
+          "regressed": 2,
+          "paired_site_interval": [
+            [
+              0.005768129770992456,
+              0.005875856102772584,
+              -0.06503375275690516
+            ],
+            [
+              0.05344973814218769,
+              0.050975439838848675,
+              -0.02538881393627777
+            ]
+          ]
+        },
+        "DINOv3": {
+          "scores": {
+            "accuracy": 0.8583333333333333,
+            "macro_f1": 0.8584866131320418,
+            "image_balanced_crop_ce": 0.4342893470956225,
+            "images": 600,
+            "crops": 680,
+            "correct": 515
+          },
+          "fixed": 52,
+          "regressed": 12,
+          "paired_site_interval": [
+            [
+              0.03833333333333344,
+              0.0379577455550109,
+              -0.22146699537869194
+            ],
+            [
+              0.09935238303596021,
+              0.10009324211422423,
+              -0.13639450872057268
+            ]
+          ]
+        },
+        "BioCLIP2.5": {
+          "scores": {
+            "accuracy": 0.8333333333333334,
+            "macro_f1": 0.833028426508736,
+            "image_balanced_crop_ce": 0.47752873272934343,
+            "images": 600,
+            "crops": 680,
+            "correct": 500
+          },
+          "fixed": 59,
+          "regressed": 4,
+          "paired_site_interval": [
+            [
+              0.0650067427385892,
+              0.06714966365106485,
+              -0.2820476885236716
+            ],
+            [
+              0.1203597450724145,
+              0.125219653236093,
+              -0.1669002483614988
+            ]
+          ]
+        }
+      },
+      "core": {
+        "accuracy": 0.925,
+        "macro_f1": 0.9244124031331382,
+        "image_balanced_crop_ce": 0.2527803525433273,
+        "images": 600,
+        "crops": 680,
+        "correct": 555
+      },
+      "train": {
+        "accuracy": 0.9997881804702393,
+        "macro_f1": 0.9998404467409796,
+        "image_balanced_crop_ce": 0.055650800663408606,
+        "images": 4721,
+        "crops": 5211,
+        "correct": 4720
+      }
+    },
+    "sequence": {
+      "candidate": {
+        "accuracy": 0.9333333333333333,
+        "macro_f1": 0.9326583456380395,
+        "image_balanced_crop_ce": 0.24991595246233336,
+        "images": 600,
+        "crops": 680,
+        "correct": 560
+      },
+      "counts": {
+        "images": [
+          75,
+          75,
+          75,
+          75,
+          75,
+          75,
+          75,
+          75
+        ],
+        "correct": [
+          63,
+          72,
+          63,
+          73,
+          75,
+          67,
+          74,
+          73
+        ],
+        "recall": [
+          0.84,
+          0.96,
+          0.84,
+          0.9733333333333334,
+          1.0,
+          0.8933333333333333,
+          0.9866666666666667,
+          0.9733333333333334
+        ]
+      },
+      "comparisons": {
+        "C23": {
+          "scores": {
+            "accuracy": 0.9166666666666666,
+            "macro_f1": 0.9160292005917472,
+            "image_balanced_crop_ce": 0.30561481677477625,
+            "images": 600,
+            "crops": 680,
+            "correct": 550
+          },
+          "fixed": 13,
+          "regressed": 3,
+          "paired_site_interval": [
+            [
+              0.001584786053882789,
+              0.0004030213797361048,
+              -0.0795840261759107
+            ],
+            [
+              0.03492289257059497,
+              0.033413946884845794,
+              -0.03171491170881866
+            ]
+          ]
+        },
+        "DINOv2-L/14": {
+          "scores": {
+            "accuracy": 0.9166666666666666,
+            "macro_f1": 0.916100532844049,
+            "image_balanced_crop_ce": 0.2798002667869852,
+            "images": 600,
+            "crops": 680,
+            "correct": 550
+          },
+          "fixed": 13,
+          "regressed": 3,
+          "paired_site_interval": [
+            [
+              0.001683150368459155,
+              0.0015087450499389813,
+              -0.05546037419129727
+            ],
+            [
+              0.03220475669764904,
+              0.031080402849572347,
+              -0.007499455160024758
+            ]
+          ]
+        },
+        "BioCLIP 2": {
+          "scores": {
+            "accuracy": 0.8233333333333334,
+            "macro_f1": 0.8227326426486663,
+            "image_balanced_crop_ce": 0.5496211676950583,
+            "images": 600,
+            "crops": 680,
+            "correct": 494
+          },
+          "fixed": 71,
+          "regressed": 5,
+          "paired_site_interval": [
+            [
+              0.07890128293229304,
+              0.08101528417669918,
+              -0.35123390055783316
+            ],
+            [
+              0.14233079482439928,
+              0.14581084891526638,
+              -0.2450061063493417
+            ]
+          ]
+        },
+        "SigLIP 2 B/16": {
+          "scores": {
+            "accuracy": 0.7216666666666667,
+            "macro_f1": 0.7223718107822219,
+            "image_balanced_crop_ce": 0.7882385368905155,
+            "images": 600,
+            "crops": 680,
+            "correct": 433
+          },
+          "fixed": 131,
+          "regressed": 4,
+          "paired_site_interval": [
+            [
+              0.17304484935550643,
+              0.17711492101089654,
+              -0.615475176860418
+            ],
+            [
+              0.2495821373329127,
+              0.2546670911384888,
+              -0.4673862129912078
+            ]
+          ]
+        },
+        "DINOv2 + BioCLIP 2": {
+          "scores": {
+            "accuracy": 0.91,
+            "macro_f1": 0.9091741049750794,
+            "image_balanced_crop_ce": 0.29161581059247405,
+            "images": 600,
+            "crops": 680,
+            "correct": 546
+          },
+          "fixed": 16,
+          "regressed": 2,
+          "paired_site_interval": [
+            [
+              0.0020283975659228792,
+              0.0020841206453814628,
+              -0.062866683926506
+            ],
+            [
+              0.04823288858170315,
+              0.0450091277056819,
+              -0.022742496616300005
+            ]
+          ]
+        },
+        "DINOv3": {
+          "scores": {
+            "accuracy": 0.8583333333333333,
+            "macro_f1": 0.8583807979454481,
+            "image_balanced_crop_ce": 0.4197956118281334,
+            "images": 600,
+            "crops": 680,
+            "correct": 515
+          },
+          "fixed": 53,
+          "regressed": 8,
+          "paired_site_interval": [
+            [
+              0.04753618600903572,
+              0.04734959015740332,
+              -0.21069403001218243
+            ],
+            [
+              0.10400036496350375,
+              0.10619259848078239,
+              -0.1324157870465642
+            ]
+          ]
+        },
+        "BioCLIP2.5": {
+          "scores": {
+            "accuracy": 0.8466666666666667,
+            "macro_f1": 0.8463114761522448,
+            "image_balanced_crop_ce": 0.4620472563863787,
+            "images": 600,
+            "crops": 680,
+            "correct": 508
+          },
+          "fixed": 54,
+          "regressed": 2,
+          "paired_site_interval": [
+            [
+              0.061563419941123715,
+              0.06317137847653555,
+              -0.27353945452283657
+            ],
+            [
+              0.1129369377323877,
+              0.11849875124209658,
+              -0.16087513742153514
+            ]
+          ]
+        }
+      },
+      "core": {
+        "accuracy": 0.935,
+        "macro_f1": 0.9343585737270348,
+        "image_balanced_crop_ce": 0.2449301568698892,
+        "images": 600,
+        "crops": 680,
+        "correct": 561
+      },
+      "train": {
+        "accuracy": 0.9997881804702393,
+        "macro_f1": 0.9998404467409796,
+        "image_balanced_crop_ce": 0.055398171992962285,
+        "images": 4721,
+        "crops": 5211,
+        "correct": 4720
+      }
+    },
+    "neighbor_sequence": {
+      "candidate": {
+        "accuracy": 0.9416666666666667,
+        "macro_f1": 0.9411650736106001,
+        "image_balanced_crop_ce": 0.2756671687359406,
+        "images": 600,
+        "crops": 680,
+        "correct": 565
+      },
+      "counts": {
+        "images": [
+          75,
+          75,
+          75,
+          75,
+          75,
+          75,
+          75,
+          75
+        ],
+        "correct": [
+          65,
+          72,
+          64,
+          73,
+          75,
+          69,
+          74,
+          73
+        ],
+        "recall": [
+          0.8666666666666667,
+          0.96,
+          0.8533333333333334,
+          0.9733333333333334,
+          1.0,
+          0.92,
+          0.9866666666666667,
+          0.9733333333333334
+        ]
+      },
+      "comparisons": {
+        "C23": {
+          "scores": {
+            "accuracy": 0.92,
+            "macro_f1": 0.9196128220161354,
+            "image_balanced_crop_ce": 0.31184587876651326,
+            "images": 600,
+            "crops": 680,
+            "correct": 552
+          },
+          "fixed": 14,
+          "regressed": 1,
+          "paired_site_interval": [
+            [
+              0.00666447368421046,
+              0.0060656236882886995,
+              -0.05091955221356213
+            ],
+            [
+              0.039012184812913596,
+              0.03839495547569883,
+              -0.02137794379714315
+            ]
+          ]
+        },
+        "DINOv2-L/14": {
+          "scores": {
+            "accuracy": 0.9233333333333333,
+            "macro_f1": 0.9226689711961824,
+            "image_balanced_crop_ce": 0.30063282443494854,
+            "images": 600,
+            "crops": 680,
+            "correct": 554
+          },
+          "fixed": 11,
+          "regressed": 0,
+          "paired_site_interval": [
+            [
+              0.007054673721340388,
+              0.0077185080315518495,
+              -0.04487725134117976
+            ],
+            [
+              0.029641185647425797,
+              0.03006116451683572,
+              -0.007373595955149988
+            ]
+          ]
+        },
+        "BioCLIP 2": {
+          "scores": {
+            "accuracy": 0.8583333333333333,
+            "macro_f1": 0.8589765766363705,
+            "image_balanced_crop_ce": 0.48490629207990243,
+            "images": 600,
+            "crops": 680,
+            "correct": 515
+          },
+          "fixed": 51,
+          "regressed": 1,
+          "paired_site_interval": [
+            [
+              0.05823618934974502,
+              0.057672143170302816,
+              -0.2467119020775525
+            ],
+            [
+              0.10824800403069525,
+              0.10987838418242872,
+              -0.16864168372003538
+            ]
+          ]
+        },
+        "SigLIP 2 B/16": {
+          "scores": {
+            "accuracy": 0.81,
+            "macro_f1": 0.8107646524842536,
+            "image_balanced_crop_ce": 0.645285122585555,
+            "images": 600,
+            "crops": 680,
+            "correct": 486
+          },
+          "fixed": 86,
+          "regressed": 7,
+          "paired_site_interval": [
+            [
+              0.09732747060037134,
+              0.09840291763860874,
+              -0.42293390700577826
+            ],
+            [
+              0.16717336882540507,
+              0.17261766182318922,
+              -0.3199831171886478
+            ]
+          ]
+        },
+        "DINOv2 + BioCLIP 2": {
+          "scores": {
+            "accuracy": 0.9283333333333333,
+            "macro_f1": 0.9276210203302709,
+            "image_balanced_crop_ce": 0.3106060530572154,
+            "images": 600,
+            "crops": 680,
+            "correct": 557
+          },
+          "fixed": 10,
+          "regressed": 2,
+          "paired_site_interval": [
+            [
+              -0.0015749900328914988,
+              -0.0018627335562244913,
+              -0.05242414873342286
+            ],
+            [
+              0.03099662590051979,
+              0.028324737686599363,
+              -0.01991096790796312
+            ]
+          ]
+        },
+        "DINOv3": {
+          "scores": {
+            "accuracy": 0.9016666666666666,
+            "macro_f1": 0.901739813083475,
+            "image_balanced_crop_ce": 0.38915285512333536,
+            "images": 600,
+            "crops": 680,
+            "correct": 541
+          },
+          "fixed": 30,
+          "regressed": 6,
+          "paired_site_interval": [
+            [
+              0.01830063130968724,
+              0.016617649364860723,
+              -0.14100081601846753
+            ],
+            [
+              0.06362190419694498,
+              0.06457655255791357,
+              -0.08743783794811268
+            ]
+          ]
+        },
+        "BioCLIP2.5": {
+          "scores": {
+            "accuracy": 0.875,
+            "macro_f1": 0.8747537340429286,
+            "image_balanced_crop_ce": 0.4142596092241279,
+            "images": 600,
+            "crops": 680,
+            "correct": 525
+          },
+          "fixed": 42,
+          "regressed": 2,
+          "paired_site_interval": [
+            [
+              0.04459640278418489,
+              0.045603596712138816,
+              -0.17613707368842027
+            ],
+            [
+              0.09091278640059132,
+              0.09563789840812845,
+              -0.10640292068491632
+            ]
+          ]
+        }
+      },
+      "core": {
+        "accuracy": 0.9383333333333334,
+        "macro_f1": 0.9379001682284397,
+        "image_balanced_crop_ce": 0.2699921055967869,
+        "images": 600,
+        "crops": 680,
+        "correct": 563
+      },
+      "train": {
+        "accuracy": 0.9997881804702393,
+        "macro_f1": 0.9998404467409796,
+        "image_balanced_crop_ce": 0.10940145084697502,
+        "images": 4721,
+        "crops": 5211,
+        "correct": 4720
+      }
+    }
+  },
+  "predictions_sha": "57102b105a396e498b01b1946fb4fa370f7e8dbdd3b8efc6fb880323442ea82b"
+}

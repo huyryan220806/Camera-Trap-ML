@@ -1,0 +1,13 @@
+test_exported_probe_matches_numpy_and_pools_only_patch_tokens (tests.test_colab_dino_pool_probe.PoolProbeTests.test_exported_probe_matches_numpy_and_pools_only_patch_tokens) ... ok
+test_fast_history_metrics_match_auditor_with_multiple_crops (tests.test_colab_dino_pool_probe.PoolProbeTests.test_fast_history_metrics_match_auditor_with_multiple_crops) ... ok
+Features features: 11/11
+Features features: 11/11
+test_feature_cache_reuses_completed_shards_and_rejects_tampering (tests.test_colab_dino_pool_probe.PoolProbeTests.test_feature_cache_reuses_completed_shards_and_rejects_tampering) ... ok
+test_regularized_weighted_gradient_matches_finite_difference (tests.test_colab_dino_pool_probe.PoolProbeTests.test_regularized_weighted_gradient_matches_finite_difference) ... ok
+test_standardizer_uses_parent_weights (tests.test_colab_dino_pool_probe.PoolProbeTests.test_standardizer_uses_parent_weights) ... ok
+test_validation_labels_do_not_change_fit_or_train_normalizer (tests.test_colab_dino_pool_probe.PoolProbeTests.test_validation_labels_do_not_change_fit_or_train_normalizer) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.481s
+
+OK

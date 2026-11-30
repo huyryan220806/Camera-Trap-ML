@@ -1,0 +1,530 @@
+{
+  "runs": {
+    "43": {
+      "point": {
+        "epoch": 4,
+        "train": {
+          "accuracy": 0.9254884143571104,
+          "macro_f1": 0.9257407768938855,
+          "image_balanced_crop_ce": 0.28628088404896496,
+          "images": 4402,
+          "crops": 4892,
+          "correct": 4074
+        },
+        "train_original": {
+          "accuracy": 0.924399434762129,
+          "macro_f1": 0.9243674643168037,
+          "image_balanced_crop_ce": 0.2904213734784343,
+          "images": 4246,
+          "crops": 4729,
+          "correct": 3925
+        },
+        "val": {
+          "accuracy": 0.9016666666666666,
+          "macro_f1": 0.9005320530178749,
+          "image_balanced_crop_ce": 0.3614193066435213,
+          "images": 600,
+          "crops": 680,
+          "correct": 541
+        },
+        "train_new_heads_out_of_fold": {
+          "accuracy": 0.9125397546569741,
+          "macro_f1": 0.912827924165253,
+          "image_balanced_crop_ce": 0.32670871958997305,
+          "images": 4402,
+          "crops": 4892,
+          "correct": 4017
+        },
+        "loss_wait": 0,
+        "accuracy_down": 0,
+        "f1_down": 0,
+        "eligible": true,
+        "reason": null
+      },
+      "fixed_4322": {
+        "accuracy": 0.9252660805182785,
+        "macro_f1": 0.9252877052880638,
+        "image_balanced_crop_ce": 0.2872764315217895,
+        "images": 4322,
+        "crops": 4812,
+        "correct": 3999
+      },
+      "fixed_gaps": [
+        0.07414287512173179,
+        2.3599413851611906,
+        2.4755652270188944
+      ],
+      "gaps": [
+        0.07513842259455633,
+        2.382174769044376,
+        2.5208723876010586
+      ],
+      "tail": [
+        0.08129079649738552,
+        2.6700742086930185,
+        2.839013471789098
+      ],
+      "selected": 4,
+      "stop": 6,
+      "passed": false,
+      "gates": {
+        "ce": true,
+        "ce_gap": true,
+        "floor": true,
+        "stable_scores": false,
+        "scores": false
+      },
+      "validation": {
+        "by_class": {
+          "0": {
+            "images": 75,
+            "errors": 21,
+            "ce": 0.6091487738255549
+          },
+          "1": {
+            "images": 75,
+            "errors": 6,
+            "ce": 0.26391905592915815
+          },
+          "2": {
+            "images": 75,
+            "errors": 13,
+            "ce": 0.706768141850925
+          },
+          "3": {
+            "images": 75,
+            "errors": 3,
+            "ce": 0.1809815288081407
+          },
+          "4": {
+            "images": 75,
+            "errors": 2,
+            "ce": 0.2901439899072201
+          },
+          "5": {
+            "images": 75,
+            "errors": 9,
+            "ce": 0.3426468207462322
+          },
+          "6": {
+            "images": 75,
+            "errors": 2,
+            "ce": 0.18231968795635917
+          },
+          "7": {
+            "images": 75,
+            "errors": 3,
+            "ce": 0.31542645412458065
+          }
+        },
+        "sites": 102,
+        "sites_with_errors": 30,
+        "highest_error_counts": [
+          {
+            "location": "loc_0511",
+            "errors": 7,
+            "images": 43
+          },
+          {
+            "location": "loc_0506",
+            "errors": 5,
+            "images": 22
+          },
+          {
+            "location": "loc_0022",
+            "errors": 3,
+            "images": 6
+          },
+          {
+            "location": "loc_0537",
+            "errors": 3,
+            "images": 12
+          },
+          {
+            "location": "loc_0217",
+            "errors": 3,
+            "images": 11
+          }
+        ]
+      },
+      "fixed": 1,
+      "regressed": 1,
+      "paired_site_interval": [
+        [
+          -0.0045873315818311805,
+          -0.006676957234235017,
+          0.01479237436875694
+        ],
+        [
+          0.0048157970239065245,
+          0.005392159844258396,
+          0.033183295682415286
+        ]
+      ],
+      "error_analysis": {
+        "ce_share_wrong": 0.5631917629926481,
+        "top_confusions": [
+          {
+            "actual": 0,
+            "predicted": 2,
+            "count": 10
+          },
+          {
+            "actual": 5,
+            "predicted": 4,
+            "count": 8
+          },
+          {
+            "actual": 0,
+            "predicted": 4,
+            "count": 3
+          }
+        ]
+      }
+    },
+    "44": {
+      "point": {
+        "epoch": 6,
+        "train": {
+          "accuracy": 0.9266242616992276,
+          "macro_f1": 0.9270210722668687,
+          "image_balanced_crop_ce": 0.2681191621730341,
+          "images": 4402,
+          "crops": 4892,
+          "correct": 4079
+        },
+        "train_original": {
+          "accuracy": 0.9255770136599152,
+          "macro_f1": 0.9256871170993315,
+          "image_balanced_crop_ce": 0.27209837230678846,
+          "images": 4246,
+          "crops": 4729,
+          "correct": 3930
+        },
+        "val": {
+          "accuracy": 0.9016666666666666,
+          "macro_f1": 0.9002153727645894,
+          "image_balanced_crop_ce": 0.3489041512120149,
+          "images": 600,
+          "crops": 680,
+          "correct": 541
+        },
+        "train_new_heads_out_of_fold": {
+          "accuracy": 0.9102680599727396,
+          "macro_f1": 0.9104938840139535,
+          "image_balanced_crop_ce": 0.3127010880900414,
+          "images": 4402,
+          "crops": 4892,
+          "correct": 4007
+        },
+        "loss_wait": 0,
+        "accuracy_down": 1,
+        "f1_down": 1,
+        "eligible": true,
+        "reason": null
+      },
+      "fixed_4322": {
+        "accuracy": 0.9264229523368811,
+        "macro_f1": 0.9265876223664695,
+        "image_balanced_crop_ce": 0.2689580633729263,
+        "images": 4322,
+        "crops": 4812,
+        "correct": 4004
+      },
+      "fixed_gaps": [
+        0.07994608783908858,
+        2.4756285670214484,
+        2.6372249601880116
+      ],
+      "gaps": [
+        0.08078498903898079,
+        2.495759503256101,
+        2.680569950227929
+      ],
+      "tail": [
+        0.0838809004082145,
+        2.7305770104497973,
+        2.9197266545382905
+      ],
+      "selected": 6,
+      "stop": 7,
+      "passed": false,
+      "gates": {
+        "ce": true,
+        "ce_gap": true,
+        "floor": true,
+        "stable_scores": false,
+        "scores": false
+      },
+      "validation": {
+        "by_class": {
+          "0": {
+            "images": 75,
+            "errors": 22,
+            "ce": 0.5968776760190971
+          },
+          "1": {
+            "images": 75,
+            "errors": 5,
+            "ce": 0.237957075474562
+          },
+          "2": {
+            "images": 75,
+            "errors": 13,
+            "ce": 0.7072226178132128
+          },
+          "3": {
+            "images": 75,
+            "errors": 3,
+            "ce": 0.1564914260225499
+          },
+          "4": {
+            "images": 75,
+            "errors": 2,
+            "ce": 0.2607090246099611
+          },
+          "5": {
+            "images": 75,
+            "errors": 9,
+            "ce": 0.3333245717668726
+          },
+          "6": {
+            "images": 75,
+            "errors": 2,
+            "ce": 0.19690028528926284
+          },
+          "7": {
+            "images": 75,
+            "errors": 3,
+            "ce": 0.30175053270060076
+          }
+        },
+        "sites": 102,
+        "sites_with_errors": 31,
+        "highest_error_counts": [
+          {
+            "location": "loc_0511",
+            "errors": 7,
+            "images": 43
+          },
+          {
+            "location": "loc_0506",
+            "errors": 5,
+            "images": 22
+          },
+          {
+            "location": "loc_0022",
+            "errors": 3,
+            "images": 6
+          },
+          {
+            "location": "loc_0537",
+            "errors": 3,
+            "images": 12
+          },
+          {
+            "location": "loc_0217",
+            "errors": 3,
+            "images": 11
+          }
+        ]
+      },
+      "fixed": 1,
+      "regressed": 1,
+      "paired_site_interval": [
+        [
+          -0.004505184943251364,
+          -0.006715616155499179,
+          0.007274519646428219
+        ],
+        [
+          0.0050173547679941526,
+          0.004927148078549735,
+          0.016287043976988127
+        ]
+      ]
+    },
+    "45": {
+      "point": {
+        "epoch": 4,
+        "train": {
+          "accuracy": 0.9254884143571104,
+          "macro_f1": 0.9259683644954209,
+          "image_balanced_crop_ce": 0.28730111337716935,
+          "images": 4402,
+          "crops": 4892,
+          "correct": 4074
+        },
+        "train_original": {
+          "accuracy": 0.924399434762129,
+          "macro_f1": 0.9245825004653556,
+          "image_balanced_crop_ce": 0.2914780357618898,
+          "images": 4246,
+          "crops": 4729,
+          "correct": 3925
+        },
+        "val": {
+          "accuracy": 0.9016666666666666,
+          "macro_f1": 0.9005320530178749,
+          "image_balanced_crop_ce": 0.3612358405764054,
+          "images": 600,
+          "crops": 680,
+          "correct": 541
+        },
+        "train_new_heads_out_of_fold": {
+          "accuracy": 0.9098137210358928,
+          "macro_f1": 0.9101322193983021,
+          "image_balanced_crop_ce": 0.3289623018182762,
+          "images": 4402,
+          "crops": 4892,
+          "correct": 4005
+        },
+        "loss_wait": 0,
+        "accuracy_down": 0,
+        "f1_down": 0,
+        "eligible": true,
+        "reason": null
+      },
+      "fixed_4322": {
+        "accuracy": 0.9252660805182785,
+        "macro_f1": 0.9255073088010133,
+        "image_balanced_crop_ce": 0.2883140962324589,
+        "images": 4322,
+        "crops": 4812,
+        "correct": 3999
+      },
+      "fixed_gaps": [
+        0.07292174434394649,
+        2.3599413851611906,
+        2.4975255783138417
+      ],
+      "gaps": [
+        0.07393472719923605,
+        2.382174769044376,
+        2.543631147754599
+      ],
+      "tail": [
+        0.07990492139196081,
+        2.571558382553385,
+        2.7437351771453233
+      ],
+      "selected": 4,
+      "stop": 6,
+      "passed": false,
+      "gates": {
+        "ce": true,
+        "ce_gap": true,
+        "floor": true,
+        "stable_scores": false,
+        "scores": false
+      },
+      "validation": {
+        "by_class": {
+          "0": {
+            "images": 75,
+            "errors": 21,
+            "ce": 0.607307949309781
+          },
+          "1": {
+            "images": 75,
+            "errors": 6,
+            "ce": 0.2648933010120908
+          },
+          "2": {
+            "images": 75,
+            "errors": 13,
+            "ce": 0.7065995097605292
+          },
+          "3": {
+            "images": 75,
+            "errors": 3,
+            "ce": 0.1819034331585706
+          },
+          "4": {
+            "images": 75,
+            "errors": 2,
+            "ce": 0.28801166729334815
+          },
+          "5": {
+            "images": 75,
+            "errors": 9,
+            "ce": 0.34744154310016506
+          },
+          "6": {
+            "images": 75,
+            "errors": 2,
+            "ce": 0.1822991188046657
+          },
+          "7": {
+            "images": 75,
+            "errors": 3,
+            "ce": 0.3114302021720924
+          }
+        },
+        "sites": 102,
+        "sites_with_errors": 30,
+        "highest_error_counts": [
+          {
+            "location": "loc_0511",
+            "errors": 7,
+            "images": 43
+          },
+          {
+            "location": "loc_0506",
+            "errors": 5,
+            "images": 22
+          },
+          {
+            "location": "loc_0022",
+            "errors": 3,
+            "images": 6
+          },
+          {
+            "location": "loc_0537",
+            "errors": 3,
+            "images": 12
+          },
+          {
+            "location": "loc_0217",
+            "errors": 3,
+            "images": 11
+          }
+        ]
+      },
+      "fixed": 1,
+      "regressed": 1,
+      "paired_site_interval": [
+        [
+          -0.0045873315818311805,
+          -0.006676957234235017,
+          0.014073825510644214
+        ],
+        [
+          0.0048157970239065245,
+          0.005392159844258396,
+          0.033023799152808765
+        ]
+      ]
+    }
+  },
+  "supplement": {
+    "added": 80,
+    "sites": 74,
+    "by_species": {
+      "large_antlered_muntjac": 18,
+      "sambar": 27,
+      "masked_palm_civet": 16,
+      "common_palm_civet": 19
+    },
+    "selected_sources": 224,
+    "screen": {
+      "visual_review": 152,
+      "detector_filter": 55,
+      "frame_duplicate": 17
+    },
+    "visually_excluded": 72,
+    "additional_sites": 1,
+    "weak_labels": "single-species SWG sequence; MDv5a.0.1 animal box"
+  },
+  "test_evaluated": false
+}
