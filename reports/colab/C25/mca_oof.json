@@ -1,0 +1,445 @@
+{
+  "folds": [
+    {
+      "outer_fold": 0,
+      "inner_holdout": 1,
+      "selected_epoch": 10,
+      "fit_crops": 3332,
+      "holdout_crops": 851,
+      "refit_crops": 4183,
+      "scored_crops": 1028,
+      "select_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.1715789149445258,
+          "holdout_macro_f1": 0.9575406536931729,
+          "holdout_accuracy": 0.9566326530612245,
+          "holdout_ce": 0.13529207558279605
+        },
+        {
+          "epoch": 2,
+          "training_objective": 0.11884881354026301,
+          "holdout_macro_f1": 0.959832993865594,
+          "holdout_accuracy": 0.9591836734693877,
+          "holdout_ce": 0.12493854493061399
+        },
+        {
+          "epoch": 3,
+          "training_objective": 0.10972616836097725,
+          "holdout_macro_f1": 0.9637239258660458,
+          "holdout_accuracy": 0.9630102040816326,
+          "holdout_ce": 0.12216842404354253
+        },
+        {
+          "epoch": 4,
+          "training_objective": 0.10298996735061682,
+          "holdout_macro_f1": 0.9637116263814716,
+          "holdout_accuracy": 0.9630102040816326,
+          "holdout_ce": 0.12192678958082305
+        },
+        {
+          "epoch": 5,
+          "training_objective": 0.09758081699310647,
+          "holdout_macro_f1": 0.9649106602876389,
+          "holdout_accuracy": 0.9642857142857143,
+          "holdout_ce": 0.1212603853604458
+        },
+        {
+          "epoch": 6,
+          "training_objective": 0.09259040323282101,
+          "holdout_macro_f1": 0.9662122304441727,
+          "holdout_accuracy": 0.9655612244897959,
+          "holdout_ce": 0.120347142292934
+        },
+        {
+          "epoch": 7,
+          "training_objective": 0.08813478356368659,
+          "holdout_macro_f1": 0.9663294078526538,
+          "holdout_accuracy": 0.9655612244897959,
+          "holdout_ce": 0.12068592956484943
+        },
+        {
+          "epoch": 8,
+          "training_objective": 0.08396938157705902,
+          "holdout_macro_f1": 0.9673082934786852,
+          "holdout_accuracy": 0.9668367346938775,
+          "holdout_ce": 0.11999724271693554
+        },
+        {
+          "epoch": 9,
+          "training_objective": 0.08052997546437801,
+          "holdout_macro_f1": 0.9673410600507988,
+          "holdout_accuracy": 0.9668367346938775,
+          "holdout_ce": 0.11923623493444116
+        },
+        {
+          "epoch": 10,
+          "training_objective": 0.07644856861185309,
+          "holdout_macro_f1": 0.96866546093001,
+          "holdout_accuracy": 0.9681122448979592,
+          "holdout_ce": 0.1197196457261949
+        }
+      ],
+      "refit_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.1708933898757176
+        },
+        {
+          "epoch": 2,
+          "training_objective": 0.11728172338626724
+        },
+        {
+          "epoch": 3,
+          "training_objective": 0.10995878761801335
+        },
+        {
+          "epoch": 4,
+          "training_objective": 0.10343045126416438
+        },
+        {
+          "epoch": 5,
+          "training_objective": 0.09819271162414953
+        },
+        {
+          "epoch": 6,
+          "training_objective": 0.09353040115233002
+        },
+        {
+          "epoch": 7,
+          "training_objective": 0.08832427480602792
+        },
+        {
+          "epoch": 8,
+          "training_objective": 0.0839769714476403
+        },
+        {
+          "epoch": 9,
+          "training_objective": 0.08001172668022472
+        },
+        {
+          "epoch": 10,
+          "training_objective": 0.07586875663748292
+        }
+      ]
+    },
+    {
+      "outer_fold": 1,
+      "inner_holdout": 2,
+      "selected_epoch": 9,
+      "fit_crops": 3316,
+      "holdout_crops": 1044,
+      "refit_crops": 4360,
+      "scored_crops": 851,
+      "select_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.15526374263840284,
+          "holdout_macro_f1": 0.9497501393265873,
+          "holdout_accuracy": 0.9499478623566214,
+          "holdout_ce": 0.1665794231717223
+        },
+        {
+          "epoch": 2,
+          "training_objective": 0.11039483258994816,
+          "holdout_macro_f1": 0.9518317947921316,
+          "holdout_accuracy": 0.9530761209593326,
+          "holdout_ce": 0.14469143311574648
+        },
+        {
+          "epoch": 3,
+          "training_objective": 0.1041756683423905,
+          "holdout_macro_f1": 0.9486281966417295,
+          "holdout_accuracy": 0.9499478623566214,
+          "holdout_ce": 0.14355150573578326
+        },
+        {
+          "epoch": 4,
+          "training_objective": 0.09890288590904528,
+          "holdout_macro_f1": 0.9502414772024169,
+          "holdout_accuracy": 0.9509906152241918,
+          "holdout_ce": 0.14228001839889332
+        },
+        {
+          "epoch": 5,
+          "training_objective": 0.0936724614824842,
+          "holdout_macro_f1": 0.9530264943077038,
+          "holdout_accuracy": 0.954118873826903,
+          "holdout_ce": 0.1409985485961441
+        },
+        {
+          "epoch": 6,
+          "training_objective": 0.08890498256907517,
+          "holdout_macro_f1": 0.9552359987727794,
+          "holdout_accuracy": 0.9562043795620438,
+          "holdout_ce": 0.13815919785587052
+        },
+        {
+          "epoch": 7,
+          "training_objective": 0.0848135303698425,
+          "holdout_macro_f1": 0.9573370482580403,
+          "holdout_accuracy": 0.9582898852971846,
+          "holdout_ce": 0.1375271101339009
+        },
+        {
+          "epoch": 8,
+          "training_objective": 0.08114966776164448,
+          "holdout_macro_f1": 0.957333268289307,
+          "holdout_accuracy": 0.9582898852971846,
+          "holdout_ce": 0.13663798365577148
+        },
+        {
+          "epoch": 9,
+          "training_objective": 0.07689439045494238,
+          "holdout_macro_f1": 0.9574414899170537,
+          "holdout_accuracy": 0.9582898852971846,
+          "holdout_ce": 0.13746465684520273
+        },
+        {
+          "epoch": 10,
+          "training_objective": 0.07384918969377245,
+          "holdout_macro_f1": 0.9559619248289047,
+          "holdout_accuracy": 0.9562043795620438,
+          "holdout_ce": 0.1391679415988365
+        }
+      ],
+      "refit_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.16120731364296934
+        },
+        {
+          "epoch": 2,
+          "training_objective": 0.11540740947902642
+        },
+        {
+          "epoch": 3,
+          "training_objective": 0.10848580753860784
+        },
+        {
+          "epoch": 4,
+          "training_objective": 0.10288617887683468
+        },
+        {
+          "epoch": 5,
+          "training_objective": 0.09784924190662704
+        },
+        {
+          "epoch": 6,
+          "training_objective": 0.09347940680488342
+        },
+        {
+          "epoch": 7,
+          "training_objective": 0.08907614542743353
+        },
+        {
+          "epoch": 8,
+          "training_objective": 0.08452816169395766
+        },
+        {
+          "epoch": 9,
+          "training_objective": 0.0807211206199737
+        }
+      ]
+    },
+    {
+      "outer_fold": 2,
+      "inner_holdout": 3,
+      "selected_epoch": 4,
+      "fit_crops": 3119,
+      "holdout_crops": 1048,
+      "refit_crops": 4167,
+      "scored_crops": 1044,
+      "select_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.15667691550129784,
+          "holdout_macro_f1": 0.958499055312449,
+          "holdout_accuracy": 0.9563829787234043,
+          "holdout_ce": 0.1326804148135755
+        },
+        {
+          "epoch": 2,
+          "training_objective": 0.11201592905989444,
+          "holdout_macro_f1": 0.9612519146260737,
+          "holdout_accuracy": 0.9595744680851064,
+          "holdout_ce": 0.12189278690864327
+        },
+        {
+          "epoch": 3,
+          "training_objective": 0.10433322296845499,
+          "holdout_macro_f1": 0.9632131019770271,
+          "holdout_accuracy": 0.9617021276595744,
+          "holdout_ce": 0.12104016588576547
+        },
+        {
+          "epoch": 4,
+          "training_objective": 0.09822291934177607,
+          "holdout_macro_f1": 0.9655225638694342,
+          "holdout_accuracy": 0.9638297872340426,
+          "holdout_ce": 0.11965544191931297
+        },
+        {
+          "epoch": 5,
+          "training_objective": 0.0928996122533932,
+          "holdout_macro_f1": 0.9630514898353133,
+          "holdout_accuracy": 0.9617021276595744,
+          "holdout_ce": 0.11958509234109622
+        },
+        {
+          "epoch": 6,
+          "training_objective": 0.0883718811815128,
+          "holdout_macro_f1": 0.9633753033353674,
+          "holdout_accuracy": 0.9617021276595744,
+          "holdout_ce": 0.11894434339512969
+        },
+        {
+          "epoch": 7,
+          "training_objective": 0.08395339431363923,
+          "holdout_macro_f1": 0.9642953155008175,
+          "holdout_accuracy": 0.9627659574468085,
+          "holdout_ce": 0.11879942773631706
+        }
+      ],
+      "refit_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.1484661634649006
+        },
+        {
+          "epoch": 2,
+          "training_objective": 0.11070093691570844
+        },
+        {
+          "epoch": 3,
+          "training_objective": 0.10436049011842423
+        },
+        {
+          "epoch": 4,
+          "training_objective": 0.0989606732196595
+        }
+      ]
+    },
+    {
+      "outer_fold": 3,
+      "inner_holdout": 4,
+      "selected_epoch": 1,
+      "fit_crops": 2923,
+      "holdout_crops": 1240,
+      "refit_crops": 4163,
+      "scored_crops": 1048,
+      "select_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.1877954656183384,
+          "holdout_macro_f1": 0.9633794275643857,
+          "holdout_accuracy": 0.9660107334525939,
+          "holdout_ce": 0.10492268810248348
+        },
+        {
+          "epoch": 2,
+          "training_objective": 0.12265987204645883,
+          "holdout_macro_f1": 0.9575605773821767,
+          "holdout_accuracy": 0.962432915921288,
+          "holdout_ce": 0.10893978196222218
+        },
+        {
+          "epoch": 3,
+          "training_objective": 0.11353982430492807,
+          "holdout_macro_f1": 0.9567269657824353,
+          "holdout_accuracy": 0.9615384615384616,
+          "holdout_ce": 0.1101911308979296
+        },
+        {
+          "epoch": 4,
+          "training_objective": 0.10655079571053895,
+          "holdout_macro_f1": 0.9549958563097211,
+          "holdout_accuracy": 0.9597495527728086,
+          "holdout_ce": 0.11133579667086643
+        }
+      ],
+      "refit_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.16308857359857162
+        }
+      ]
+    },
+    {
+      "outer_fold": 4,
+      "inner_holdout": 0,
+      "selected_epoch": 2,
+      "fit_crops": 2943,
+      "holdout_crops": 1028,
+      "refit_crops": 3971,
+      "scored_crops": 1240,
+      "select_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.19904582073028257,
+          "holdout_macro_f1": 0.9602420309610455,
+          "holdout_accuracy": 0.9608695652173913,
+          "holdout_ce": 0.12135983958061254
+        },
+        {
+          "epoch": 2,
+          "training_objective": 0.1278751931704117,
+          "holdout_macro_f1": 0.9608958777862777,
+          "holdout_accuracy": 0.9619565217391305,
+          "holdout_ce": 0.11541125673223379
+        },
+        {
+          "epoch": 3,
+          "training_objective": 0.11695133271254668,
+          "holdout_macro_f1": 0.9601238177448596,
+          "holdout_accuracy": 0.9608695652173913,
+          "holdout_ce": 0.11469626133772547
+        },
+        {
+          "epoch": 4,
+          "training_objective": 0.10951216452787316,
+          "holdout_macro_f1": 0.9579708995728728,
+          "holdout_accuracy": 0.9597826086956521,
+          "holdout_ce": 0.11453284512570196
+        },
+        {
+          "epoch": 5,
+          "training_objective": 0.10347387182414865,
+          "holdout_macro_f1": 0.9560274787789578,
+          "holdout_accuracy": 0.9576086956521739,
+          "holdout_ce": 0.11505852378840749
+        }
+      ],
+      "refit_history": [
+        {
+          "epoch": 1,
+          "training_objective": 0.17304367199229956
+        },
+        {
+          "epoch": 2,
+          "training_objective": 0.12080451355621016
+        }
+      ]
+    }
+  ],
+  "feature_check": {
+    "max_abs_diff_vs_rtx4060_replay": 0.0017037391662597656
+  },
+  "replay_check": {
+    "same_top1": 600,
+    "max_abs_image_score_diff": 0.001527547836303711
+  },
+  "timing": {
+    "speciesnet_ms_per_crop": 26.65403789069387,
+    "mca_block_ms_per_crop": 0.40273308824158877
+  },
+  "extraction_seconds": 637.003450499993,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.6.0+cu124",
+  "scores_sha256": "caea100beef02781d8758631280185cfd3cc1b1b84e6c9b528eca1ba97e35c2c",
+  "code_sha256": "fc55c9584b773924e6ed15ab7bee963bdbc6e5369f55b76b5dc5662697212bc0",
+  "runner_sha256": "890d82c5ba6264db84a2793c3079faae989bcda2e9d680b9d0d6e5e6324d96aa",
+  "helper_sha256": "9647a677a46ab89e714d84f430107fb372cb8cfa478f983d1fc3493889cbe087",
+  "adapter_sha256": "ea35ca2efc1f24ae4df5baf9da04184509d0d5e34226204a9454afef719ba82e",
+  "test_evaluated": false
+}
