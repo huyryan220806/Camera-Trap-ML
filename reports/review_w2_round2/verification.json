@@ -1,0 +1,43 @@
+{
+  "review_date": "2026-10-09",
+  "environment": {
+    "os": "Windows",
+    "python": "3.12.10",
+    "torch": "2.8.0+cpu",
+    "torchvision": "0.23.0+cpu"
+  },
+  "unit_test_command": "python -X utf8 -m unittest discover -s tests -v",
+  "tv2": {
+    "branch": "feat/baseline",
+    "commit": "d0242aac1977ead56be40801971f723ae7430ead",
+    "tests_run": 52,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "reported_test_seconds": 3.252,
+    "previous_code_findings_resolved": true,
+    "tracked_B0_run01_diff_from_prior_review": "empty",
+    "actual_checkpoint_independently_reloaded": false,
+    "shared_checkpoint_url": "PENDING in TV2 handoff",
+    "tv4_cross_review": "PENDING in TV2 handoff"
+  },
+  "tv3": {
+    "branch": "feat/crop-classifier",
+    "commit": "21dc8fd886d1bc0e60144420c174c3f7e2f889b4",
+    "tests_run": 52,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "reported_test_seconds": 6.754,
+    "new_tests_since_prior_review": 1,
+    "tracked_crop_artifact_diff_from_prior_review": "empty",
+    "actual_crop_pixels_verified": false,
+    "probe_result": "tv3_reproduction.json",
+    "blocking_findings_remain": true
+  },
+  "main": "4e7ad47f75b2e1dd1e7e42c624347627fb2f3d5c",
+  "member_branches_modified": false,
+  "merged": false,
+  "retrained": false,
+  "dataset_downloaded": false
+}

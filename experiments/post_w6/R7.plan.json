@@ -1,0 +1,20 @@
+{
+  "status": "PLAN_WITH_SEPARATE_EXECUTABLE_CONFIG",
+  "executable_config": "configs/post_w6/R7.json",
+  "runner": "scripts/dino_post_w6.py",
+  "owner": "TV1",
+  "created_date": "2026-11-13",
+  "run_id": "R7",
+  "hypothesis": "Increasing weight decay may improve generalization; untested.",
+  "baseline_config": "configs/w6/tv3/R6.3h.frozen.json",
+  "initialization": "Same full R0 backbone and head as R6, not R6 checkpoint",
+  "initialization_sha256": "acbe32252af4db420b7d6be4124b5273eadd81fff59620678d1f472413c0fbc3",
+  "seed": 43,
+  "training_change_only": {"optimizer.weight_decay": {"from": 0.01, "to": 0.03}},
+  "new_logging": ["train_loss_online", "train_eval_loss", "train_eval_accuracy", "train_eval_macro_f1", "validation_loss", "validation_accuracy", "validation_macro_f1"],
+  "proposed_run_gpu_hours_cap": 3,
+  "proposed_campaign_gpu_hours_cap_including_audit_smoke_replay": 9,
+  "candidate_selection": {"validation_macro_f1_gt": 0.8641867348386344, "validation_accuracy_gte": 0.865},
+  "test_for_model_selection": false,
+  "next_required_work": "Create CUDA environment, run preflight and CUDA train-only smoke, then train R7. CPU smoke passed. R6 checkpoint must be located before its optional same-mode audit. R8/R9 not implemented. Existing W6 CLI must reject this plan."
+}

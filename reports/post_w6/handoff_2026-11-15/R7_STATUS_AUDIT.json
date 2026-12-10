@@ -1,0 +1,205 @@
+{
+  "schema": "R7_HANDOFF_STATUS_V1",
+  "prepared_date": "2026-11-15",
+  "ownership": {
+    "trainer_and_code": "TV3",
+    "independent_reviewer": "TV2",
+    "former_operator": "TV1"
+  },
+  "run": "R7_attempt01",
+  "status": "STOPPED_TIME_BUDGET",
+  "latest_recorded_stop": {
+    "id": "8ca10b3735f84a90af5eebd04316dda2",
+    "key": "R7_attempt01",
+    "kind": "train",
+    "seconds": 10800.741532599997,
+    "status": "STOPPED",
+    "started_utc": "2026-11-13T17:14:12.987029+00:00",
+    "command": [
+      "scripts/dino_post_w6.py",
+      "train",
+      "--attempt",
+      "R7_attempt01"
+    ],
+    "error": "BudgetExceeded('Wall-time GPU-session budget reached; keep checkpoints and ledger')",
+    "ended_utc": "2026-11-13T20:14:13.783846+00:00"
+  },
+  "checkpoint_epoch": 11,
+  "best_epoch": 11,
+  "bad_epochs": 0,
+  "best_checkpoint_sha256": "8fcb6da373290a0a2da17ca8057bb7ad45792ddedb5ecc66760722d340c5de28",
+  "last_checkpoint_sha256": "4d265d392504037ad9464b08ddec07c00d666a15d7a29b3ee376a048c934ecec",
+  "checkpoint_binding_matches_run": true,
+  "current_source_matches_binding": {
+    "src/training/dino_post_w6.py": true,
+    "scripts/dino_post_w6.py": true,
+    "src/training/dino_probe.py": true,
+    "src/training/dino_w6_r6.py": true,
+    "configs/w6/tv3/R6.3h.frozen.json": true
+  },
+  "data_hash_checks": {
+    "data/processed/comparison_v1/provenance.json": true,
+    "data/processed/comparison_v1/class_map.json": true,
+    "data/processed/comparison_v1/train.jsonl": true,
+    "data/processed/comparison_v1/val.jsonl": true,
+    "data/processed/comparison_v1/b1/train.jsonl": true,
+    "data/processed/comparison_v1/b1/val.jsonl": true,
+    "data/processed/comparison_v1/b2/train.jsonl": true,
+    "data/processed/comparison_v1/b2/val.jsonl": true,
+    "data/processed/train_expansion_w6_v1/provenance.json": true,
+    "data/processed/train_expansion_w6_v1/additional_train.jsonl": true,
+    "data/processed/train_expansion_w6_v1/audit.json": true,
+    "data/processed/train_expansion_w6_v1/b1/train.jsonl": true,
+    "data/processed/train_expansion_w6_v1/b2/train.jsonl": true,
+    "data/processed/train_expansion_w6_v1/baseline_references.json": true,
+    "data/processed/train_expansion_w6_v1/class_map.json": true,
+    "data/processed/train_expansion_w6_v1/decisions.jsonl": true,
+    "data/processed/train_expansion_w6_v1/exact_duplicates.json": true,
+    "data/processed/train_expansion_w6_v1/excluded.jsonl": true,
+    "data/processed/train_expansion_w6_v1/features.jsonl": true,
+    "data/processed/train_expansion_w6_v1/holdout_quality.jsonl": true,
+    "data/processed/train_expansion_w6_v1/near_duplicates.json": true,
+    "data/processed/train_expansion_w6_v1/policy.json": true,
+    "data/processed/train_expansion_w6_v1/preserved_original_duplicates.json": true,
+    "data/processed/train_expansion_w6_v1/summary.json": true,
+    "data/processed/train_expansion_w6_v1/train.jsonl": true,
+    "data/processed/train_expansion_w6_v1/visual_queue.jsonl": true,
+    "data/processed/train_expansion_w6_v1/visual_review.json": true
+  },
+  "original_runtime": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "torch": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124",
+    "pillow": "12.2.0",
+    "numpy": "2.5.3",
+    "sklearn": "1.7.2",
+    "cuda": "12.4",
+    "cudnn": 90100,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "vram_bytes": 8585216000,
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "num_threads": 10,
+    "num_interop_threads": 10,
+    "amp": false,
+    "tf32": false,
+    "deterministic_algorithms": true,
+    "execution_device": "cuda",
+    "matplotlib": "3.11.2"
+  },
+  "original_source": {
+    "git_head": "bda4eaa6bbc185420680ab00887dddb7b74b88dd",
+    "files": {
+      "src/training/dino_post_w6.py": "08bf5372d70b8c527cad612b718e6dccdbba6541138f7f809b213e5ea6ff9650",
+      "scripts/dino_post_w6.py": "7acf6922af2fc4329e206b190152cb14d5d0b0def22e1bdb3606c1a63f7d7b8b",
+      "src/training/dino_probe.py": "8529891d6cd213f4cc186de104b31d58d539782e2003fa6c475eb4000cdcb988",
+      "src/training/dino_w6_r6.py": "46e7a5364ad5685d84a3e48e7a6bffe1d9bfedba9547ac0037ce812dae6e79e9",
+      "configs/w6/tv3/R6.3h.frozen.json": "6d32d3b5525053e8ab43eadc190f70da649f0ce7d9ff48889bbb210694f682c4"
+    }
+  },
+  "current_git_head": "bda4eaa6bbc185420680ab00887dddb7b74b88dd",
+  "first_epoch": {
+    "epoch": 1,
+    "train_loss_online": 0.4306066714206989,
+    "train_eval": {
+      "image_balanced_crop_ce": 0.40977612137794495,
+      "accuracy": 0.8787093735280264,
+      "macro_f1": 0.8790359465257388,
+      "images": 4246,
+      "crops": 4729
+    },
+    "validation": {
+      "image_balanced_crop_ce": 0.4833170175552368,
+      "accuracy": 0.8433333333333334,
+      "macro_f1": 0.8430845007460719,
+      "images": 600,
+      "crops": 680
+    },
+    "learning_rates": [
+      5e-06,
+      5e-06,
+      5e-05,
+      5e-05
+    ],
+    "seconds": 973.8579479999971
+  },
+  "last_completed_epoch": {
+    "epoch": 11,
+    "train_loss_online": 0.2529247929495992,
+    "train_eval": {
+      "image_balanced_crop_ce": 0.24085384607315063,
+      "accuracy": 0.9331135186057465,
+      "macro_f1": 0.9338107406724632,
+      "images": 4246,
+      "crops": 4729
+    },
+    "validation": {
+      "image_balanced_crop_ce": 0.42406001687049866,
+      "accuracy": 0.865,
+      "macro_f1": 0.8639247144128168,
+      "images": 600,
+      "crops": 680
+    },
+    "learning_rates": [
+      5e-06,
+      5e-06,
+      5e-05,
+      5e-05
+    ],
+    "seconds": 965.2536312000011
+  },
+  "best_epoch_metrics": {
+    "epoch": 11,
+    "train_loss_online": 0.2529247929495992,
+    "train_eval": {
+      "image_balanced_crop_ce": 0.24085384607315063,
+      "accuracy": 0.9331135186057465,
+      "macro_f1": 0.9338107406724632,
+      "images": 4246,
+      "crops": 4729
+    },
+    "validation": {
+      "image_balanced_crop_ce": 0.42406001687049866,
+      "accuracy": 0.865,
+      "macro_f1": 0.8639247144128168,
+      "images": 600,
+      "crops": 680
+    },
+    "learning_rates": [
+      5e-06,
+      5e-06,
+      5e-05,
+      5e-05
+    ],
+    "seconds": 965.2536312000011
+  },
+  "accuracy_gap_percentage_points": 6.811351860574655,
+  "macro_f1_gap_percentage_points": 6.988602625964635,
+  "R6_reference": {
+    "validation_accuracy": 0.865,
+    "validation_macro_f1": 0.8641867348386344,
+    "best_epoch": 13,
+    "source": "reports/tv3/w6/results/R6_attempt01/validation.json",
+    "checkpoint_available_at_demo_path": false
+  },
+  "R7_minus_R6_macro_f1_percentage_points": -0.026202042581757734,
+  "completion_receipt_exists": false,
+  "fresh_process_replay_files": [],
+  "independent_R7_replay_verified_in_this_handoff": false,
+  "training_performed_in_this_handoff": false,
+  "inference_performed_in_this_handoff": false,
+  "test_evaluated_in_this_handoff": false,
+  "dropout": {
+    "modules": 36,
+    "max_p": 0.0,
+    "stochastic_depth_blocks": 12,
+    "max_drop_path": 0.0,
+    "head": "Linear(in_features=384, out_features=8, bias=True)"
+  },
+  "limitations": [
+    "Metrics are saved training evidence, not an independent new replay.",
+    "Current CLI has exact binding and exhausted 3-hour run cap; cross-machine continuation needs explicit implementation.",
+    "Metadata release files, including holdout metadata, are copied byte-for-byte; Test is not evaluated.",
+    "Raw images and DINOv3 Git checkout are external assets described in README."
+  ]
+}

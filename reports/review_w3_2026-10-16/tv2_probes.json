@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-16",
+  "scope": "No training, no test rows/pixels; temporary synthetic structural adapters only",
+  "checks": {
+    "default_official_gate": "BLOCKED - W3-01 MANIFEST NOT FROZEN",
+    "proposed_comparison_unit": "one_selected_box_per_source_image",
+    "actual_crop_spec_rejected": "Crop/source/box mapping mismatch",
+    "legacy_fields_added_still_rejects_multiple_crops": "Require exactly one selected crop per eligible source image",
+    "actual_snapshot_counts": {
+      "train": {
+        "crops": 3125,
+        "parents": 2800
+      },
+      "val": {
+        "crops": 680,
+        "parents": 600
+      }
+    },
+    "b1_view_vs_original_source_equality": "Source provenance mismatch: c7a284b5-8c29-11eb-beac-000d3a74c7de"
+  }
+}

@@ -1,0 +1,84 @@
+12:22:12 [INFO] Thiết bị huấn luyện B3: cpu
+12:22:12 [INFO] [SMOKE-TEST] Chạy với Dummy Dataset (16 train / 8 val), output: C:\Users\loval\AppData\Local\Temp\tv3_reload_probe_5dp5qkm2
+12:22:12 [INFO] Khởi tạo mô hình B3 (Backbone: resnet18, Pretrained: False)...
+12:22:12 [INFO] Bắt đầu huấn luyện B3 với ngân sách 1 epochs...
+D:\VLU\261\ML\CameraTrapML\.venv\Lib\site-packages\torch\optim\lr_scheduler.py:192: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+12:22:12 [INFO] B3 Epoch [1/1] (0.0s) Loss=0.0000 Acc=0.0% | Val Loss=0.7962 CropF1=72.6% ImgAcc=74.3% ImgF1=74.1%
+12:22:12 [INFO] --> Best B3 checkpoint tại epoch 1 (ImgF1=74.10%).
+12:22:12 [INFO] Hoàn tất huấn luyện B3 sau 0.1s! Best epoch=1, Best ImgF1=74.10%
+12:22:12 [INFO] Kiểm định reload độc lập checkpoint B3 tại: C:\Users\loval\AppData\Local\Temp\tv3_reload_probe_5dp5qkm2\best_model.pt
+12:22:12 [INFO] Kiểm định reload full validation: Reload ImgF1=0.7411 | Best ImgF1=0.7410 | Delta=0.000100
+12:22:12 [INFO] Kiểm định reload checkpoint B3 thành công: mô hình tái lập kết quả validation.
+12:22:12 [INFO] Đã xuất báo cáo B3 tại: C:\Users\loval\AppData\Local\Temp\tv3_reload_probe_5dp5qkm2\validation_comparison.md
+12:22:12 [INFO] Thiết bị huấn luyện B3: cpu
+12:22:12 [INFO] [SMOKE-TEST] Chạy với Dummy Dataset (16 train / 8 val), output: C:\Users\loval\AppData\Local\Temp\tv3_reload_probe_neny8xfg
+12:22:12 [INFO] Khởi tạo mô hình B3 (Backbone: resnet18, Pretrained: False)...
+12:22:13 [INFO] Bắt đầu huấn luyện B3 với ngân sách 1 epochs...
+12:22:13 [INFO] B3 Epoch [1/1] (0.0s) Loss=0.0000 Acc=0.0% | Val Loss=0.7962 CropF1=72.6% ImgAcc=74.3% ImgF1=74.1%
+12:22:13 [INFO] --> Best B3 checkpoint tại epoch 1 (ImgF1=74.10%).
+12:22:13 [INFO] Hoàn tất huấn luyện B3 sau 0.1s! Best epoch=1, Best ImgF1=74.10%
+12:22:13 [INFO] Kiểm định reload độc lập checkpoint B3 tại: C:\Users\loval\AppData\Local\Temp\tv3_reload_probe_neny8xfg\best_model.pt
+12:22:13 [INFO] Kiểm định reload full validation: Reload ImgF1=0.7210 | Best ImgF1=0.7410 | Delta=0.020000
+12:22:13 [WARNING] Cảnh báo tái lập: sai lệch F1 reload (0.020000) vượt ngưỡng 0.01!
+12:22:13 [INFO] Đã xuất báo cáo B3 tại: C:\Users\loval\AppData\Local\Temp\tv3_reload_probe_neny8xfg\validation_comparison.md
+{
+  "handoff": "REPRODUCED_FAILURE",
+  "native_positive_control": "PASS",
+  "reload_cases": [
+    {
+      "case": "historical_two_image_difference",
+      "synthetic": true,
+      "training_mocked_no_optimizer_step": true,
+      "expected_macro_f1": 0.741,
+      "reloaded_macro_f1": 0.7411,
+      "confusion_matrix_differs": true,
+      "function_returned_normally": true,
+      "claims_reproduced": true,
+      "only_warning": false,
+      "exported_keys": [
+        "best_epoch",
+        "class_weights",
+        "config",
+        "crop_level_metrics",
+        "image_level_metrics",
+        "smoke_test",
+        "synthetic_marker",
+        "task",
+        "total_epochs_run",
+        "total_training_time_sec"
+      ],
+      "reload_metrics_persisted": false
+    },
+    {
+      "case": "synthetic_f1_drop_0_02",
+      "synthetic": true,
+      "training_mocked_no_optimizer_step": true,
+      "expected_macro_f1": 0.741,
+      "reloaded_macro_f1": 0.721,
+      "confusion_matrix_differs": false,
+      "function_returned_normally": true,
+      "claims_reproduced": false,
+      "only_warning": true,
+      "exported_keys": [
+        "best_epoch",
+        "class_weights",
+        "config",
+        "crop_level_metrics",
+        "image_level_metrics",
+        "smoke_test",
+        "synthetic_marker",
+        "task",
+        "total_epochs_run",
+        "total_training_time_sec"
+      ],
+      "reload_metrics_persisted": false
+    }
+  ],
+  "source_hash_probe": {
+    "default_allows_wrong_sha_and_decodes": true,
+    "explicit_preflight_rejects": true,
+    "error": "Ảnh nguồn synthetic-image không khớp hash SHA-256: kỳ vọng 0000000000000000000000000000000000000000000000000000000000000000, thực tế 340c45bbf248765baaed8aa9dc15b4d32d6e4fe2690983cf33826819d68aa7b0."
+  },
+  "checkpoint_bytes_unchanged": true
+}

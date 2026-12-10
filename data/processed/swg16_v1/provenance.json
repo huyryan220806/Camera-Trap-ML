@@ -1,0 +1,108 @@
+{
+  "config_path": "configs/split_swg16_v1.json",
+  "config_sha256": "6fb1bcd6d6d2b96c42b3cda93c80d2b921de5f469b6e5789ea65c403e2d163f6",
+  "config": {
+    "dataset_version": "swg16_v1",
+    "seed": 43,
+    "images_per_class": {
+      "train": 420,
+      "val": 90,
+      "test": 90
+    },
+    "location_ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "search": {
+      "restarts": 8,
+      "steps": 60000,
+      "margin_target": 1.5
+    },
+    "min_sequences": 10,
+    "min_locations": 2,
+    "classes": [
+      "large_antlered_muntjac",
+      "annamite_striped_rabbit",
+      "sambar",
+      "chinese_serow",
+      "common_palm_civet",
+      "masked_palm_civet",
+      "silver_pheasant",
+      "eurasian_wild_pig",
+      "stump_tailed_macaque",
+      "ferret_badger",
+      "red_cheeked_squirrel",
+      "pig_tailed_macaque",
+      "yellow_throated_marten",
+      "crab_eating_mongoose",
+      "roosevelts_muntjac_group",
+      "asiatic_brush_tailed_porcupine"
+    ],
+    "allowed_review_taxonomy": {
+      "ferret_badger": "Melogale spp. (SWG does not separate M. moschata / M. personata); treated as a genus-level class",
+      "roosevelts_muntjac_group": "Annamite dark muntjac complex (M. rooseveltorum / M. truongsonensis); treated as a species-group class"
+    },
+    "policy": "boxed_eligible rows only (public, non-corrupt, one image label, all boxes valid and agreeing); every location assigned to exactly one split; exactly 600 images per class (420/90/90), sampled round-robin over locations then sequences",
+    "location_scope": "All locations that have any boxed_eligible image, including locations without any of the 16 classes, so a later open-set pool can be drawn only from test locations",
+    "selection_note": "Balanced at 600 images per class because annamite_striped_rabbit has only 602 eligible images. Replaces comparison_v1 for the 16-class study; results are not directly comparable with the 8-class benchmark."
+  },
+  "split_search": {
+    "objective": 1.4791271000730462,
+    "chosen_restart_zero_based": 3,
+    "restarts": 8,
+    "pinned_locations": 88,
+    "pinning": "classes with < 1.5x required images: val/test filled to [quota, quota+2] from locations holding <= 25% of the split quota; rest of that class to train",
+    "steps": 60000,
+    "seed": 43,
+    "margin_target": 1.5,
+    "algorithm": "seeded PCG64 simulated annealing over location->split; penalize image/sequence shortfall vs quota, then missing margin, then location-share deviation"
+  },
+  "location_counts": {
+    "train": 619,
+    "test": 135,
+    "val": 134
+  },
+  "sources": [
+    {
+      "filename": "swg_camera_traps.zip",
+      "url": "https://storage.googleapis.com/public-datasets-lila/swg-camera-traps/swg_camera_traps.zip",
+      "retrieved_utc": "2026-10-01T11:35:42.062364+00:00",
+      "etag": "\"e827c32f3e535ffe18a6d66336c23ecd\"",
+      "last_modified": "Sun, 26 Jul 2026 14:58:47 GMT",
+      "sha256": "b3e3daed77dd8c4ab971477cde2044a97ed74380180ca020f73ad4049914e34f",
+      "bytes": 61639652,
+      "members": [
+        {
+          "name": "swg_camera_traps.1.1.json",
+          "bytes": 1060404177
+        }
+      ]
+    },
+    {
+      "filename": "swg_camera_traps.bounding_boxes.with_species.zip",
+      "url": "https://storage.googleapis.com/public-datasets-lila/swg-camera-traps/swg_camera_traps.bounding_boxes.with_species.zip",
+      "retrieved_utc": "2026-10-01T11:35:43.943705+00:00",
+      "etag": "\"936f5252397d2d434af46398a28014a7\"",
+      "last_modified": "Sat, 08 Oct 2022 22:27:45 GMT",
+      "sha256": "2aa241381f6949e39e9a86108ad1772555a69402c684ceb703ec659b259db1f4",
+      "bytes": 6578101,
+      "members": [
+        {
+          "name": "swg_camera_traps.bounding_boxes.with_species.json",
+          "bytes": 75988493
+        }
+      ]
+    }
+  ],
+  "db_sha256_note": "swg.sqlite is not hashed (WAL-backed, large); boxed_eligible view is the selection source",
+  "manifest_sha256": "586fd4da81c031b4d028a1e34562341e4e73dcb724d8e5ddd55fef65bd5f3c24",
+  "files_sha256": {
+    "train.jsonl": "b2a8864c62b4fe9c887a3af604dcc79c5dd3900171fdfd54777c5cbb2eca12c5",
+    "val.jsonl": "e53186e5db5fa0a72c7d1b58f14eb304869c11831537f801870578b3e5bf042f",
+    "test.jsonl": "65ca77392f9b0ffefd61b6a263c4afcee8fe09bdc003576cee07eb8bc341ec2a"
+  },
+  "script_sha256": "f99a1d4184188810fe0e16887088c76aef22ec8e7f6da9eb32d94652024238d9",
+  "numpy_version": "2.5.3",
+  "test_policy": "test split used only for final scoring; thresholds and temperatures chosen on val"
+}

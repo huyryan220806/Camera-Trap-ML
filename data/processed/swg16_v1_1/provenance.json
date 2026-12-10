@@ -1,0 +1,68 @@
+{
+  "dataset_version": "swg16_v1_1",
+  "config": {
+    "dataset_version": "swg16_v1",
+    "seed": 43,
+    "images_per_class": {
+      "train": 420,
+      "val": 90,
+      "test": 90
+    },
+    "location_ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "search": {
+      "restarts": 8,
+      "steps": 60000,
+      "margin_target": 1.5
+    },
+    "min_sequences": 10,
+    "min_locations": 2,
+    "classes": [
+      "large_antlered_muntjac",
+      "annamite_striped_rabbit",
+      "sambar",
+      "chinese_serow",
+      "common_palm_civet",
+      "masked_palm_civet",
+      "silver_pheasant",
+      "eurasian_wild_pig",
+      "stump_tailed_macaque",
+      "ferret_badger",
+      "red_cheeked_squirrel",
+      "pig_tailed_macaque",
+      "yellow_throated_marten",
+      "crab_eating_mongoose",
+      "roosevelts_muntjac_group",
+      "asiatic_brush_tailed_porcupine"
+    ],
+    "allowed_review_taxonomy": {
+      "ferret_badger": "Melogale spp. (SWG does not separate M. moschata / M. personata); treated as a genus-level class",
+      "roosevelts_muntjac_group": "Annamite dark muntjac complex (M. rooseveltorum / M. truongsonensis); treated as a species-group class"
+    },
+    "policy": "boxed_eligible rows only (public, non-corrupt, one image label, all boxes valid and agreeing); every location assigned to exactly one split; exactly 600 images per class (420/90/90), sampled round-robin over locations then sequences",
+    "location_scope": "All locations that have any boxed_eligible image, including locations without any of the 16 classes, so a later open-set pool can be drawn only from test locations",
+    "selection_note": "Balanced at 600 images per class because annamite_striped_rabbit has only 602 eligible images. Replaces comparison_v1 for the 16-class study; results are not directly comparable with the 8-class benchmark."
+  },
+  "parent": "data/processed/swg16_v1",
+  "parent_manifest_sha256": "586fd4da81c031b4d028a1e34562341e4e73dcb724d8e5ddd55fef65bd5f3c24",
+  "change": "merge duplicate-import locations into one split; refill dropped rows",
+  "manifest_sha256": "b87965a82b924d5058c66eb549264cf4ed7ee99e48bbd1cdaa9f8c5a2983604d",
+  "files_sha256": {
+    "train.jsonl": "b2a8864c62b4fe9c887a3af604dcc79c5dd3900171fdfd54777c5cbb2eca12c5",
+    "val.jsonl": "c998dc8b3488b5374aa16e7126b53dcd2a0fa6fdd124ece02bea3c24cbfc1838",
+    "test.jsonl": "50a2f8fc8b5cac396b87e4da6da80da102ce4c52b49ef98da68ca07696d8dc56"
+  },
+  "script_sha256": {
+    "patch_swg16_links.py": "dd428409d94f536f147f0af99148d5c1e6e4159c38690c2e6c41679e0cf1e98f",
+    "split_swg16.py": "b7a649663206b3938c13e70b271a3255cd7f24ba661d5e283c44aaf0199c135e"
+  },
+  "location_counts": {
+    "train": 621,
+    "test": 134,
+    "val": 133
+  },
+  "test_policy": "test split used only for final scoring; thresholds and temperatures chosen on val"
+}

@@ -1,0 +1,34 @@
+{
+  "archives": [
+    {
+      "path": "data/images/swg_pilot_v2.zip",
+      "bytes": 6164651157,
+      "extraction_directory": "data/images",
+      "image_entries": 4000,
+      "sample_paths": [
+        "swg_pilot_v2/public/lao/loc_0001/2017/06/image_00001.jpg",
+        "swg_pilot_v2/public/lao/loc_0002/2017/06/image_00003.jpg",
+        "swg_pilot_v2/public/lao/loc_0002/2017/10/image_00090.jpg"
+      ],
+      "included_in_main_package": false,
+      "validation": "Central-directory paths and sizes only; not full CRC/image decode in this handoff."
+    },
+    {
+      "path": "outputs/tv1_w6/swg_train_expansion_w6_v1_additional.zip",
+      "bytes": 2246204406,
+      "extraction_directory": ".",
+      "image_entries": 1446,
+      "sample_paths": [
+        "data/images/swg_w5_extension/public/lao/loc_0000/2017/10/image_00011.jpg",
+        "data/images/swg_w5_extension/public/lao/loc_0001/2017/07/image_00015.jpg",
+        "data/images/swg_w5_extension/public/lao/loc_0002/2017/07/image_00123.jpg"
+      ],
+      "included_in_main_package": false,
+      "validation": "Central-directory paths and sizes only; not full CRC/image decode in this handoff."
+    }
+  ],
+  "required_train_val_images": 4846,
+  "required_paths_present_in_archives": true,
+  "missing": [],
+  "test_used_for_model_selection": false
+}

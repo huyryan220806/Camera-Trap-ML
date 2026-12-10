@@ -1,0 +1,53 @@
+{
+  "repair_missing_crop": {
+    "manifest_rows": 1,
+    "dataset_samples": 1
+  },
+  "partial_multi_box_repair": {
+    "manifest_rows": 2,
+    "second_crop_restored": true
+  },
+  "mixed_valid_invalid_repair": {
+    "valid_crop_restored": true
+  },
+  "source_change_with_metadata_rejected": true,
+  "existing_crops_without_metadata": {
+    "new_source_ids": [
+      "b"
+    ],
+    "manifest_parent_ids": [
+      "a",
+      "b"
+    ],
+    "new_meta_version": "v2"
+  },
+  "source_hash_local_vs_network": {
+    "local_crop_rows": 0,
+    "local_error_reasons": [
+      "source_hash_mismatch"
+    ],
+    "network_bytes_match_frozen_hash": false,
+    "network_crop_rows": 1,
+    "network_errors": []
+  },
+  "interruption_loses_completion_records": {
+    "crop_files_saved": 1,
+    "manifest_exists": false,
+    "images_reprocessed_on_retry": [
+      "a",
+      "b"
+    ]
+  },
+  "truncated_tail_after_completed_target": {
+    "runner_returned_normally": true,
+    "dataset_error": "JSONDecodeError: Expecting value: line 1 column 12 (char 11)"
+  },
+  "corruption_in_middle_skipped": true,
+  "writer_replace_on_current_os": {
+    "copy_fallback_observed": false,
+    "injected_copy_error": null,
+    "old_manifest_preserved_after_failure": null,
+    "note": "No copy-fallback finding is claimed when the injected path was not exercised."
+  },
+  "scope": "Synthetic temporary fixtures only. Original code/artifacts unchanged. HTTP bytes mocked; no network downloads."
+}

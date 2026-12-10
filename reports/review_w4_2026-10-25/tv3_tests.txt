@@ -1,0 +1,263 @@
+test_cancelled_slot_does_not_block_requested_slot (test_contracts.GpuScheduleTests.test_cancelled_slot_does_not_block_requested_slot) ... ok
+test_conflicting_slots_rejected_and_adjacent_slots_allowed (test_contracts.GpuScheduleTests.test_conflicting_slots_rejected_and_adjacent_slots_allowed) ... ok
+test_empty_shared_register_is_valid_without_claiming_reservations (test_contracts.GpuScheduleTests.test_empty_shared_register_is_valid_without_claiming_reservations) ... ok
+test_unconfirmed_resource_and_missing_timezone_rejected (test_contracts.GpuScheduleTests.test_unconfirmed_resource_and_missing_timezone_rejected) ... ok
+test_all_six_examples_match_contract (test_contracts.ResultContractTests.test_all_six_examples_match_contract) ... ok
+test_error_cannot_masquerade_as_partial_success (test_contracts.ResultContractTests.test_error_cannot_masquerade_as_partial_success) ... ok
+test_mixed_detections_require_review (test_contracts.ResultContractTests.test_mixed_detections_require_review) ... ok
+test_nan_and_repeated_json_keys_are_rejected (test_contracts.ResultContractTests.test_nan_and_repeated_json_keys_are_rejected) ... ok
+test_no_detection_cannot_be_ok_or_contain_error (test_contracts.ResultContractTests.test_no_detection_cannot_be_ok_or_contain_error) ... ok
+test_reject_class_map_mismatch (test_contracts.ResultContractTests.test_reject_class_map_mismatch) ... ok
+test_reject_out_of_bounds_and_normalized_as_pixel_empty_box (test_contracts.ResultContractTests.test_reject_out_of_bounds_and_normalized_as_pixel_empty_box) ... ok
+test_reject_unsorted_or_duplicate_top_k (test_contracts.ResultContractTests.test_reject_unsorted_or_duplicate_top_k) ... ok
+test_status_tracks_review_threshold_including_equality (test_contracts.ResultContractTests.test_status_tracks_review_threshold_including_equality) ... ok
+test_absolute_and_relative_box (test_metadata.MetadataTests.test_absolute_and_relative_box) ... ok
+test_audit_detects_sequence_and_location_leakage (test_metadata.MetadataTests.test_audit_detects_sequence_and_location_leakage) ... ok
+test_infeasible_split_is_rejected (test_metadata.MetadataTests.test_infeasible_split_is_rejected) ... ok
+test_label_normalization_does_not_merge_distinct_species (test_metadata.MetadataTests.test_label_normalization_does_not_merge_distinct_species) ... ok
+test_quality_and_ambiguous_labels_not_species (test_metadata.MetadataTests.test_quality_and_ambiguous_labels_not_species) ... ok
+test_reject_invalid_and_ambiguous_boxes (test_metadata.MetadataTests.test_reject_invalid_and_ambiguous_boxes) ... ok
+test_split_is_reproducible_and_location_disjoint (test_metadata.MetadataTests.test_split_is_reproducible_and_location_disjoint) ... ok
+test_missing_bbox (test_tv3_crop_eda.BoxEdgeTests.test_missing_bbox) ... ok
+test_negative_coordinates_rejected (test_tv3_crop_eda.BoxEdgeTests.test_negative_coordinates_rejected) ... ok
+test_one_pixel_box_not_scaled (test_tv3_crop_eda.BoxEdgeTests.test_one_pixel_box_not_scaled) ... ok
+test_overflow_beyond_tolerance_rejected (test_tv3_crop_eda.BoxEdgeTests.test_overflow_beyond_tolerance_rejected) ... ok
+test_overflow_within_tolerance_is_clipped (test_tv3_crop_eda.BoxEdgeTests.test_overflow_within_tolerance_is_clipped) ... ok
+test_failed_downloads_are_logged_and_not_counted (test_tv3_crop_eda.DownloadFailureTests.test_failed_downloads_are_logged_and_not_counted) ... ok
+test_decimal_coordinates_are_read_as_float_and_accepted (test_tv3_crop_eda.IjsonDecimalTests.test_decimal_coordinates_are_read_as_float_and_accepted) ... ok
+test_does_not_fill_from_val_or_test (test_tv3_crop_eda.SamplingTests.test_does_not_fill_from_val_or_test) ... ok
+test_images_without_boxes_skipped (test_tv3_crop_eda.SamplingTests.test_images_without_boxes_skipped) ... ok
+test_only_unique_train_ids (test_tv3_crop_eda.SamplingTests.test_only_unique_train_ids) ... ok
+test_seed_is_reproducible (test_tv3_crop_eda.SamplingTests.test_seed_is_reproducible) ... ok
+test_box_clamped_at_boundary (test_tv3_crop_pipeline.ClampBoxTests.test_box_clamped_at_boundary) ... ok
+test_box_completely_outside_returns_none (test_tv3_crop_pipeline.ClampBoxTests.test_box_completely_outside_returns_none) ... ok
+test_negative_x_clamped_to_zero (test_tv3_crop_pipeline.ClampBoxTests.test_negative_x_clamped_to_zero) ... ok
+test_normal_box (test_tv3_crop_pipeline.ClampBoxTests.test_normal_box) ... ok
+test_one_pixel_box_returns_none (test_tv3_crop_pipeline.ClampBoxTests.test_one_pixel_box_returns_none) ... ok
+test_too_small_crop_returns_none (test_tv3_crop_pipeline.ClampBoxTests.test_too_small_crop_returns_none) ... ok
+test_zero_width_after_clamp_returns_none (test_tv3_crop_pipeline.ClampBoxTests.test_zero_width_after_clamp_returns_none) ... ok
+test_class_counts (test_tv3_crop_pipeline.CropDatasetTests.test_class_counts) ... ok
+test_dataset_length (test_tv3_crop_pipeline.CropDatasetTests.test_dataset_length) ... ok
+test_duplicate_crop_id_raises_valueerror (test_tv3_crop_pipeline.CropDatasetTests.test_duplicate_crop_id_raises_valueerror)
+Mục 1 fix: Dataset phải từ chối crop_id trùng. ... ok
+test_getitem_returns_tensor_and_int (test_tv3_crop_pipeline.CropDatasetTests.test_getitem_returns_tensor_and_int) ... ok
+test_missing_manifest_raises_filenotfound (test_tv3_crop_pipeline.CropDatasetTests.test_missing_manifest_raises_filenotfound) ... ok
+test_wrong_split_raises_valueerror (test_tv3_crop_pipeline.CropDatasetTests.test_wrong_split_raises_valueerror)
+Mục 3 fix: Dòng có split sai phải bị từ chối. ... ok
+test_box_without_label_is_skipped (test_tv3_crop_pipeline.ProcessRecordTests.test_box_without_label_is_skipped) ... ok
+test_decode_failure_logged (test_tv3_crop_pipeline.ProcessRecordTests.test_decode_failure_logged) ... ok
+test_download_failure_logged_not_raised (test_tv3_crop_pipeline.ProcessRecordTests.test_download_failure_logged_not_raised) ... ok
+test_invalid_geometry_box_is_skipped (test_tv3_crop_pipeline.ProcessRecordTests.test_invalid_geometry_box_is_skipped) ... ok
+test_multi_animal_image_uses_box_label_not_image_label (test_tv3_crop_pipeline.ProcessRecordTests.test_multi_animal_image_uses_box_label_not_image_label)
+Ảnh có nhiều loài: mỗi box dùng nhãn riêng của box đó. ... ok
+test_normal_record_produces_one_crop_row (test_tv3_crop_pipeline.ProcessRecordTests.test_normal_record_produces_one_crop_row) ... ok
+test_one_bad_box_does_not_block_other_good_boxes (test_tv3_crop_pipeline.ProcessRecordTests.test_one_bad_box_does_not_block_other_good_boxes) ... ok
+test_record_without_boxes_is_skipped (test_tv3_crop_pipeline.ProcessRecordTests.test_record_without_boxes_is_skipped) ... ok
+test_source_hash_mismatch_logged (test_tv3_crop_pipeline.ProcessRecordTests.test_source_hash_mismatch_logged)
+Mục 4: Ảnh đọc được nhưng hash không khớp quality.sha256. ... ok
+test_split_is_inherited_from_manifest_not_box (test_tv3_crop_pipeline.ProcessRecordTests.test_split_is_inherited_from_manifest_not_box) ... ok
+test_bad_box_fatal_does_not_block_good_box (test_tv3_crop_pipeline.ResumeAndJsonlTests.test_bad_box_fatal_does_not_block_good_box)
+Mục 2 fix: Box xấu bị đánh fatal, box tốt còn lại được bỏ qua đúng cách. ... ok
+test_create_metadata_on_fresh_output (test_tv3_crop_pipeline.ResumeAndJsonlTests.test_create_metadata_on_fresh_output)
+Vòng 3 mục 2: Output mới tinh (chưa có artifact) → tạo meta OK. ... 12:21:18 [INFO] Tạo run mới, đã lưu fingerprint.
+ok
+test_fail_closed_missing_metadata_with_existing_artifact (test_tv3_crop_pipeline.ResumeAndJsonlTests.test_fail_closed_missing_metadata_with_existing_artifact)
+Vòng 3 mục 2: Có manifest nhưng thiếu run_meta → phải raise. ... ok
+test_hash_mismatch_not_completed (test_tv3_crop_pipeline.ResumeAndJsonlTests.test_hash_mismatch_not_completed)
+Mục 1 fix: File tồn tại nhưng hash sai → check_completed_per_box trả False. ... ok
+test_http_hash_match_accepted (test_tv3_crop_pipeline.ResumeAndJsonlTests.test_http_hash_match_accepted)
+Vòng 3 mục 3: Ảnh tải qua HTTP và hash đúng → trả bytes OK. ... ok
+test_http_hash_mismatch_rejected (test_tv3_crop_pipeline.ResumeAndJsonlTests.test_http_hash_mismatch_rejected)
+Vòng 3 mục 3: Ảnh tải qua HTTP nhưng hash sai quality.sha256 phải bị từ chối. ... ok
+test_load_jsonl_safe_raises_on_mid_file_error (test_tv3_crop_pipeline.ResumeAndJsonlTests.test_load_jsonl_safe_raises_on_mid_file_error)
+Vòng 3 mục 4: Lỗi JSON ở giữa file phải raise, không bỏ qua. ... ok
+test_missing_file_not_completed (test_tv3_crop_pipeline.ResumeAndJsonlTests.test_missing_file_not_completed)
+Mục 1 fix: File ảnh bị mất → check_completed_per_box trả False. ... ok
+test_partial_box_completion_not_completed (test_tv3_crop_pipeline.ResumeAndJsonlTests.test_partial_box_completion_not_completed)
+Mục 2 fix: Ngắt giữa ảnh có 2 box → chỉ 1 crop → chưa xong. ... ok
+test_repair_jsonl_fixes_file_on_disk (test_tv3_crop_pipeline.ResumeAndJsonlTests.test_repair_jsonl_fixes_file_on_disk)
+Vòng 3 mục 4: repair_jsonl_if_needed ghi lại file sạch trên đĩa. ... 12:21:18 [WARNING] Dòng cuối bị cắt trong C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\data\tmpehuaxdyi\manifest.jsonl, sửa và ghi lại file ngay.
+12:21:18 [INFO] Đã phục hồi manifest.jsonl: 1 dòng hợp lệ.
+ok
+test_repair_jsonl_no_pending_still_clean (test_tv3_crop_pipeline.ResumeAndJsonlTests.test_repair_jsonl_no_pending_still_clean)
+Vòng 3 mục 4: Dù pending=0, file vẫn được sửa sạch. ... 12:21:18 [WARNING] Dòng cuối bị cắt trong C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\data\tmp2md4yvfp\manifest.jsonl, sửa và ghi lại file ngay.
+12:21:18 [INFO] Đã phục hồi manifest.jsonl: 1 dòng hợp lệ.
+ok
+test_upsert_rows_no_duplicate (test_tv3_crop_pipeline.ResumeAndJsonlTests.test_upsert_rows_no_duplicate)
+Mục 1 fix: Chạy lại sau mất file → không tạo dòng trùng crop_id. ... ok
+test_valid_file_is_completed (test_tv3_crop_pipeline.ResumeAndJsonlTests.test_valid_file_is_completed)
+Mục 1 fix: File tồn tại và hash đúng → check_completed_per_box trả True. ... ok
+test_drop_last_false_no_crop_lost (test_tv3_w3_b2.B2DatasetValidationTests.test_drop_last_false_no_crop_lost)
+Lỗi 4: DataLoader phải giữ đủ tất cả crop, không drop batch cuối. ... ok
+test_fail_on_duplicate_crop_id (test_tv3_w3_b2.B2DatasetValidationTests.test_fail_on_duplicate_crop_id)
+Lỗi 3: crop_id trùng phải raise ValueError. ... ok
+test_fail_on_multiple_labels_per_image (test_tv3_w3_b2.B2DatasetValidationTests.test_fail_on_multiple_labels_per_image)
+Lỗi 3: cùng image_id có nhiều nhãn khác nhau phải raise ValueError. ... ok
+test_fail_on_split_mismatch (test_tv3_w3_b2.B2DatasetValidationTests.test_fail_on_split_mismatch)
+Dataset yêu cầu val nhưng manifest ghi train → raise. ... ok
+test_fail_on_unknown_label (test_tv3_w3_b2.B2DatasetValidationTests.test_fail_on_unknown_label) ... ok
+test_fail_on_zero_size_box (test_tv3_w3_b2.B2DatasetValidationTests.test_fail_on_zero_size_box)
+Lỗi 3: box có kích thước <= 0 phải raise ValueError. ... ok
+test_preflight_fails_if_sha256_missing (test_tv3_w3_b2.B2DatasetValidationTests.test_preflight_fails_if_sha256_missing)
+Lỗi 3: preflight bật mà thiếu sha256 phải raise, không bỏ qua. ... ok
+test_preflight_fails_if_sha256_wrong (test_tv3_w3_b2.B2DatasetValidationTests.test_preflight_fails_if_sha256_wrong)
+Preflight bật, hash sai → raise. ... ok
+test_sample_weight_is_inverse_crop_count (test_tv3_w3_b2.B2DatasetValidationTests.test_sample_weight_is_inverse_crop_count)
+Vì 2 crop cùng img_001, mỗi crop phải có sample_weight = 0.5. ... ok
+test_valid_manifest_loads_ok (test_tv3_w3_b2.B2DatasetValidationTests.test_valid_manifest_loads_ok) ... ok
+test_checkpoint_save_and_load (test_tv3_w3_b2.B2ModelTests.test_checkpoint_save_and_load) ... ok
+test_default_dropout_is_zero_per_protocol (test_tv3_w3_b2.B2ModelTests.test_default_dropout_is_zero_per_protocol)
+Protocol: không dùng dropout trong B2. ... ok
+test_model_forward_shape_and_probabilities (test_tv3_w3_b2.B2ModelTests.test_model_forward_shape_and_probabilities) ... ok
+test_anti_overwrite_refuses_existing_run_dir (test_tv3_w3_b2.GateAndCheckpointTests.test_anti_overwrite_refuses_existing_run_dir)
+Issue 3: Hệ thống phải từ chối ghi đè nếu thư mục run đã tồn tại và chứa file. ... 12:21:19 [INFO] Sử dụng thiết bị huấn luyện: cpu
+12:21:19 [INFO] Gate W3-01 OK: provenance.json SHA-256 khớp (d9fd5461e47be8b7...)
+12:21:20 [INFO] Gate W3-01 OK: tất cả file dữ liệu SHA-256 khớp với provenance.json (3 file đã xác minh)
+12:21:20 [ERROR] 
+======================================================================
+[LỖI TỪ CHỐI GHI ĐÈ RUN CŨ]
+Thư mục run 'C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\data\b2_overwrite_test_y4ifp6so\test_run' đã tồn tại và chứa dữ liệu!
+Để bảo vệ kết quả thí nghiệm trước đó, hệ thống từ chối ghi đè.
+Hãy đổi run_id trong config hoặc truyền --run-id mới (ví dụ: b2_run02).
+======================================================================
+ok
+test_best_epoch_tracking_accuracy (test_tv3_w3_b2.GateAndCheckpointTests.test_best_epoch_tracking_accuracy)
+Lỗi 6: best_epoch phải là epoch thật của best F1, không phải epoch cuối. ... 12:21:20 [INFO] Sử dụng thiết bị huấn luyện: cpu
+12:21:20 [INFO] [SMOKE-TEST] Sử dụng Dummy Dataset (16 train / 8 val mẫu), output: C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\outputs\b2_ckpt_test_c1qqsy_2
+12:21:20 [INFO] Khởi tạo B2CropClassifier (Backbone: resnet18, Pretrained: False)...
+12:21:20 [INFO] Bắt đầu huấn luyện B2 với ngân sách 2 epochs...
+12:21:22 [INFO] Epoch [1/2] (1.9s) Loss=2.2931 Acc=18.8% | Val Loss=2.1187 CropF1=6.2% ImgAcc=25.0% ImgF1=6.2%
+12:21:22 [INFO] --> Best checkpoint tại epoch 1 (ImgF1=6.25%).
+12:21:23 [INFO] Epoch [2/2] (1.6s) Loss=2.1728 Acc=12.5% | Val Loss=2.1757 CropF1=0.0% ImgAcc=0.0% ImgF1=0.0%
+12:21:23 [INFO] Hoàn tất sau 3.5s! Best epoch=1, Best ImgF1=6.25%
+12:21:23 [INFO] Kiểm định reload độc lập checkpoint tại: C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\outputs\b2_ckpt_test_c1qqsy_2\best_model.pt
+12:21:24 [INFO] Kiểm định reload checkpoint thành công: metadata đầy đủ, mô hình sẵn sàng cho TV4.
+12:21:24 [INFO] Đã xuất bảng so sánh tại: C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\outputs\b2_ckpt_test_c1qqsy_2\validation_comparison.md
+ok
+test_checkpoint_contains_full_tv4_metadata_and_reloads (test_tv3_w3_b2.GateAndCheckpointTests.test_checkpoint_contains_full_tv4_metadata_and_reloads)
+Issue 4: Checkpoint phải chứa class_map, id_to_label, preprocessing, is_official. ... 12:21:24 [INFO] Sử dụng thiết bị huấn luyện: cpu
+12:21:24 [INFO] [SMOKE-TEST] Sử dụng Dummy Dataset (16 train / 8 val mẫu), output: C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\outputs\b2_meta_test__6d7v42r
+12:21:24 [INFO] Khởi tạo B2CropClassifier (Backbone: resnet18, Pretrained: False)...
+12:21:24 [INFO] Bắt đầu huấn luyện B2 với ngân sách 1 epochs...
+12:21:26 [INFO] Epoch [1/1] (1.6s) Loss=2.2931 Acc=18.8% | Val Loss=2.1187 CropF1=6.2% ImgAcc=25.0% ImgF1=6.2%
+12:21:26 [INFO] --> Best checkpoint tại epoch 1 (ImgF1=6.25%).
+12:21:26 [INFO] Hoàn tất sau 1.7s! Best epoch=1, Best ImgF1=6.25%
+12:21:26 [INFO] Kiểm định reload độc lập checkpoint tại: C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\outputs\b2_meta_test__6d7v42r\best_model.pt
+12:21:26 [INFO] Kiểm định reload checkpoint thành công: metadata đầy đủ, mô hình sẵn sàng cho TV4.
+12:21:26 [INFO] Đã xuất bảng so sánh tại: C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\outputs\b2_meta_test__6d7v42r\validation_comparison.md
+ok
+test_gate_fails_if_files_missing (test_tv3_w3_b2.GateAndCheckpointTests.test_gate_fails_if_files_missing)
+Lỗi 3: Gate phải từ chối khi file không tồn tại. ... 12:21:26 [ERROR] 
+======================================================================
+[LỖI TIÊU CHÍ NGHIỆM THU TUẦN 3]
+Chưa thể chạy huấn luyện B2 chính thức vì thiếu file khóa dữ liệu W3-01:
+  - C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\data\processed\non_existent_xyz\b2\train.jsonl
+  - C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\data\processed\non_existent_xyz\b2\val.jsonl
+  - C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\data\processed\non_existent_xyz\class_map.json
+  - C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\data\processed\non_existent_xyz\provenance.json
+
+Quy tắc: 'Chỉ chạy chính thức sau khi W3-01 khóa manifest'.
+Hãy lấy dữ liệu từ nhánh TV1 (origin/feat/metadata-split) trước khi chạy.
+Để kiểm tra pipeline, dùng: python scripts/train_b2.py --smoke-test
+======================================================================
+ok
+test_gate_fails_if_provenance_sha_wrong (test_tv3_w3_b2.GateAndCheckpointTests.test_gate_fails_if_provenance_sha_wrong)
+Lỗi 3: Gate phải từ chối nếu provenance.json có SHA-256 sai. ... 12:21:26 [ERROR] 
+======================================================================
+[LỖI XÁC MINH SNAPSHOT]
+provenance.json tồn tại nhưng SHA-256 không khớp!
+  Kỳ vọng (đã thống nhất với TV2): d9fd5461e47be8b75cb214b988632405bcf3e629e258e35066115470b84b0a5f
+  Thực tế:                          d424d4f98e4981f8cdee4072972da4a850ac48f77564618864ed83fd34511911
+  File: C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\data\tmp9tvcx8kt\provenance.json
+
+Snapshot này KHÔNG phải bản đã khóa từ TV1 commit 7e9b194.
+Không được train trên dữ liệu chưa xác minh.
+======================================================================
+ok
+test_image_grouped_batch_sampler_keeps_all_parent_crops_in_same_batch (test_tv3_w3_b2.GateAndCheckpointTests.test_image_grouped_batch_sampler_keeps_all_parent_crops_in_same_batch)
+Issue 2: Toàn bộ crop của cùng image_id phải nằm trọn vẹn trong một batch. ... ok
+test_last_checkpoint_contains_last_epoch_not_best_metrics (test_tv3_w3_b2.GateAndCheckpointTests.test_last_checkpoint_contains_last_epoch_not_best_metrics)
+Lỗi 6: last_model.pt phải chứa metrics của epoch cuối, không phải best. ... 12:21:26 [INFO] Sử dụng thiết bị huấn luyện: cpu
+12:21:26 [INFO] [SMOKE-TEST] Sử dụng Dummy Dataset (16 train / 8 val mẫu), output: C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\outputs\b2_last_test_ttawby27
+12:21:26 [INFO] Khởi tạo B2CropClassifier (Backbone: resnet18, Pretrained: False)...
+12:21:26 [INFO] Bắt đầu huấn luyện B2 với ngân sách 2 epochs...
+12:21:28 [INFO] Epoch [1/2] (1.6s) Loss=2.2931 Acc=18.8% | Val Loss=2.1187 CropF1=6.2% ImgAcc=25.0% ImgF1=6.2%
+12:21:28 [INFO] --> Best checkpoint tại epoch 1 (ImgF1=6.25%).
+12:21:30 [INFO] Epoch [2/2] (1.7s) Loss=2.1728 Acc=12.5% | Val Loss=2.1757 CropF1=0.0% ImgAcc=0.0% ImgF1=0.0%
+12:21:30 [INFO] Hoàn tất sau 3.4s! Best epoch=1, Best ImgF1=6.25%
+12:21:30 [INFO] Kiểm định reload độc lập checkpoint tại: C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\outputs\b2_last_test_ttawby27\best_model.pt
+12:21:30 [INFO] Kiểm định reload checkpoint thành công: metadata đầy đủ, mô hình sẵn sàng cho TV4.
+12:21:30 [INFO] Đã xuất bảng so sánh tại: C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\outputs\b2_last_test_ttawby27\validation_comparison.md
+ok
+test_smoke_log_has_synthetic_marker (test_tv3_w3_b2.GateAndCheckpointTests.test_smoke_log_has_synthetic_marker)
+Lỗi 2: log file của smoke-test phải có SYNTHETIC_SMOKE marker ở dòng đầu. ... 12:21:30 [INFO] Sử dụng thiết bị huấn luyện: cpu
+12:21:30 [INFO] [SMOKE-TEST] Sử dụng Dummy Dataset (16 train / 8 val mẫu), output: C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\outputs\b2_log_test_zmit1s9w
+12:21:30 [INFO] Khởi tạo B2CropClassifier (Backbone: resnet18, Pretrained: False)...
+12:21:30 [INFO] Bắt đầu huấn luyện B2 với ngân sách 1 epochs...
+12:21:32 [INFO] Epoch [1/1] (1.6s) Loss=2.2931 Acc=18.8% | Val Loss=2.1187 CropF1=6.2% ImgAcc=25.0% ImgF1=6.2%
+12:21:32 [INFO] --> Best checkpoint tại epoch 1 (ImgF1=6.25%).
+12:21:32 [INFO] Hoàn tất sau 1.7s! Best epoch=1, Best ImgF1=6.25%
+12:21:32 [INFO] Kiểm định reload độc lập checkpoint tại: C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\outputs\b2_log_test_zmit1s9w\best_model.pt
+12:21:32 [INFO] Kiểm định reload checkpoint thành công: metadata đầy đủ, mô hình sẵn sàng cho TV4.
+12:21:33 [INFO] Đã xuất bảng so sánh tại: C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\outputs\b2_log_test_zmit1s9w\validation_comparison.md
+ok
+test_smoke_test_uses_isolated_tmp_dir (test_tv3_w3_b2.GateAndCheckpointTests.test_smoke_test_uses_isolated_tmp_dir)
+Lỗi 2: Smoke-test không được đụng vào thư mục output chính thức. ... 12:21:33 [INFO] Sử dụng thiết bị huấn luyện: cpu
+12:21:33 [INFO] [SMOKE-TEST] Sử dụng Dummy Dataset (16 train / 8 val mẫu), output: C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\outputs\b2_smoke_imsoensb
+12:21:33 [INFO] Khởi tạo B2CropClassifier (Backbone: resnet18, Pretrained: False)...
+12:21:33 [INFO] Bắt đầu huấn luyện B2 với ngân sách 1 epochs...
+12:21:34 [INFO] Epoch [1/1] (1.6s) Loss=2.2931 Acc=18.8% | Val Loss=2.1187 CropF1=6.2% ImgAcc=25.0% ImgF1=6.2%
+12:21:34 [INFO] --> Best checkpoint tại epoch 1 (ImgF1=6.25%).
+12:21:34 [INFO] Hoàn tất sau 1.7s! Best epoch=1, Best ImgF1=6.25%
+12:21:35 [INFO] Kiểm định reload độc lập checkpoint tại: C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\outputs\b2_smoke_imsoensb\best_model.pt
+12:21:35 [INFO] Kiểm định reload checkpoint thành công: metadata đầy đủ, mô hình sẵn sàng cho TV4.
+12:21:35 [INFO] Đã xuất bảng so sánh tại: C:\Users\loval\.codex\worktrees\review-tv3-week2\CameraTrapML\outputs\b2_smoke_imsoensb\validation_comparison.md
+ok
+test_aggregation_mean_probability_and_argmax (test_tv3_w3_b2.ImageAggregationTests.test_aggregation_mean_probability_and_argmax) ... ok
+test_format_validation_markdown_table (test_tv3_w3_b2.ImageAggregationTests.test_format_validation_markdown_table) ... ok
+test_single_crop_per_image_matches_standard_ce (test_tv3_w3_b2.PerImageLossTests.test_single_crop_per_image_matches_standard_ce)
+Khi mỗi ảnh chỉ có 1 crop, kết quả phải bằng CrossEntropyLoss thông thường. ... ok
+test_two_crops_per_image_gives_mean_of_means (test_tv3_w3_b2.PerImageLossTests.test_two_crops_per_image_gives_mean_of_means)
+Ảnh A có 2 crop, ảnh B có 1 crop: loss phải là mean(mean_A, mean_B), bukan mean của 3 crops. ... ok
+test_b3_checkpoint_compatibility_tv4 (test_tv3_w4.TestTV3Week4.test_b3_checkpoint_compatibility_tv4)
+Kiểm tra format checkpoint B3 tương thích hoàn toàn với adapter TV4. ... ok
+test_b3_config_validity (test_tv3_w4.TestTV3Week4.test_b3_config_validity)
+Kiểm tra cấu hình configs/b3_class_weighted.json hợp lệ và đúng chuẩn W4. ... ok
+test_b3_smoke_test_execution (test_tv3_w4.TestTV3Week4.test_b3_smoke_test_execution)
+Chạy thử nghiệm smoke test B3 và kiểm định toàn bộ pipeline sinh checkpoint. ... 12:21:36 [INFO] Thiết bị huấn luyện B3: cpu
+12:21:36 [INFO] [SMOKE-TEST] Chạy với Dummy Dataset (16 train / 8 val), output: C:\Users\loval\AppData\Local\Temp\test_b3_smoke_l49su2jd
+12:21:36 [INFO] Khởi tạo mô hình B3 (Backbone: resnet18, Pretrained: False)...
+12:21:36 [INFO] Bắt đầu huấn luyện B3 với ngân sách 2 epochs...
+12:21:37 [INFO] B3 Epoch [1/2] (1.6s) Loss=2.2931 Acc=18.8% | Val Loss=2.1187 CropF1=6.2% ImgAcc=25.0% ImgF1=6.2%
+12:21:37 [INFO] --> Best B3 checkpoint tại epoch 1 (ImgF1=6.25%).
+12:21:39 [INFO] B3 Epoch [2/2] (1.5s) Loss=2.1091 Acc=18.8% | Val Loss=2.1741 CropF1=4.2% ImgAcc=25.0% ImgF1=8.3%
+12:21:39 [INFO] --> Best B3 checkpoint tại epoch 2 (ImgF1=8.33%).
+12:21:39 [INFO] Hoàn tất huấn luyện B3 sau 3.3s! Best epoch=2, Best ImgF1=8.33%
+12:21:39 [INFO] Kiểm định reload độc lập checkpoint B3 tại: C:\Users\loval\AppData\Local\Temp\test_b3_smoke_l49su2jd\best_model.pt
+12:21:40 [INFO] Kiểm định reload full validation: Reload ImgF1=0.0833 | Best ImgF1=0.0833 | Delta=0.000000
+12:21:40 [INFO] Kiểm định reload checkpoint B3 thành công: mô hình tái lập kết quả validation.
+12:21:40 [INFO] Đã xuất báo cáo B3 tại: C:\Users\loval\AppData\Local\Temp\test_b3_smoke_l49su2jd\val_table.md
+ok
+test_class_weighted_loss_gradient (test_tv3_w4.TestTV3Week4.test_class_weighted_loss_gradient)
+Kiểm tra loss có trọng số lớp làm thay đổi loss tương ứng. ... ok
+test_class_weights_balanced_and_imbalanced (test_tv3_w4.TestTV3Week4.test_class_weights_balanced_and_imbalanced)
+Kiểm tra tính toán trọng số lớp trong các trường hợp cân bằng và mất cân bằng. ... ok
+test_error_analysis_anti_overwrite (test_tv3_w4.TestTV3Week4.test_error_analysis_anti_overwrite)
+Kiểm tra cơ chế chống ghi đè (Anti-overwrite) của error_analysis.py. ... 12:21:40 [INFO] Nạp checkpoint từ: C:\Users\loval\AppData\Local\Temp\tmp3q0nauy8\b2_model.pt
+12:21:40 [ERROR] 
+======================================================================
+[LỖI BẢO VỆ BẰNG CHỨNG GỐC - ANTI-OVERWRITE]
+File báo cáo 'error_analysis_b2.json' hoặc 'error_analysis_b2.md' đã tồn tại trong 'C:\Users\loval\AppData\Local\Temp\tmp3q0nauy8\reports'!
+Để tránh ghi đè làm mất bằng chứng gốc, hệ thống từ chối ghi đè.
+Hãy truyền tham số --attempt (ví dụ: --attempt attempt02) hoặc --overwrite để ghi đè.
+======================================================================
+ok
+test_error_analysis_components (test_tv3_w4.TestTV3Week4.test_error_analysis_components)
+Kiểm tra các hàm phân tích lỗi độc lập với dữ liệu mẫu. ... ok
+test_preflight_hash_check_rejection (test_tv3_w4.TestTV3Week4.test_preflight_hash_check_rejection)
+Kiểm tra B2ComparisonDataset từ chối ảnh nếu sha256 không khớp khi bật preflight_hash_check. ... ok
+
+----------------------------------------------------------------------
+Ran 101 tests in 26.076s
+
+OK

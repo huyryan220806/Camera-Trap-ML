@@ -1,0 +1,97 @@
+{
+ "locked_utc": "2026-12-09",
+ "purpose": "SWG-16 open-set benchmark, scored ONCE on test + osr pool",
+ "binding": {
+  "script": "ac842dd127b6660d08a9c6578c1261225a6125f546ceca1fec88cad2a7164aa2",
+  "rows": "43b97afa64b146deae70611a9bb46b48d7da0811e8046c4023394f407382929d",
+  "features": {
+   "speciesnet": "c3dfa3f9719fae02400a30dc7030332f928e8963fb8b6c0b691c5ec76d5029dc",
+   "dinov3": "df989db0f81eaf729bfc4f9cd4175532348f38c4515fd0ebea3632d777463568",
+   "bioclip": "540135badbddc19eb78de0122ba7ba4b0f069e528e355ec3c55c14b650f1d4ea"
+  },
+  "mca_outputs": "754cef61c0db75944eb593c200add96d538981c5ae43ee17f48fec71da8856c5",
+  "mca_head": "48e4881df97839f1e63979c57ebbb82fee9726450123bfbdb6966c90462cc36e",
+  "osr_manifest": "761cb0da00c353ee7f2ea74bafb6404c2c7ba08a50c510309a4b680fb87f1c6e",
+  "known_manifest": "b87965a82b924d5058c66eb549264cf4ed7ee99e48bbd1cdaa9f8c5a2983604d"
+ },
+ "boot": 4000,
+ "seed": 43,
+ "k_nn": 10,
+ "c_grid": [
+  0.0001,
+  0.0003,
+  0.001,
+  0.003,
+  0.01,
+  0.03,
+  0.1,
+  0.3,
+  1.0
+ ],
+ "val_choices": {
+  "sn_zs": {
+   "C": null,
+   "T": 1.0079789757917237
+  },
+  "sn_mca": {
+   "C": "epoch 11",
+   "T": 0.9831507533273697
+  },
+  "sn_lin": {
+   "C": 0.0003,
+   "T": 0.43770133368366115
+  },
+  "dino_lin": {
+   "C": 0.003,
+   "T": 0.7640660599435065
+  },
+  "bio_lin": {
+   "C": 0.001,
+   "T": 0.6563193586341403
+  }
+ },
+ "heads": [
+  "sn_zs",
+  "sn_mca",
+  "sn_lin",
+  "dino_lin",
+  "bio_lin"
+ ],
+ "scores": [
+  "msp",
+  "maxlogit",
+  "energy",
+  "negent",
+  "maha++",
+  "knn",
+  "nnguide",
+  "vim",
+  "gres",
+  "energy+gres",
+  "msp+gres",
+  "knn+gres",
+  "maha+++gres",
+  "vim+gres"
+ ],
+ "aggregation": [
+  "image (mean over own-label crops)",
+  "sequence (mean over images sharing seq_id in pooled test+osr)"
+ ],
+ "primary": "AUROC known-test vs unknown, all and per level near/mid/far, with paired location bootstrap 95% CI",
+ "secondary": [
+  "FPR@95TPR",
+  "OSCR",
+  "AURC",
+  "closed-set accuracy / macro-F1 on 1440 test images"
+ ],
+ "hypotheses": [
+  "H1: score+gres beats the same score alone, most on near unknowns",
+  "H2: sequence aggregation raises AUROC over image level",
+  "H3: SpeciesNet heads beat DINOv3/BioCLIP linear probes (possible SWG exposure of SpeciesNet: reported as a limitation)"
+ ],
+ "selection_rule": "nothing chosen on unknown images; C, T and MCA epoch on val; combos = sum of val-known z-scores",
+ "not_included": [
+  "NCMAgreement (Huo 2025): not implemented yet",
+  "BioCLIP zero-shot text head: not run"
+ ]
+}

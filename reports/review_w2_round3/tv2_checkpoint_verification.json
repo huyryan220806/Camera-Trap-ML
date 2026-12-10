@@ -1,0 +1,46 @@
+{
+  "review_date": "2026-10-11",
+  "shared_url": "https://drive.google.com/file/d/18ESoOAV8KqvSV2StS808BvKkcWaNSpUr/view?usp=drive_link",
+  "authenticated_request": false,
+  "downloaded_this_run": true,
+  "checkpoint_bytes": 44837567,
+  "checkpoint_sha256": "d1ba497f1c21a5a259a99f55335d47288ee047f7f1c6236ec8b8dfa439649680",
+  "validation_images_verified_against_tv1_v2": 64,
+  "environment": {
+    "python": "3.12.10",
+    "torch": "2.8.0+cpu",
+    "torchvision": "0.23.0+cpu"
+  },
+  "validation": {
+    "provenance": {
+      "status": "PASS",
+      "source_manifest_hash": "PASS",
+      "validation_manifest_hash": "PASS",
+      "class_map": "PASS",
+      "class_map_hash": "PASS",
+      "source_membership": "PASS",
+      "image_sha256_verified": 0,
+      "images_without_frozen_sha256": 64
+    },
+    "reload": "PASS",
+    "epoch": 4,
+    "samples": 64,
+    "metrics": {
+      "macro_f1": 0.3616866793337382,
+      "macro_precision": 0.46773504273504274,
+      "macro_recall": 0.375,
+      "accuracy": 0.375
+    },
+    "val_loss": 1.7887234091758728,
+    "metric_absolute_differences": {
+      "macro_f1": 0.0,
+      "macro_precision": 0.0,
+      "macro_recall": 0.0,
+      "accuracy": 0.0
+    }
+  },
+  "B0_run01_artifacts_unchanged": true,
+  "retrained": false,
+  "test_inference_used": false,
+  "status": "PASS"
+}

@@ -1,0 +1,415 @@
+{
+  "snapshot": "bda4eaa6bbc185420680ab00887dddb7b74b88dd",
+  "cutoff": "pre-R7",
+  "models": [
+    {
+      "name": "B1",
+      "acc": 0.565,
+      "f1": 0.5624506867795478,
+      "train": 2800
+    },
+    {
+      "name": "B2",
+      "acc": 0.7466666666666667,
+      "f1": 0.7454765175212034,
+      "train": 2800
+    },
+    {
+      "name": "R0",
+      "acc": 0.845,
+      "f1": 0.8444008279545705,
+      "train": 2800
+    },
+    {
+      "name": "R1",
+      "acc": 0.835,
+      "f1": 0.8338641693401928,
+      "train": 2800
+    },
+    {
+      "name": "R2",
+      "acc": 0.8516666666666667,
+      "f1": 0.850650853041619,
+      "train": 2800
+    },
+    {
+      "name": "R3",
+      "acc": 0.8433333333333334,
+      "f1": 0.8427567876976385,
+      "train": 2800
+    },
+    {
+      "name": "R4",
+      "acc": 0.8516666666666667,
+      "f1": 0.850644765168246,
+      "train": 2800
+    },
+    {
+      "name": "R6*",
+      "acc": 0.865,
+      "f1": 0.8641867348386344,
+      "train": 4246
+    }
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.43058463499969823,
+      "val_loss": 0.4832983911037445,
+      "accuracy": 0.8433333333333334,
+      "macro_f1": 0.8430845007460719
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.41056890527105394,
+      "val_loss": 0.4618968665599823,
+      "accuracy": 0.845,
+      "macro_f1": 0.8446243322567761
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.37821841294494596,
+      "val_loss": 0.45203545689582825,
+      "accuracy": 0.8516666666666667,
+      "macro_f1": 0.8514061908937754
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.35446760978700953,
+      "val_loss": 0.4378781020641327,
+      "accuracy": 0.855,
+      "macro_f1": 0.854197532644053
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.33366100770008195,
+      "val_loss": 0.4342100918292999,
+      "accuracy": 0.8533333333333334,
+      "macro_f1": 0.8526661810842353
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.31583884322892974,
+      "val_loss": 0.4285030663013458,
+      "accuracy": 0.8566666666666667,
+      "macro_f1": 0.8561328877334617
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.30208464469262747,
+      "val_loss": 0.433120459318161,
+      "accuracy": 0.855,
+      "macro_f1": 0.8543273118946537
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.27915748240290905,
+      "val_loss": 0.4270645081996918,
+      "accuracy": 0.8633333333333333,
+      "macro_f1": 0.8622245617625184
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.2723315094643448,
+      "val_loss": 0.42806804180145264,
+      "accuracy": 0.855,
+      "macro_f1": 0.8541725668234565
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.2606485675725873,
+      "val_loss": 0.42453622817993164,
+      "accuracy": 0.8583333333333333,
+      "macro_f1": 0.8575081713885913
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.25241024967750747,
+      "val_loss": 0.4242781102657318,
+      "accuracy": 0.865,
+      "macro_f1": 0.8639247144128168
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.24159276385998202,
+      "val_loss": 0.4225427508354187,
+      "accuracy": 0.8583333333333333,
+      "macro_f1": 0.8573558688641071
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.23591028110257833,
+      "val_loss": 0.4211072027683258,
+      "accuracy": 0.865,
+      "macro_f1": 0.8641867348386344
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.23060105218417615,
+      "val_loss": 0.4248836040496826,
+      "accuracy": 0.8583333333333333,
+      "macro_f1": 0.857080838794339
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.22761061527230436,
+      "val_loss": 0.4229503870010376,
+      "accuracy": 0.8616666666666667,
+      "macro_f1": 0.8607473636349944
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.22644267859736172,
+      "val_loss": 0.42215001583099365,
+      "accuracy": 0.8616666666666667,
+      "macro_f1": 0.8607251107793713
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.2223725766810576,
+      "val_loss": 0.4223092794418335,
+      "accuracy": 0.8633333333333333,
+      "macro_f1": 0.8623686408391834
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.22201844715686264,
+      "val_loss": 0.42249128222465515,
+      "accuracy": 0.8633333333333333,
+      "macro_f1": 0.8623686408391834
+    }
+  ],
+  "counts": [
+    584,
+    360,
+    572,
+    514,
+    536,
+    521,
+    570,
+    589
+  ],
+  "classes": [
+    "Mang lớn",
+    "Thỏ vằn",
+    "Sambar",
+    "Sơn dương",
+    "Cầy vòi hương",
+    "Cầy vòi mốc",
+    "Gà lôi trắng",
+    "Lợn rừng"
+  ],
+  "confusion": [
+    [
+      54,
+      1,
+      10,
+      1,
+      1,
+      2,
+      1,
+      5
+    ],
+    [
+      0,
+      72,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      4,
+      0,
+      64,
+      0,
+      0,
+      3,
+      1,
+      3
+    ],
+    [
+      0,
+      0,
+      2,
+      69,
+      0,
+      1,
+      0,
+      3
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      65,
+      8,
+      0,
+      0
+    ],
+    [
+      1,
+      3,
+      0,
+      2,
+      8,
+      57,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      72,
+      3
+    ],
+    [
+      3,
+      0,
+      2,
+      0,
+      1,
+      1,
+      2,
+      66
+    ]
+  ],
+  "per_class": [
+    {
+      "class_id": 0,
+      "label": "large_antlered_muntjac",
+      "precision": 0.8709677419354839,
+      "recall": 0.72,
+      "f1": 0.7883211678832117,
+      "support": 75
+    },
+    {
+      "class_id": 1,
+      "label": "annamite_striped_rabbit",
+      "precision": 0.935064935064935,
+      "recall": 0.96,
+      "f1": 0.9473684210526315,
+      "support": 75
+    },
+    {
+      "class_id": 2,
+      "label": "sambar",
+      "precision": 0.8205128205128205,
+      "recall": 0.8533333333333334,
+      "f1": 0.8366013071895425,
+      "support": 75
+    },
+    {
+      "class_id": 3,
+      "label": "chinese_serow",
+      "precision": 0.9324324324324325,
+      "recall": 0.92,
+      "f1": 0.9261744966442953,
+      "support": 75
+    },
+    {
+      "class_id": 4,
+      "label": "common_palm_civet",
+      "precision": 0.8552631578947368,
+      "recall": 0.8666666666666667,
+      "f1": 0.8609271523178808,
+      "support": 75
+    },
+    {
+      "class_id": 5,
+      "label": "masked_palm_civet",
+      "precision": 0.7808219178082192,
+      "recall": 0.76,
+      "f1": 0.7702702702702703,
+      "support": 75
+    },
+    {
+      "class_id": 6,
+      "label": "silver_pheasant",
+      "precision": 0.9473684210526315,
+      "recall": 0.96,
+      "f1": 0.9536423841059603,
+      "support": 75
+    },
+    {
+      "class_id": 7,
+      "label": "eurasian_wild_pig",
+      "precision": 0.7857142857142857,
+      "recall": 0.88,
+      "f1": 0.8301886792452831,
+      "support": 75
+    }
+  ],
+  "titles": [
+    "Nhận dạng động vật từ ảnh bẫy camera tại Trường Sơn",
+    "Những công trình đã giải quyết bài toán này",
+    "Động lực nghiên cứu và bằng chứng thực tế",
+    "Phát biểu bài toán và giới hạn phạm vi",
+    "Mục tiêu chính và các mục tiêu phụ",
+    "Câu hỏi nghiên cứu của nhóm",
+    "Các khái niệm sử dụng trong nghiên cứu",
+    "Khoảng trống và lựa chọn của nhóm",
+    "ResNet18 và Vision Transformer",
+    "DINOv3: học biểu diễn và chuyển sang nhận loài",
+    "Kiến trúc DINOv3 ViT-S/16 trong đồ án",
+    "Các cách khai thác biểu diễn DINOv3",
+    "Flowchart của quy trình nghiên cứu",
+    "Xây dựng tập dữ liệu đủ điều kiện",
+    "Chia tập theo địa điểm và chuỗi",
+    "Tám lớp và phân bố train mở rộng",
+    "Ma trận thí nghiệm và các yếu tố thay đổi",
+    "Hàm mất mát và gộp dự đoán nhiều crop",
+    "Cấu hình huấn luyện và chọn checkpoint",
+    "Tiêu chí đánh giá và cách tránh diễn giải sai",
+    "Flowchart suy luận và duyệt kết quả",
+    "Ứng dụng nhiều box và lưu bản duyệt",
+    "Kết quả trên cùng 600 ảnh validation",
+    "Mức cải thiện và độ ổn định quan sát được",
+    "Diễn biến loss của R6",
+    "Accuracy và macro-F1 qua các epoch",
+    "Nhầm lẫn theo lớp của R6",
+    "Ví dụ lỗi cần được rà soát bởi người dùng",
+    "Tốc độ demo trong cấu hình đo cụ thể",
+    "Giới hạn và nguy cơ ảnh hưởng kết luận",
+    "Kết luận và hướng phát triển",
+    "Tài liệu tham khảo: bài toán và nền tảng",
+    "Tài liệu tham khảo: DINOv3 và bằng chứng"
+  ],
+  "tableOwners": [
+    2,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    14,
+    15,
+    17,
+    19,
+    20,
+    24,
+    27,
+    29,
+    30,
+    31
+  ],
+  "chartOwners": [
+    16,
+    23,
+    25,
+    26
+  ],
+  "diagramOwners": [
+    11,
+    13,
+    21
+  ]
+}

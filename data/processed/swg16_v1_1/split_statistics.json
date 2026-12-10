@@ -1,0 +1,386 @@
+[
+  {
+    "label": "large_antlered_muntjac",
+    "split": "train",
+    "images": 420,
+    "sequences": 380,
+    "locations": 201,
+    "boxes": 433
+  },
+  {
+    "label": "large_antlered_muntjac",
+    "split": "val",
+    "images": 90,
+    "sequences": 84,
+    "locations": 51,
+    "boxes": 90
+  },
+  {
+    "label": "large_antlered_muntjac",
+    "split": "test",
+    "images": 90,
+    "sequences": 77,
+    "locations": 42,
+    "boxes": 91
+  },
+  {
+    "label": "annamite_striped_rabbit",
+    "split": "train",
+    "images": 420,
+    "sequences": 228,
+    "locations": 55,
+    "boxes": 422
+  },
+  {
+    "label": "annamite_striped_rabbit",
+    "split": "val",
+    "images": 90,
+    "sequences": 47,
+    "locations": 18,
+    "boxes": 91
+  },
+  {
+    "label": "annamite_striped_rabbit",
+    "split": "test",
+    "images": 90,
+    "sequences": 57,
+    "locations": 15,
+    "boxes": 90
+  },
+  {
+    "label": "sambar",
+    "split": "train",
+    "images": 420,
+    "sequences": 371,
+    "locations": 174,
+    "boxes": 461
+  },
+  {
+    "label": "sambar",
+    "split": "val",
+    "images": 90,
+    "sequences": 79,
+    "locations": 32,
+    "boxes": 106
+  },
+  {
+    "label": "sambar",
+    "split": "test",
+    "images": 90,
+    "sequences": 75,
+    "locations": 37,
+    "boxes": 98
+  },
+  {
+    "label": "chinese_serow",
+    "split": "train",
+    "images": 420,
+    "sequences": 281,
+    "locations": 154,
+    "boxes": 430
+  },
+  {
+    "label": "chinese_serow",
+    "split": "val",
+    "images": 90,
+    "sequences": 62,
+    "locations": 35,
+    "boxes": 92
+  },
+  {
+    "label": "chinese_serow",
+    "split": "test",
+    "images": 90,
+    "sequences": 56,
+    "locations": 26,
+    "boxes": 97
+  },
+  {
+    "label": "common_palm_civet",
+    "split": "train",
+    "images": 420,
+    "sequences": 328,
+    "locations": 183,
+    "boxes": 424
+  },
+  {
+    "label": "common_palm_civet",
+    "split": "val",
+    "images": 90,
+    "sequences": 64,
+    "locations": 34,
+    "boxes": 90
+  },
+  {
+    "label": "common_palm_civet",
+    "split": "test",
+    "images": 90,
+    "sequences": 77,
+    "locations": 39,
+    "boxes": 90
+  },
+  {
+    "label": "masked_palm_civet",
+    "split": "train",
+    "images": 420,
+    "sequences": 336,
+    "locations": 220,
+    "boxes": 422
+  },
+  {
+    "label": "masked_palm_civet",
+    "split": "val",
+    "images": 90,
+    "sequences": 73,
+    "locations": 55,
+    "boxes": 90
+  },
+  {
+    "label": "masked_palm_civet",
+    "split": "test",
+    "images": 90,
+    "sequences": 66,
+    "locations": 47,
+    "boxes": 92
+  },
+  {
+    "label": "silver_pheasant",
+    "split": "train",
+    "images": 420,
+    "sequences": 308,
+    "locations": 172,
+    "boxes": 539
+  },
+  {
+    "label": "silver_pheasant",
+    "split": "val",
+    "images": 90,
+    "sequences": 72,
+    "locations": 41,
+    "boxes": 111
+  },
+  {
+    "label": "silver_pheasant",
+    "split": "test",
+    "images": 90,
+    "sequences": 62,
+    "locations": 32,
+    "boxes": 109
+  },
+  {
+    "label": "eurasian_wild_pig",
+    "split": "train",
+    "images": 420,
+    "sequences": 408,
+    "locations": 382,
+    "boxes": 521
+  },
+  {
+    "label": "eurasian_wild_pig",
+    "split": "val",
+    "images": 90,
+    "sequences": 89,
+    "locations": 80,
+    "boxes": 116
+  },
+  {
+    "label": "eurasian_wild_pig",
+    "split": "test",
+    "images": 90,
+    "sequences": 88,
+    "locations": 80,
+    "boxes": 110
+  },
+  {
+    "label": "stump_tailed_macaque",
+    "split": "train",
+    "images": 420,
+    "sequences": 414,
+    "locations": 398,
+    "boxes": 546
+  },
+  {
+    "label": "stump_tailed_macaque",
+    "split": "val",
+    "images": 90,
+    "sequences": 90,
+    "locations": 90,
+    "boxes": 118
+  },
+  {
+    "label": "stump_tailed_macaque",
+    "split": "test",
+    "images": 90,
+    "sequences": 89,
+    "locations": 79,
+    "boxes": 114
+  },
+  {
+    "label": "ferret_badger",
+    "split": "train",
+    "images": 420,
+    "sequences": 409,
+    "locations": 338,
+    "boxes": 428
+  },
+  {
+    "label": "ferret_badger",
+    "split": "val",
+    "images": 90,
+    "sequences": 87,
+    "locations": 75,
+    "boxes": 91
+  },
+  {
+    "label": "ferret_badger",
+    "split": "test",
+    "images": 90,
+    "sequences": 87,
+    "locations": 62,
+    "boxes": 90
+  },
+  {
+    "label": "red_cheeked_squirrel",
+    "split": "train",
+    "images": 420,
+    "sequences": 383,
+    "locations": 252,
+    "boxes": 422
+  },
+  {
+    "label": "red_cheeked_squirrel",
+    "split": "val",
+    "images": 90,
+    "sequences": 86,
+    "locations": 54,
+    "boxes": 92
+  },
+  {
+    "label": "red_cheeked_squirrel",
+    "split": "test",
+    "images": 90,
+    "sequences": 84,
+    "locations": 43,
+    "boxes": 90
+  },
+  {
+    "label": "pig_tailed_macaque",
+    "split": "train",
+    "images": 420,
+    "sequences": 389,
+    "locations": 225,
+    "boxes": 505
+  },
+  {
+    "label": "pig_tailed_macaque",
+    "split": "val",
+    "images": 90,
+    "sequences": 83,
+    "locations": 56,
+    "boxes": 103
+  },
+  {
+    "label": "pig_tailed_macaque",
+    "split": "test",
+    "images": 90,
+    "sequences": 80,
+    "locations": 53,
+    "boxes": 119
+  },
+  {
+    "label": "yellow_throated_marten",
+    "split": "train",
+    "images": 420,
+    "sequences": 335,
+    "locations": 217,
+    "boxes": 454
+  },
+  {
+    "label": "yellow_throated_marten",
+    "split": "val",
+    "images": 90,
+    "sequences": 74,
+    "locations": 51,
+    "boxes": 96
+  },
+  {
+    "label": "yellow_throated_marten",
+    "split": "test",
+    "images": 90,
+    "sequences": 67,
+    "locations": 41,
+    "boxes": 100
+  },
+  {
+    "label": "crab_eating_mongoose",
+    "split": "train",
+    "images": 420,
+    "sequences": 371,
+    "locations": 217,
+    "boxes": 446
+  },
+  {
+    "label": "crab_eating_mongoose",
+    "split": "val",
+    "images": 90,
+    "sequences": 66,
+    "locations": 43,
+    "boxes": 96
+  },
+  {
+    "label": "crab_eating_mongoose",
+    "split": "test",
+    "images": 90,
+    "sequences": 72,
+    "locations": 41,
+    "boxes": 97
+  },
+  {
+    "label": "roosevelts_muntjac_group",
+    "split": "train",
+    "images": 420,
+    "sequences": 363,
+    "locations": 203,
+    "boxes": 440
+  },
+  {
+    "label": "roosevelts_muntjac_group",
+    "split": "val",
+    "images": 90,
+    "sequences": 77,
+    "locations": 49,
+    "boxes": 94
+  },
+  {
+    "label": "roosevelts_muntjac_group",
+    "split": "test",
+    "images": 90,
+    "sequences": 75,
+    "locations": 47,
+    "boxes": 91
+  },
+  {
+    "label": "asiatic_brush_tailed_porcupine",
+    "split": "train",
+    "images": 420,
+    "sequences": 314,
+    "locations": 114,
+    "boxes": 429
+  },
+  {
+    "label": "asiatic_brush_tailed_porcupine",
+    "split": "val",
+    "images": 90,
+    "sequences": 64,
+    "locations": 23,
+    "boxes": 90
+  },
+  {
+    "label": "asiatic_brush_tailed_porcupine",
+    "split": "test",
+    "images": 90,
+    "sequences": 66,
+    "locations": 20,
+    "boxes": 95
+  }
+]

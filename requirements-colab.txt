@@ -1,0 +1,6 @@
+# Keep the CUDA torch/torchvision pair preinstalled by Colab.
+numpy>=1.26,<3
+Pillow>=10,<13
+scikit-learn>=1.4,<2
+matplotlib>=3.8,<4
+pandas>=2,<4
