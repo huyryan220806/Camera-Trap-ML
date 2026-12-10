@@ -1,0 +1,68 @@
+{
+  "scope": "Synthetic probes and safe checkpoint loads, no Test inference or official training",
+  "b2_sha256": "8787ffaf1e56e6316a137e2f94f81b0a21608910bb3198fe6724c129242127e5",
+  "torch": "2.8.0+cpu",
+  "new_handoff_snippet": {
+    "status": "REPRODUCED_FAILURE",
+    "error": "Error(s) in loading state_dict for ResNet:\n\tMissing key(s) in state_dict: \"conv1.weight\", \"bn1.weight\", \"bn1.bias\", \"bn1.running_mean\", \"bn1.running_var\", \"layer1.0.conv1.weight\", \"layer1.0.bn1.weight\", \"layer1.0.bn1.bias\", \"layer1.0.bn1.running_mean\", \"layer1.0.bn1.running_var\", \"layer1.0.conv2.weight\", \"layer1.0.bn2.weight\", \"layer1.0.bn2.bias\", \"layer1.0.bn2.running_mean\", \"layer1.0.bn2.running_var\", \"layer1.1.conv1.weight\", \"layer1.1.bn1.weight\", \"layer1.1.bn1.bias\", \"layer1.1.bn1.running_mean\", \"layer1.1.bn1.running_var\", \"layer1.1.conv2.weight\", \"layer1.1.bn2.weight\", \"layer1.1.bn2.bias\", \"layer1.1.bn2.running_mean\", \"layer1.1.bn2.running_var\", \"layer2.0.conv1.weight\", \"layer2.0.bn1.weight\", \"layer2.0.bn1.bias\", \"layer2.0.bn1.running_mean\", \"layer2.0.bn1.running_var\", \"layer2.0.conv2.weight\", \"layer2.0.bn2.weight\", \"layer2.0.bn2.bias\", \"layer2.0.bn2.running_mean\", \"layer2.0.bn2.running_var\", \"layer2.0.downsample.0.weight\", \"layer2.0.downsample.1.weight\", \"layer2.0.downsample.1.bias\", \"layer2.0.downsample.1.running_mean\", \"layer2.0.downsample.1.running_var\", \"layer2.1.conv1.weight\", \"layer2.1.bn1.weight\", \"layer2.1.bn1.bias\", \"layer2.1.bn1.running_mean\", \"layer2.1.bn1.running_var\", \"layer2.1.conv2.weight\", \"layer2.1.bn2.weight\", \"layer2.1.bn2.bias\", \"layer2.1.bn2.running_mean\", \"layer2.1.bn2.running_var\", \"layer3.0.conv1.weight\", \"layer3.0.bn1.weight\", \"layer3.0.bn1.bias\", \"layer3.0.bn1.running_mean\", \"layer3.0.bn1.running_var\", \"layer3.0.conv2.weight\", \"layer3.0.bn2.weight\", \"layer3.0.bn2.bias\", \"layer3.0.bn2.running_mean\", \"layer3.0.bn2.running_var\", \"layer3.0.downsample.0.weight\", \"layer3.0.downsample.1.weight\", \"layer3.0.downsample.1.bias\", \"layer3.0.downsample.1.running_mean\", \"layer3.0.downsample.1.running_var\", \"layer3.1.conv1.weight\", \"layer3.1.bn1.weight\", \"layer3.1.bn1.bias\", \"layer3.1.bn1.running_mean\", \"layer3.1.bn1.running_var\", \"layer3.1.conv2.weight\", \"layer3.1.bn2.weight\", \"layer3.1.bn2.bias\", \"layer3.1.bn2.running_mean\", \"layer3.1.bn2.running_var\", \"layer4.0.conv1.weight\", \"layer4.0.bn1.weight\", \"layer4.0.bn1.bias\", \"layer4.0.bn1.running_mean\", \"layer4.0.bn1.running_var\", \"layer4.0.conv2.weight\", \"layer4.0.bn2.weight\", \"layer4.0.bn2.bias\", \"layer4.0.bn2.running_mean\", \"layer4.0.bn2.running_var\", \"layer4.0.downsample.0.weight\", \"layer4.0.downsample.1.weight\", \"layer4.0.downsample.1.bias\", \"layer4.0.downsample.1.running_mean\", \"layer4.0.downsample.1.running_var\", \"layer4.1.conv1.weight\", \"layer4.1.bn1.weight\", \"layer4.1.bn1.bias\", \"layer4.1.bn1.running_mean\", \"layer4.1.bn1.running_var\", \"layer4.1.conv2.weight\", \"layer4.1.bn2.weight\", \"layer4.1.bn2.bias\", \"layer4.1.bn2.running_mean\", \"layer4.1.bn2.running_var\", \"fc.weight\", \"fc.bias\". \n\tUnexpected key(s) in state_dict: \"backbone.conv1.weight\", \"backbone.bn1.weight\", \"backbone.bn1.bias\", \"backbone.bn1.running_mean\", \"backbone.bn1.running_var\", \"backbone.bn1.num_batches_tracked\", \"backbone.layer1.0.conv1.weight\", \"backbone.layer1.0.bn1.weight\", \"backbone.layer1.0.bn1.bias\", \"backbone.layer1.0.bn1.running_mean\", \"backbone.layer1.0.bn1.running_var\", \"backbone.layer1.0.bn1.num_batches_tracked\", \"backbone.layer1.0.conv2.weight\", \"backbone.layer1.0.bn2.weight\", \"backbone.layer1.0.bn2.bias\", \"backbone.layer1.0.bn2.running_mean\", \"backbone.layer1.0.bn2.running_var\", \"backbone.layer1.0.bn2.num_batches_tracked\", \"backbone.layer1.1.conv1.weight\", \"backbone.layer1.1.bn1.weight\", \"backbone.layer1.1.bn1.bias\", \"backbone.layer1.1.bn1.running_mean\", \"backbone.layer1.1.bn1.running_var\", \"backbone.layer1.1.bn1.num_batches_tracked\", \"backbone.layer1.1.conv2.weight\", \"backbone.layer1.1.bn2.weight\", \"backbone.layer1.1.bn2.bias\", \"backbone.layer1.1.bn2.running_mean\", \"backbone.layer1.1.bn2.running_var\", \"backbone.layer1.1.bn2.num_batches_tracked\", \"backbone.layer2.0.conv1.weight\", \"backbone.layer2.0.bn1.weight\", \"backbone.layer2.0.bn1.bias\", \"backbone.layer2.0.bn1.running_mean\", \"backbone.layer2.0.bn1.running_var\", \"backbone.layer2.0.bn1.num_batches_tracked\", \"backbone.layer2.0.conv2.weight\", \"backbone.layer2.0.bn2.weight\", \"backbone.layer2.0.bn2.bias\", \"backbone.layer2.0.bn2.running_mean\", \"backbone.layer2.0.bn2.running_var\", \"backbone.layer2.0.bn2.num_batches_tracked\", \"backbone.layer2.0.downsample.0.weight\", \"backbone.layer2.0.downsample.1.weight\", \"backbone.layer2.0.downsample.1.bias\", \"backbone.layer2.0.downsample.1.running_mean\", \"backbone.layer2.0.downsample.1.running_var\", \"backbone.layer2.0.downsample.1.num_batches_tracked\", \"backbone.layer2.1.conv1.weight\", \"backbone.layer2.1.bn1.weight\", \"backbone.layer2.1.bn1.bias\", \"backbone.layer2.1.bn1.running_mean\", \"backbone.layer2.1.bn1.running_var\", \"backbone.layer2.1.bn1.num_batches_tracked\", \"backbone.layer2.1.conv2.weight\", \"backbone.layer2.1.bn2.weight\", \"backbone.layer2.1.bn2.bias\", \"backbone.layer2.1.bn2.running_mean\", \"backbone.layer2.1.bn2.running_var\", \"backbone.layer2.1.bn2.num_batches_tracked\", \"backbone.layer3.0.conv1.weight\", \"backbone.layer3.0.bn1.weight\", \"backbone.layer3.0.bn1.bias\", \"backbone.layer3.0.bn1.running_mean\", \"backbone.layer3.0.bn1.running_var\", \"backbone.layer3.0.bn1.num_batches_tracked\", \"backbone.layer3.0.conv2.weight\", \"backbone.layer3.0.bn2.weight\", \"backbone.layer3.0.bn2.bias\", \"backbone.layer3.0.bn2.running_mean\", \"backbone.layer3.0.bn2.running_var\", \"backbone.layer3.0.bn2.num_batches_tracked\", \"backbone.layer3.0.downsample.0.weight\", \"backbone.layer3.0.downsample.1.weight\", \"backbone.layer3.0.downsample.1.bias\", \"backbone.layer3.0.downsample.1.running_mean\", \"backbone.layer3.0.downsample.1.running_var\", \"backbone.layer3.0.downsample.1.num_batches_tracked\", \"backbone.layer3.1.conv1.weight\", \"backbone.layer3.1.bn1.weight\", \"backbone.layer3.1.bn1.bias\", \"backbone.layer3.1.bn1.running_mean\", \"backbone.layer3.1.bn1.running_var\", \"backbone.layer3.1.bn1.num_batches_tracked\", \"backbone.layer3.1.conv2.weight\", \"backbone.layer3.1.bn2.weight\", \"backbone.layer3.1.bn2.bias\", \"backbone.layer3.1.bn2.running_mean\", \"backbone.layer3.1.bn2.running_var\", \"backbone.layer3.1.bn2.num_batches_tracked\", \"backbone.layer4.0.conv1.weight\", \"backbone.layer4.0.bn1.weight\", \"backbone.layer4.0.bn1.bias\", \"backbone.layer4.0.bn1.running_mean\", \"backbone.layer4.0.bn1.running_var\", \"backbone.layer4.0.bn1.num_batches_tracked\", \"backbone.layer4.0.conv2.weight\", \"backbone.layer4.0.bn2.weight\", \"backbone.layer4.0.bn2.bias\", \"backbone.layer4.0.bn2.running_mean\", \"backbone.layer4.0.bn2.running_var\", \"backbone.layer4.0.bn2.num_batches_tracked\", \"backbone.layer4.0.downsample.0.weight\", \"backbone.layer4.0.downsample.1.weight\", \"backbone.layer4.0.downsample.1.bias\", \"backbone.layer4.0.downsample.1.running_mean\", \"backbone.layer4.0.downsample.1.running_var\", \"backbone.layer4.0.downsample.1.num_batches_tracked\", \"backbone.layer4.1.conv1.weight\", \"backbone.layer4.1.bn1.weight\", \"backbone.layer4.1.bn1.bias\", \"backbone.layer4.1.bn1.running_mean\", \"backbone.layer4.1.bn1.running_var\", \"backbone.layer4.1.bn1.num_batches_tracked\", \"backbone.layer4.1.conv2.weight\", \"backbone.layer4.1.bn2.weight\", \"backbone.layer4.1.bn2.bias\", \"backbone.layer4.1.bn2.running_mean\", \"backbone.layer4.1.bn2.running_var\", \"backbone.layer4.1.bn2.num_batches_tracked\", \"classifier.1.weight\", \"classifier.1.bias\". "
+  },
+  "native_wrapper_positive_control": "PASS",
+  "reload_guard_probes": [
+    {
+      "case": "historical_two_image_difference",
+      "synthetic": true,
+      "training_mocked_no_optimizer_step": true,
+      "expected_macro_f1": 0.741,
+      "reloaded_macro_f1": 0.7411,
+      "confusion_matrix_differs": true,
+      "function_returned_normally": true,
+      "claims_reproduced": true,
+      "only_warning": false,
+      "exported_keys": [
+        "best_epoch",
+        "class_weights",
+        "config",
+        "crop_level_metrics",
+        "image_level_metrics",
+        "smoke_test",
+        "synthetic_marker",
+        "task",
+        "total_epochs_run",
+        "total_training_time_sec"
+      ],
+      "reload_metrics_persisted": false,
+      "log": "Thiết bị huấn luyện B3: cpu\n[SMOKE-TEST] Chạy với Dummy Dataset (16 train / 8 val), output: C:\\Users\\loval\\AppData\\Local\\Temp\\tv3_reload_probe_5dp5qkm2\nKhởi tạo mô hình B3 (Backbone: resnet18, Pretrained: False)...\nBắt đầu huấn luyện B3 với ngân sách 1 epochs...\nB3 Epoch [1/1] (0.0s) Loss=0.0000 Acc=0.0% | Val Loss=0.7962 CropF1=72.6% ImgAcc=74.3% ImgF1=74.1%\n--> Best B3 checkpoint tại epoch 1 (ImgF1=74.10%).\nHoàn tất huấn luyện B3 sau 0.1s! Best epoch=1, Best ImgF1=74.10%\nKiểm định reload độc lập checkpoint B3 tại: C:\\Users\\loval\\AppData\\Local\\Temp\\tv3_reload_probe_5dp5qkm2\\best_model.pt\nKiểm định reload full validation: Reload ImgF1=0.7411 | Best ImgF1=0.7410 | Delta=0.000100\nKiểm định reload checkpoint B3 thành công: mô hình tái lập kết quả validation.\nĐã xuất báo cáo B3 tại: C:\\Users\\loval\\AppData\\Local\\Temp\\tv3_reload_probe_5dp5qkm2\\validation_comparison.md\n"
+    },
+    {
+      "case": "synthetic_f1_drop_0_02",
+      "synthetic": true,
+      "training_mocked_no_optimizer_step": true,
+      "expected_macro_f1": 0.741,
+      "reloaded_macro_f1": 0.721,
+      "confusion_matrix_differs": false,
+      "function_returned_normally": true,
+      "claims_reproduced": false,
+      "only_warning": true,
+      "exported_keys": [
+        "best_epoch",
+        "class_weights",
+        "config",
+        "crop_level_metrics",
+        "image_level_metrics",
+        "smoke_test",
+        "synthetic_marker",
+        "task",
+        "total_epochs_run",
+        "total_training_time_sec"
+      ],
+      "reload_metrics_persisted": false,
+      "log": "Thiết bị huấn luyện B3: cpu\n[SMOKE-TEST] Chạy với Dummy Dataset (16 train / 8 val), output: C:\\Users\\loval\\AppData\\Local\\Temp\\tv3_reload_probe_neny8xfg\nKhởi tạo mô hình B3 (Backbone: resnet18, Pretrained: False)...\nBắt đầu huấn luyện B3 với ngân sách 1 epochs...\nB3 Epoch [1/1] (0.0s) Loss=0.0000 Acc=0.0% | Val Loss=0.7962 CropF1=72.6% ImgAcc=74.3% ImgF1=74.1%\n--> Best B3 checkpoint tại epoch 1 (ImgF1=74.10%).\nHoàn tất huấn luyện B3 sau 0.1s! Best epoch=1, Best ImgF1=74.10%\nKiểm định reload độc lập checkpoint B3 tại: C:\\Users\\loval\\AppData\\Local\\Temp\\tv3_reload_probe_neny8xfg\\best_model.pt\nKiểm định reload full validation: Reload ImgF1=0.7210 | Best ImgF1=0.7410 | Delta=0.020000\nCảnh báo tái lập: sai lệch F1 reload (0.020000) vượt ngưỡng 0.01!\nĐã xuất báo cáo B3 tại: C:\\Users\\loval\\AppData\\Local\\Temp\\tv3_reload_probe_neny8xfg\\validation_comparison.md\n"
+    }
+  ],
+  "source_hash_probe": {
+    "default_allows_wrong_sha_and_decodes": true,
+    "explicit_preflight_rejects": true,
+    "error": "Ảnh nguồn synthetic-image không khớp hash SHA-256: kỳ vọng 0000000000000000000000000000000000000000000000000000000000000000, thực tế 340c45bbf248765baaed8aa9dc15b4d32d6e4fe2690983cf33826819d68aa7b0."
+  },
+  "checkpoint_bytes_unchanged": true
+}

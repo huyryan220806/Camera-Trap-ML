@@ -1,0 +1,46 @@
+{
+  "unchanged_source_limit_is_stable": true,
+  "missing_crop_repair": {
+    "file_restored": true,
+    "manifest_rows": 2,
+    "crop_id_counts": {
+      "a_box-0": 2
+    },
+    "dataset_error": "ValueError: Dòng 2: Trùng lặp crop_id 'a_box-0'."
+  },
+  "partial_multi_box_resume": {
+    "expected_boxes": 2,
+    "manifest_rows_after_resume": 1,
+    "second_crop_restored": false
+  },
+  "one_invalid_box_blocks_valid_crop_repair": {
+    "logged_reason": "invalid_box_geometry",
+    "valid_crop_restored": false
+  },
+  "automatic_v1_to_v2_transition": {
+    "selected_v2_ids": [
+      "b"
+    ],
+    "manifest_parent_ids": [
+      "a",
+      "b"
+    ],
+    "command_limit": 1
+  },
+  "modified_v2_source_image": {
+    "source_hash_matches_frozen": false,
+    "accepted_crop_rows": 1,
+    "errors": []
+  },
+  "truncated_tail_resume": {
+    "runner_returned_normally": true,
+    "manifest_parse_error": "Expecting ',' delimiter: line 1 column 435 (char 434)"
+  },
+  "download_failure_retried": true,
+  "dataset_checks": {
+    "split": "REJECTED",
+    "mapping": "REJECTED",
+    "hash_opt_in": "REJECTED"
+  },
+  "scope": "Synthetic temporary fixtures; real crop runner/decoder/writer/loader; no network or original artifact edits."
+}

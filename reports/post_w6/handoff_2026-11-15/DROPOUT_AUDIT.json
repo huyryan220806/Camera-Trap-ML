@@ -1,0 +1,250 @@
+{
+  "head": "Linear(in_features=384, out_features=8, bias=True)",
+  "dropout_modules": [
+    {
+      "name": "backbone.blocks.0.attn.attn_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.0.attn.proj_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.0.mlp.drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.1.attn.attn_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.1.attn.proj_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.1.mlp.drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.2.attn.attn_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.2.attn.proj_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.2.mlp.drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.3.attn.attn_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.3.attn.proj_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.3.mlp.drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.4.attn.attn_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.4.attn.proj_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.4.mlp.drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.5.attn.attn_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.5.attn.proj_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.5.mlp.drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.6.attn.attn_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.6.attn.proj_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.6.mlp.drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.7.attn.attn_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.7.attn.proj_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.7.mlp.drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.8.attn.attn_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.8.attn.proj_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.8.mlp.drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.9.attn.attn_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.9.attn.proj_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.9.mlp.drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.10.attn.attn_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.10.attn.proj_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.10.mlp.drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.11.attn.attn_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.11.attn.proj_drop",
+      "type": "Dropout",
+      "p": 0.0
+    },
+    {
+      "name": "backbone.blocks.11.mlp.drop",
+      "type": "Dropout",
+      "p": 0.0
+    }
+  ],
+  "stochastic_depth_blocks": [
+    {
+      "name": "backbone.blocks.0",
+      "sample_drop_ratio": 0.0
+    },
+    {
+      "name": "backbone.blocks.1",
+      "sample_drop_ratio": 0.0
+    },
+    {
+      "name": "backbone.blocks.2",
+      "sample_drop_ratio": 0.0
+    },
+    {
+      "name": "backbone.blocks.3",
+      "sample_drop_ratio": 0.0
+    },
+    {
+      "name": "backbone.blocks.4",
+      "sample_drop_ratio": 0.0
+    },
+    {
+      "name": "backbone.blocks.5",
+      "sample_drop_ratio": 0.0
+    },
+    {
+      "name": "backbone.blocks.6",
+      "sample_drop_ratio": 0.0
+    },
+    {
+      "name": "backbone.blocks.7",
+      "sample_drop_ratio": 0.0
+    },
+    {
+      "name": "backbone.blocks.8",
+      "sample_drop_ratio": 0.0
+    },
+    {
+      "name": "backbone.blocks.9",
+      "sample_drop_ratio": 0.0
+    },
+    {
+      "name": "backbone.blocks.10",
+      "sample_drop_ratio": 0.0
+    },
+    {
+      "name": "backbone.blocks.11",
+      "sample_drop_ratio": 0.0
+    }
+  ],
+  "max_dropout_p": 0.0,
+  "max_drop_path": 0.0,
+  "inference_performed": false,
+  "training_performed": false,
+  "audited_date": "2026-11-15",
+  "run": "R7_attempt01",
+  "method": "Instantiate R7 architecture from R0 on CPU; enumerate nn._DropoutNd and sample_drop_ratio. No inference or training.",
+  "source_files": {
+    "src/training/dino_post_w6.py": "08bf5372d70b8c527cad612b718e6dccdbba6541138f7f809b213e5ea6ff9650",
+    "scripts/dino_post_w6.py": "7acf6922af2fc4329e206b190152cb14d5d0b0def22e1bdb3606c1a63f7d7b8b",
+    "src/training/dino_probe.py": "8529891d6cd213f4cc186de104b31d58d539782e2003fa6c475eb4000cdcb988",
+    "src/training/dino_w6_r6.py": "46e7a5364ad5685d84a3e48e7a6bffe1d9bfedba9547ac0037ce812dae6e79e9",
+    "configs/w6/tv3/R6.3h.frozen.json": "6d32d3b5525053e8ab43eadc190f70da649f0ce7d9ff48889bbb210694f682c4"
+  },
+  "vendor_commit": "6876159a11b4df116f30f667f8c9888617df0751"
+}

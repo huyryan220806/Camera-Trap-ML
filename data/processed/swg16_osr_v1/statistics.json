@@ -1,0 +1,221 @@
+{
+  "by_level": {
+    "near": {
+      "images": 546,
+      "species": 11,
+      "locations": 71
+    },
+    "mid": {
+      "images": 438,
+      "species": 9,
+      "locations": 87
+    },
+    "far": {
+      "images": 379,
+      "species": 5,
+      "locations": 70
+    }
+  },
+  "by_species": [
+    {
+      "label": "asiatic_black_bear",
+      "level": "mid",
+      "images": 3,
+      "available": 3,
+      "sequences": 1,
+      "locations": 1
+    },
+    {
+      "label": "assam_or_rhesus_macaque",
+      "level": "near",
+      "images": 105,
+      "available": 105,
+      "sequences": 48,
+      "locations": 21
+    },
+    {
+      "label": "bamboo_rat",
+      "level": "mid",
+      "images": 6,
+      "available": 6,
+      "sequences": 2,
+      "locations": 1
+    },
+    {
+      "label": "black_giant_squirrel",
+      "level": "near",
+      "images": 12,
+      "available": 12,
+      "sequences": 5,
+      "locations": 5
+    },
+    {
+      "label": "blue_whistling_thrush",
+      "level": "far",
+      "images": 55,
+      "available": 55,
+      "sequences": 22,
+      "locations": 4
+    },
+    {
+      "label": "chevrotain",
+      "level": "mid",
+      "images": 19,
+      "available": 19,
+      "sequences": 10,
+      "locations": 3
+    },
+    {
+      "label": "grey_peacock_pheasant",
+      "level": "near",
+      "images": 48,
+      "available": 48,
+      "sequences": 24,
+      "locations": 14
+    },
+    {
+      "label": "hog_badger",
+      "level": "near",
+      "images": 6,
+      "available": 6,
+      "sequences": 2,
+      "locations": 1
+    },
+    {
+      "label": "large_indian_civet",
+      "level": "near",
+      "images": 13,
+      "available": 13,
+      "sequences": 10,
+      "locations": 4
+    },
+    {
+      "label": "leopard_cat",
+      "level": "mid",
+      "images": 7,
+      "available": 7,
+      "sequences": 3,
+      "locations": 2
+    },
+    {
+      "label": "malayan_porcupine",
+      "level": "near",
+      "images": 47,
+      "available": 47,
+      "sequences": 19,
+      "locations": 9
+    },
+    {
+      "label": "northern_treeshrew",
+      "level": "mid",
+      "images": 38,
+      "available": 38,
+      "sequences": 21,
+      "locations": 15
+    },
+    {
+      "label": "orange_headed_thrush",
+      "level": "far",
+      "images": 1,
+      "available": 1,
+      "sequences": 1,
+      "locations": 1
+    },
+    {
+      "label": "pallass_squirrel",
+      "level": "near",
+      "images": 131,
+      "available": 131,
+      "sequences": 74,
+      "locations": 26
+    },
+    {
+      "label": "pangolin",
+      "level": "mid",
+      "images": 7,
+      "available": 7,
+      "sequences": 3,
+      "locations": 3
+    },
+    {
+      "label": "red_junglefowl",
+      "level": "near",
+      "images": 54,
+      "available": 54,
+      "sequences": 24,
+      "locations": 12
+    },
+    {
+      "label": "red_muntjac",
+      "level": "near",
+      "images": 20,
+      "available": 20,
+      "sequences": 8,
+      "locations": 3
+    },
+    {
+      "label": "red_shanked_douc",
+      "level": "near",
+      "images": 17,
+      "available": 17,
+      "sequences": 8,
+      "locations": 6
+    },
+    {
+      "label": "scaly_thrush",
+      "level": "far",
+      "images": 17,
+      "available": 17,
+      "sequences": 6,
+      "locations": 2
+    },
+    {
+      "label": "siberian_thrush",
+      "level": "far",
+      "images": 6,
+      "available": 6,
+      "sequences": 2,
+      "locations": 1
+    },
+    {
+      "label": "spotted_linsang",
+      "level": "mid",
+      "images": 55,
+      "available": 55,
+      "sequences": 24,
+      "locations": 17
+    },
+    {
+      "label": "sun_bear",
+      "level": "mid",
+      "images": 3,
+      "available": 3,
+      "sequences": 1,
+      "locations": 1
+    },
+    {
+      "label": "unidentified_bird",
+      "level": "far",
+      "images": 300,
+      "available": 555,
+      "sequences": 213,
+      "locations": 65
+    },
+    {
+      "label": "unidentified_murid",
+      "level": "mid",
+      "images": 300,
+      "available": 878,
+      "sequences": 268,
+      "locations": 78
+    },
+    {
+      "label": "unidentified_partridge",
+      "level": "near",
+      "images": 93,
+      "available": 93,
+      "sequences": 45,
+      "locations": 16
+    }
+  ]
+}

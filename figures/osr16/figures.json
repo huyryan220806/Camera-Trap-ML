@@ -1,0 +1,643 @@
+{
+ "relation": {
+  "blue_whistling_thrush": "farther",
+  "orange_headed_thrush": "farther",
+  "scaly_thrush": "farther",
+  "siberian_thrush": "farther",
+  "unidentified_bird": "farther",
+  "asiatic_black_bear": "farther",
+  "bamboo_rat": "farther",
+  "chevrotain": "farther",
+  "leopard_cat": "farther",
+  "northern_treeshrew": "farther",
+  "pangolin": "farther",
+  "spotted_linsang": "farther",
+  "sun_bear": "farther",
+  "unidentified_murid": "farther",
+  "assam_or_rhesus_macaque": "genus",
+  "black_giant_squirrel": "family",
+  "grey_peacock_pheasant": "family",
+  "hog_badger": "family",
+  "large_indian_civet": "family",
+  "malayan_porcupine": "family",
+  "pallass_squirrel": "family",
+  "red_junglefowl": "family",
+  "red_muntjac": "genus",
+  "red_shanked_douc": "family",
+  "unidentified_partridge": "family"
+ },
+ "fig3": [
+  {
+   "label": "red_muntjac",
+   "crop_id": "3108a9bb-6670-11ec-91dd-c82158b0a9cc",
+   "location": "loc_0584",
+   "known_mass_full": 0.3197,
+   "known_mass_otr": 0.9989,
+   "top1_full": "southern red muntjac",
+   "top1_otr": "roosevelts' muntjac",
+   "otr_top1_is_known": true
+  },
+  {
+   "label": "red_muntjac",
+   "crop_id": "3108a9ac-6670-11ec-867f-c82158b0a9cc",
+   "location": "loc_0584",
+   "known_mass_full": 0.042,
+   "known_mass_otr": 0.9986,
+   "top1_full": "southern red muntjac",
+   "top1_otr": "roosevelts' muntjac",
+   "otr_top1_is_known": true
+  },
+  {
+   "label": "assam_or_rhesus_macaque",
+   "crop_id": "308f1a52-6670-11ec-bdf5-c82158b0a9cc",
+   "location": "loc_0304",
+   "known_mass_full": 0.3833,
+   "known_mass_otr": 0.9991,
+   "top1_full": "macaque species",
+   "top1_otr": "southern pig-tailed macaque",
+   "otr_top1_is_known": true
+  },
+  {
+   "label": "assam_or_rhesus_macaque",
+   "crop_id": "30bc6319-6670-11ec-849f-c82158b0a9cc",
+   "location": "loc_0112",
+   "known_mass_full": 0.0813,
+   "known_mass_otr": 0.9984,
+   "top1_full": "macaque species",
+   "top1_otr": "southern pig-tailed macaque",
+   "otr_top1_is_known": true
+  },
+  {
+   "label": "hog_badger",
+   "crop_id": "30bc653a-6670-11ec-9895-c82158b0a9cc",
+   "location": "loc_0116",
+   "known_mass_full": 0.2953,
+   "known_mass_otr": 0.9988,
+   "top1_full": "greater hog badger",
+   "top1_otr": "crab-eating mongoose",
+   "otr_top1_is_known": true
+  },
+  {
+   "label": "hog_badger",
+   "crop_id": "30bc653e-6670-11ec-98c5-c82158b0a9cc",
+   "location": "loc_0116",
+   "known_mass_full": 0.2201,
+   "known_mass_otr": 0.9587,
+   "top1_full": "greater hog badger",
+   "top1_otr": "wild boar",
+   "otr_top1_is_known": true
+  }
+ ],
+ "otr_top1": {
+  "asiatic_black_bear": {
+   "crops": 3,
+   "known_share": 0.0,
+   "top": [
+    [
+     "spectacled bear",
+     3
+    ]
+   ]
+  },
+  "assam_or_rhesus_macaque": {
+   "crops": 144,
+   "known_share": 0.9722,
+   "top": [
+    [
+     "southern pig-tailed macaque",
+     79
+    ],
+    [
+     "stump-tailed macaque",
+     55
+    ],
+    [
+     "blank",
+     3
+    ],
+    [
+     "ferret badger species",
+     2
+    ],
+    [
+     "wild boar",
+     2
+    ]
+   ]
+  },
+  "bamboo_rat": {
+   "crops": 6,
+   "known_share": 0.5,
+   "top": [
+    [
+     "capybara",
+     3
+    ],
+    [
+     "ferret badger species",
+     2
+    ],
+    [
+     "wild boar",
+     1
+    ]
+   ]
+  },
+  "black_giant_squirrel": {
+   "crops": 12,
+   "known_share": 0.4167,
+   "top": [
+    [
+     "yellow-throated marten",
+     4
+    ],
+    [
+     "tayra",
+     3
+    ],
+    [
+     "pallas's squirrel",
+     2
+    ],
+    [
+     "bird",
+     1
+    ],
+    [
+     "sciurus species",
+     1
+    ]
+   ]
+  },
+  "blue_whistling_thrush": {
+   "crops": 55,
+   "known_share": 0.0364,
+   "top": [
+    [
+     "bird",
+     52
+    ],
+    [
+     "red-cheeked squirrel",
+     2
+    ],
+    [
+     "blank",
+     1
+    ]
+   ]
+  },
+  "chevrotain": {
+   "crops": 19,
+   "known_share": 0.4211,
+   "top": [
+    [
+     "large-antlered muntjac",
+     4
+    ],
+    [
+     "roosevelts' muntjac",
+     3
+    ],
+    [
+     "bornean yellow muntjac",
+     2
+    ],
+    [
+     "mammal",
+     2
+    ],
+    [
+     "phasianidae family",
+     2
+    ]
+   ]
+  },
+  "grey_peacock_pheasant": {
+   "crops": 55,
+   "known_share": 0.3455,
+   "top": [
+    [
+     "silver pheasant",
+     17
+    ],
+    [
+     "crested argus",
+     15
+    ],
+    [
+     "bird",
+     11
+    ],
+    [
+     "phasianidae family",
+     4
+    ],
+    [
+     "red junglefowl",
+     3
+    ]
+   ]
+  },
+  "hog_badger": {
+   "crops": 6,
+   "known_share": 1.0,
+   "top": [
+    [
+     "crab-eating mongoose",
+     5
+    ],
+    [
+     "wild boar",
+     1
+    ]
+   ]
+  },
+  "large_indian_civet": {
+   "crops": 13,
+   "known_share": 0.1538,
+   "top": [
+    [
+     "owston's civet",
+     4
+    ],
+    [
+     "african civet",
+     2
+    ],
+    [
+     "small indian civet",
+     2
+    ],
+    [
+     "annamite striped rabbit",
+     1
+    ],
+    [
+     "masked palm civet",
+     1
+    ]
+   ]
+  },
+  "leopard_cat": {
+   "crops": 7,
+   "known_share": 0.1429,
+   "top": [
+    [
+     "blank",
+     1
+    ],
+    [
+     "common palm civet",
+     1
+    ],
+    [
+     "domestic cat",
+     1
+    ],
+    [
+     "northern tiger cat",
+     1
+    ],
+    [
+     "petaurista species",
+     1
+    ]
+   ]
+  },
+  "malayan_porcupine": {
+   "crops": 63,
+   "known_share": 0.5397,
+   "top": [
+    [
+     "asiatic brush-tailed porcupine",
+     31
+    ],
+    [
+     "rodent",
+     21
+    ],
+    [
+     "blank",
+     4
+    ],
+    [
+     "grey peacock-pheasant",
+     3
+    ],
+    [
+     "wild boar",
+     3
+    ]
+   ]
+  },
+  "northern_treeshrew": {
+   "crops": 38,
+   "known_share": 0.4474,
+   "top": [
+    [
+     "red-cheeked squirrel",
+     17
+    ],
+    [
+     "pallas's squirrel",
+     11
+    ],
+    [
+     "mammal",
+     5
+    ],
+    [
+     "blank",
+     2
+    ],
+    [
+     "rodent",
+     2
+    ]
+   ]
+  },
+  "orange_headed_thrush": {
+   "crops": 1,
+   "known_share": 0.0,
+   "top": [
+    [
+     "bird",
+     1
+    ]
+   ]
+  },
+  "pallass_squirrel": {
+   "crops": 134,
+   "known_share": 0.2239,
+   "top": [
+    [
+     "sciurus species",
+     87
+    ],
+    [
+     "red-cheeked squirrel",
+     27
+    ],
+    [
+     "northern treeshrew",
+     7
+    ],
+    [
+     "blank",
+     3
+    ],
+    [
+     "eastern fox squirrel",
+     3
+    ]
+   ]
+  },
+  "pangolin": {
+   "crops": 7,
+   "known_share": 0.4286,
+   "top": [
+    [
+     "crab-eating mongoose",
+     3
+    ],
+    [
+     "giant armadillo",
+     3
+    ],
+    [
+     "small indian civet",
+     1
+    ]
+   ]
+  },
+  "red_junglefowl": {
+   "crops": 59,
+   "known_share": 0.3898,
+   "top": [
+    [
+     "bird",
+     25
+    ],
+    [
+     "large-antlered muntjac",
+     9
+    ],
+    [
+     "silver pheasant",
+     7
+    ],
+    [
+     "blank",
+     4
+    ],
+    [
+     "wild boar",
+     3
+    ]
+   ]
+  },
+  "red_muntjac": {
+   "crops": 20,
+   "known_share": 1.0,
+   "top": [
+    [
+     "roosevelts' muntjac",
+     16
+    ],
+    [
+     "large-antlered muntjac",
+     4
+    ]
+   ]
+  },
+  "red_shanked_douc": {
+   "crops": 20,
+   "known_share": 0.5,
+   "top": [
+    [
+     "golden snub-nosed monkey",
+     4
+    ],
+    [
+     "red-cheeked squirrel",
+     4
+    ],
+    [
+     "bird",
+     3
+    ],
+    [
+     "stump-tailed macaque",
+     3
+    ],
+    [
+     "blank",
+     2
+    ]
+   ]
+  },
+  "scaly_thrush": {
+   "crops": 17,
+   "known_share": 0.0,
+   "top": [
+    [
+     "bird",
+     11
+    ],
+    [
+     "phasianidae family",
+     3
+    ],
+    [
+     "grey peacock-pheasant",
+     1
+    ],
+    [
+     "ocelot",
+     1
+    ],
+    [
+     "turdidae family",
+     1
+    ]
+   ]
+  },
+  "siberian_thrush": {
+   "crops": 6,
+   "known_share": 0.1667,
+   "top": [
+    [
+     "bird",
+     2
+    ],
+    [
+     "blank",
+     2
+    ],
+    [
+     "red-cheeked squirrel",
+     1
+    ],
+    [
+     "rufous-cheeked laughingthrush",
+     1
+    ]
+   ]
+  },
+  "spotted_linsang": {
+   "crops": 55,
+   "known_share": 0.1273,
+   "top": [
+    [
+     "owston's civet",
+     11
+    ],
+    [
+     "margay",
+     10
+    ],
+    [
+     "blank",
+     8
+    ],
+    [
+     "large-spotted genet",
+     7
+    ],
+    [
+     "common palm civet",
+     5
+    ]
+   ]
+  },
+  "sun_bear": {
+   "crops": 3,
+   "known_share": 0.0,
+   "top": [
+    [
+     "asiatic black bear",
+     3
+    ]
+   ]
+  },
+  "unidentified_bird": {
+   "crops": 309,
+   "known_share": 0.178,
+   "top": [
+    [
+     "blank",
+     140
+    ],
+    [
+     "mammal",
+     83
+    ],
+    [
+     "silver pheasant",
+     18
+    ],
+    [
+     "red-cheeked squirrel",
+     16
+    ],
+    [
+     "pallas's squirrel",
+     7
+    ]
+   ]
+  },
+  "unidentified_murid": {
+   "crops": 303,
+   "known_share": 0.0891,
+   "top": [
+    [
+     "mammal",
+     206
+    ],
+    [
+     "blank",
+     47
+    ],
+    [
+     "ferret badger species",
+     26
+    ],
+    [
+     "rodent",
+     11
+    ],
+    [
+     "white-footed mouse",
+     4
+    ]
+   ]
+  },
+  "unidentified_partridge": {
+   "crops": 118,
+   "known_share": 0.0678,
+   "top": [
+    [
+     "bird",
+     76
+    ],
+    [
+     "blank",
+     16
+    ],
+    [
+     "scaly thrush",
+     9
+    ],
+    [
+     "silver pheasant",
+     6
+    ],
+    [
+     "eastern gray squirrel",
+     3
+    ]
+   ]
+  }
+ }
+}

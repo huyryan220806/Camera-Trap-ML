@@ -1,0 +1,124 @@
+{
+  "status": "PASS",
+  "checked_utc": "2026-10-23T12:47:23.380594+00:00",
+  "tv2_commit": "5fe9083367a78de8bf3ed652a6b58eb26a171e47",
+  "lock_commit": "2a750c30c43d3b895577cf53d76f2d507321ec18",
+  "protected_files_unchanged_since_lock_commit": 19,
+  "official_artifact_hashes_verified": 13,
+  "test_source_images_sha_verified": 600,
+  "source_images": 600,
+  "crops": 680,
+  "sequences": 495,
+  "locations": 98,
+  "per_class_support": {
+    "4": 75,
+    "0": 75,
+    "2": 75,
+    "6": 75,
+    "7": 75,
+    "1": 75,
+    "5": 75,
+    "3": 75
+  },
+  "lock_commit_receipt_start_completion_times": [
+    "2026-10-23T06:48:53.792415+00:00",
+    "2026-10-23T13:49:30+07:00",
+    "2026-10-23T06:49:52.055159+00:00",
+    "2026-10-23T06:52:10.160808+00:00",
+    "2026-10-23T06:54:23.871877+00:00"
+  ],
+  "metrics": {
+    "macro_f1": 0.7263366903171361,
+    "macro_precision": 0.7302792835278412,
+    "macro_recall": 0.73,
+    "accuracy": 0.73
+  },
+  "correct": 438,
+  "errors": 162,
+  "confusion_matrix": [
+    [
+      41,
+      5,
+      12,
+      3,
+      1,
+      7,
+      1,
+      5
+    ],
+    [
+      0,
+      74,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      11,
+      0,
+      45,
+      7,
+      1,
+      5,
+      1,
+      5
+    ],
+    [
+      1,
+      2,
+      8,
+      55,
+      1,
+      2,
+      0,
+      6
+    ],
+    [
+      2,
+      7,
+      0,
+      3,
+      45,
+      18,
+      0,
+      0
+    ],
+    [
+      3,
+      6,
+      4,
+      2,
+      6,
+      51,
+      2,
+      1
+    ],
+    [
+      2,
+      0,
+      0,
+      2,
+      4,
+      0,
+      66,
+      1
+    ],
+    [
+      5,
+      2,
+      1,
+      3,
+      1,
+      1,
+      1,
+      61
+    ]
+  ],
+  "cross_split_id_path_sequence_location_file_hash_leakage": false,
+  "test_inference_performed": false,
+  "test_labels_modified": false,
+  "scope": "Audit stored predictions/artifacts and current source hashes, not independent Test forward or proof of unrecorded execution history."
+}

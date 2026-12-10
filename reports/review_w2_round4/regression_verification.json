@@ -1,0 +1,20 @@
+{
+  "review_date": "2026-10-14",
+  "tests_run": 8,
+  "tests": [
+    "__main__.ReviewChecks.test_http_hash_accepts_correct_and_rejects_changed_bytes",
+    "__main__.ReviewChecks.test_limit_stays_fixed_and_source_change_rejected",
+    "__main__.ReviewChecks.test_mid_file_corruption_rejected_without_overwrite",
+    "__main__.ReviewChecks.test_missing_metadata_rejected_without_writing",
+    "__main__.ReviewChecks.test_multi_box_missing_crop_repair_and_no_duplicates",
+    "__main__.ReviewChecks.test_persist_then_resume_after_worker_io_failure",
+    "__main__.ReviewChecks.test_train_val_metadata_share_one_output_directory",
+    "__main__.ReviewChecks.test_truncated_tail_repaired_when_pending_is_zero"
+  ],
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "details": [],
+  "scope": "Independent end-to-end fixtures. Real runner/writer/loader; mocked HTTP; no source artifact changes."
+}

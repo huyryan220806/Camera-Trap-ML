@@ -1,0 +1,218 @@
+{
+  "rule": "pairs sharing >= 3 images by (datetime, yyyy/mm/file, width, height)",
+  "pairs": [
+    {
+      "a": "loc_0841",
+      "b": "loc_0863",
+      "shared": 449,
+      "split_a": "train",
+      "split_b": "test"
+    },
+    {
+      "a": "loc_0813",
+      "b": "loc_0845",
+      "shared": 25,
+      "split_a": null,
+      "split_b": "test"
+    },
+    {
+      "a": "loc_0499",
+      "b": "loc_0544",
+      "shared": 9,
+      "split_a": "train",
+      "split_b": "val"
+    },
+    {
+      "a": "loc_0477",
+      "b": "loc_0485",
+      "shared": 6,
+      "split_a": "train",
+      "split_b": "train"
+    },
+    {
+      "a": "loc_0824",
+      "b": "loc_0833",
+      "shared": 4,
+      "split_a": "test",
+      "split_b": null
+    },
+    {
+      "a": "loc_0458",
+      "b": "loc_0464",
+      "shared": 3,
+      "split_a": "train",
+      "split_b": "train"
+    },
+    {
+      "a": "loc_0093",
+      "b": "loc_0793",
+      "shared": 3,
+      "split_a": "train",
+      "split_b": "train"
+    }
+  ],
+  "moves": {
+    "loc_0544": "train",
+    "loc_0863": "train"
+  },
+  "dropped": [
+    {
+      "image_id": "cce0c6b8-8c29-11eb-b9d4-000d3a74c7de",
+      "label": "common_palm_civet",
+      "split": "val",
+      "location": "loc_0544"
+    },
+    {
+      "image_id": "cce0c6e2-8c29-11eb-8786-000d3a74c7de",
+      "label": "common_palm_civet",
+      "split": "val",
+      "location": "loc_0544"
+    },
+    {
+      "image_id": "cce0c6e4-8c29-11eb-8339-000d3a74c7de",
+      "label": "common_palm_civet",
+      "split": "val",
+      "location": "loc_0544"
+    },
+    {
+      "image_id": "cce0c7d7-8c29-11eb-99a2-000d3a74c7de",
+      "label": "silver_pheasant",
+      "split": "val",
+      "location": "loc_0544"
+    },
+    {
+      "image_id": "cce0c76d-8c29-11eb-9778-000d3a74c7de",
+      "label": "ferret_badger",
+      "split": "val",
+      "location": "loc_0544"
+    },
+    {
+      "image_id": "cce0c76f-8c29-11eb-9630-000d3a74c7de",
+      "label": "ferret_badger",
+      "split": "val",
+      "location": "loc_0544"
+    },
+    {
+      "image_id": "cce0c6ee-8c29-11eb-b270-000d3a74c7de",
+      "label": "crab_eating_mongoose",
+      "split": "val",
+      "location": "loc_0544"
+    },
+    {
+      "image_id": "cce0c724-8c29-11eb-8e77-000d3a74c7de",
+      "label": "crab_eating_mongoose",
+      "split": "val",
+      "location": "loc_0544"
+    },
+    {
+      "image_id": "d87917a2-8c29-11eb-a327-000d3a74c7de",
+      "label": "chinese_serow",
+      "split": "test",
+      "location": "loc_0863"
+    },
+    {
+      "image_id": "d87917cd-8c29-11eb-ad22-000d3a74c7de",
+      "label": "chinese_serow",
+      "split": "test",
+      "location": "loc_0863"
+    },
+    {
+      "image_id": "d8981abb-8c29-11eb-93a7-000d3a74c7de",
+      "label": "chinese_serow",
+      "split": "test",
+      "location": "loc_0863"
+    },
+    {
+      "image_id": "d8981ac5-8c29-11eb-beb6-000d3a74c7de",
+      "label": "chinese_serow",
+      "split": "test",
+      "location": "loc_0863"
+    },
+    {
+      "image_id": "d879181b-8c29-11eb-a5b2-000d3a74c7de",
+      "label": "stump_tailed_macaque",
+      "split": "test",
+      "location": "loc_0863"
+    }
+  ],
+  "added": [
+    {
+      "image_id": "d52f7d26-8c29-11eb-b924-000d3a74c7de",
+      "label": "chinese_serow",
+      "split": "test",
+      "location": "loc_0615"
+    },
+    {
+      "image_id": "d0cc8af8-8c29-11eb-abb2-000d3a74c7de",
+      "label": "chinese_serow",
+      "split": "test",
+      "location": "loc_0228"
+    },
+    {
+      "image_id": "da77598c-8c29-11eb-ad02-000d3a74c7de",
+      "label": "chinese_serow",
+      "split": "test",
+      "location": "loc_0959"
+    },
+    {
+      "image_id": "d9baf41b-8c29-11eb-a665-000d3a74c7de",
+      "label": "chinese_serow",
+      "split": "test",
+      "location": "loc_0910"
+    },
+    {
+      "image_id": "da728b1d-8c29-11eb-b0d1-000d3a74c7de",
+      "label": "common_palm_civet",
+      "split": "val",
+      "location": "loc_0957"
+    },
+    {
+      "image_id": "d86f91b6-8c29-11eb-94af-000d3a74c7de",
+      "label": "common_palm_civet",
+      "split": "val",
+      "location": "loc_0851"
+    },
+    {
+      "image_id": "ca511e20-8c29-11eb-973d-000d3a74c7de",
+      "label": "common_palm_civet",
+      "split": "val",
+      "location": "loc_0383"
+    },
+    {
+      "image_id": "d089cf1b-8c29-11eb-9e09-000d3a74c7de",
+      "label": "silver_pheasant",
+      "split": "val",
+      "location": "loc_0198"
+    },
+    {
+      "image_id": "c9acab6a-8c29-11eb-ba70-000d3a74c7de",
+      "label": "stump_tailed_macaque",
+      "split": "test",
+      "location": "loc_0346"
+    },
+    {
+      "image_id": "d8c7d46f-8c29-11eb-be7f-000d3a74c7de",
+      "label": "ferret_badger",
+      "split": "val",
+      "location": "loc_0857"
+    },
+    {
+      "image_id": "d56682aa-8c29-11eb-82fa-000d3a74c7de",
+      "label": "ferret_badger",
+      "split": "val",
+      "location": "loc_0678"
+    },
+    {
+      "image_id": "d12bf074-8c29-11eb-9740-000d3a74c7de",
+      "label": "crab_eating_mongoose",
+      "split": "val",
+      "location": "loc_0254"
+    },
+    {
+      "image_id": "d29d70c4-8c29-11eb-9864-000d3a74c7de",
+      "label": "crab_eating_mongoose",
+      "split": "val",
+      "location": "loc_0587"
+    }
+  ]
+}

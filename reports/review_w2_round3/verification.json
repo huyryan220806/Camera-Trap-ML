@@ -1,0 +1,40 @@
+{
+  "review_date": "2026-10-11",
+  "environment": {"os": "Windows", "python": "3.12.10", "torch": "2.8.0+cpu", "torchvision": "0.23.0+cpu"},
+  "unit_test_command": "python -X utf8 -m unittest discover -s tests -v",
+  "tv2": {
+    "branch": "feat/baseline",
+    "commit": "8988d2812ab2ab22715f6fc686bf47cad74942a4",
+    "tests_run": 52,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "reported_test_seconds": 5.346,
+    "independent_checkpoint_download_and_validation": "PASS",
+    "actual_checkpoint_evidence": "tv2_checkpoint_verification.json",
+    "tv4_cross_review_evidence_read": true,
+    "tv4_desktop_mobile_evidence_visually_inspected": true,
+    "tv4_exported_result_schema_validated": true,
+    "new_tv4_ui_session_run_by_reviewer": false,
+    "acceptance_in_reviewed_scope": "PASS"
+  },
+  "tv3": {
+    "branch": "feat/crop-classifier",
+    "commit": "268debe337a81faf82a35c43e6c2d1c757755131",
+    "tests_run": 62,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "reported_test_seconds": 11.269,
+    "synthetic_probe_evidence": "tv3_reproduction.json",
+    "new_crop_run_audit": "artifact_audit.json",
+    "actual_crop_jpegs_verified": false,
+    "blocking_findings_remain": true,
+    "acceptance_in_reviewed_scope": "CHANGES REQUIRED"
+  },
+  "main": "4e7ad47f75b2e1dd1e7e42c624347627fb2f3d5c",
+  "member_code_modified": false,
+  "merged": false,
+  "retrained": false,
+  "test_inference_used": false
+}

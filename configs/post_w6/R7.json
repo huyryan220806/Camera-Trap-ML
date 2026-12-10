@@ -1,0 +1,10 @@
+{
+  "schema": "CAMERATRAP_POST_W6_V1",
+  "owner": "TV1",
+  "run_id": "R7",
+  "seed": 43,
+  "weight_decay": 0.03,
+  "trainable_blocks": 2,
+  "crop_microbatch": 8,
+  "max_gpu_hours": 3
+}

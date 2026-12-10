@@ -1,0 +1,1160 @@
+{
+ "split": "val",
+ "boot": 0,
+ "seed": 43,
+ "k_nn": 10,
+ "heads": {
+  "sn_zs": {
+   "C": null,
+   "T": 1.0079789757917237
+  },
+  "sn_mca": {
+   "C": "epoch 11",
+   "T": 0.9831507533273697
+  },
+  "sn_lin": {
+   "C": 0.0003,
+   "T": 0.43770133368366115
+  },
+  "dino_lin": {
+   "C": 0.003,
+   "T": 0.7640660599435065
+  },
+  "bio_lin": {
+   "C": 0.001,
+   "T": 0.6563193586341403
+  }
+ },
+ "script_sha256": "a3a245e25a47838e8b5cc1057ffe3ebdfd24125cdb4c43760188e6e4ad2e9f4f",
+ "features": {
+  "rows": 11933,
+  "rows_sha256": "43b97afa64b146deae70611a9bb46b48d7da0811e8046c4023394f407382929d",
+  "files": {
+   "speciesnet": "c3dfa3f9719fae02400a30dc7030332f928e8963fb8b6c0b691c5ec76d5029dc",
+   "dinov3": "df989db0f81eaf729bfc4f9cd4175532348f38c4515fd0ebea3632d777463568",
+   "bioclip": "540135badbddc19eb78de0122ba7ba4b0f069e528e355ec3c55c14b650f1d4ea"
+  }
+ },
+ "results": [
+  {
+   "head": "sn_zs",
+   "agg": "image",
+   "score": "msp",
+   "acc": 0.9347222222222222,
+   "macro_f1": 0.9353899919556095,
+   "aurc": 0.005832898593689644
+  },
+  {
+   "head": "sn_zs",
+   "agg": "image",
+   "score": "maxlogit",
+   "acc": 0.9347222222222222,
+   "macro_f1": 0.9353899919556095,
+   "aurc": 0.009299892486061742
+  },
+  {
+   "head": "sn_zs",
+   "agg": "image",
+   "score": "energy",
+   "acc": 0.9347222222222222,
+   "macro_f1": 0.9353899919556095,
+   "aurc": 0.010277612718968392
+  },
+  {
+   "head": "sn_zs",
+   "agg": "image",
+   "score": "negent",
+   "acc": 0.9347222222222222,
+   "macro_f1": 0.9353899919556095,
+   "aurc": 0.006155067539500438
+  },
+  {
+   "head": "sn_zs",
+   "agg": "image",
+   "score": "maha++",
+   "acc": 0.9347222222222222,
+   "macro_f1": 0.9353899919556095,
+   "aurc": 0.04072611493620564
+  },
+  {
+   "head": "sn_zs",
+   "agg": "image",
+   "score": "knn",
+   "acc": 0.9347222222222222,
+   "macro_f1": 0.9353899919556095,
+   "aurc": 0.019837908349993
+  },
+  {
+   "head": "sn_zs",
+   "agg": "image",
+   "score": "nnguide",
+   "acc": 0.9347222222222222,
+   "macro_f1": 0.9353899919556095,
+   "aurc": 0.011792511810322462
+  },
+  {
+   "head": "sn_zs",
+   "agg": "image",
+   "score": "vim",
+   "acc": 0.9347222222222222,
+   "macro_f1": 0.9353899919556095,
+   "aurc": 0.02002461592609946
+  },
+  {
+   "head": "sn_zs",
+   "agg": "image",
+   "score": "gres",
+   "acc": 0.9347222222222222,
+   "macro_f1": 0.9353899919556095,
+   "aurc": 0.011685445563535743
+  },
+  {
+   "head": "sn_zs",
+   "agg": "image",
+   "score": "energy+gres",
+   "acc": 0.9347222222222222,
+   "macro_f1": 0.9353899919556095,
+   "aurc": 0.010926776843116583
+  },
+  {
+   "head": "sn_zs",
+   "agg": "image",
+   "score": "msp+gres",
+   "acc": 0.9347222222222222,
+   "macro_f1": 0.9353899919556095,
+   "aurc": 0.00648274740837383
+  },
+  {
+   "head": "sn_zs",
+   "agg": "image",
+   "score": "knn+gres",
+   "acc": 0.9347222222222222,
+   "macro_f1": 0.9353899919556095,
+   "aurc": 0.014409366401205638
+  },
+  {
+   "head": "sn_zs",
+   "agg": "image",
+   "score": "maha+++gres",
+   "acc": 0.9347222222222222,
+   "macro_f1": 0.9353899919556095,
+   "aurc": 0.023624742811140444
+  },
+  {
+   "head": "sn_zs",
+   "agg": "image",
+   "score": "vim+gres",
+   "acc": 0.9347222222222222,
+   "macro_f1": 0.9353899919556095,
+   "aurc": 0.015464034929039566
+  },
+  {
+   "head": "sn_zs",
+   "agg": "sequence",
+   "score": "msp",
+   "acc": 0.9465277777777777,
+   "macro_f1": 0.9469622993322153,
+   "aurc": 0.00496241893865497
+  },
+  {
+   "head": "sn_zs",
+   "agg": "sequence",
+   "score": "maxlogit",
+   "acc": 0.9465277777777777,
+   "macro_f1": 0.9469622993322153,
+   "aurc": 0.006978956660592761
+  },
+  {
+   "head": "sn_zs",
+   "agg": "sequence",
+   "score": "energy",
+   "acc": 0.9465277777777777,
+   "macro_f1": 0.9469622993322153,
+   "aurc": 0.007654043517544826
+  },
+  {
+   "head": "sn_zs",
+   "agg": "sequence",
+   "score": "negent",
+   "acc": 0.9465277777777777,
+   "macro_f1": 0.9469622993322153,
+   "aurc": 0.005032620474792102
+  },
+  {
+   "head": "sn_zs",
+   "agg": "sequence",
+   "score": "maha++",
+   "acc": 0.9465277777777777,
+   "macro_f1": 0.9469622993322153,
+   "aurc": 0.030567055361751066
+  },
+  {
+   "head": "sn_zs",
+   "agg": "sequence",
+   "score": "knn",
+   "acc": 0.9465277777777777,
+   "macro_f1": 0.9469622993322153,
+   "aurc": 0.01410897821121891
+  },
+  {
+   "head": "sn_zs",
+   "agg": "sequence",
+   "score": "nnguide",
+   "acc": 0.9465277777777777,
+   "macro_f1": 0.9469622993322153,
+   "aurc": 0.008035070636334525
+  },
+  {
+   "head": "sn_zs",
+   "agg": "sequence",
+   "score": "vim",
+   "acc": 0.9465277777777777,
+   "macro_f1": 0.9469622993322153,
+   "aurc": 0.014965740673707196
+  },
+  {
+   "head": "sn_zs",
+   "agg": "sequence",
+   "score": "gres",
+   "acc": 0.9465277777777777,
+   "macro_f1": 0.9469622993322153,
+   "aurc": 0.009358592182073213
+  },
+  {
+   "head": "sn_zs",
+   "agg": "sequence",
+   "score": "energy+gres",
+   "acc": 0.9465277777777777,
+   "macro_f1": 0.9469622993322153,
+   "aurc": 0.008548684308008299
+  },
+  {
+   "head": "sn_zs",
+   "agg": "sequence",
+   "score": "msp+gres",
+   "acc": 0.9465277777777777,
+   "macro_f1": 0.9469622993322153,
+   "aurc": 0.005436672040850752
+  },
+  {
+   "head": "sn_zs",
+   "agg": "sequence",
+   "score": "knn+gres",
+   "acc": 0.9465277777777777,
+   "macro_f1": 0.9469622993322153,
+   "aurc": 0.01088157681034425
+  },
+  {
+   "head": "sn_zs",
+   "agg": "sequence",
+   "score": "maha+++gres",
+   "acc": 0.9465277777777777,
+   "macro_f1": 0.9469622993322153,
+   "aurc": 0.018216277001701132
+  },
+  {
+   "head": "sn_zs",
+   "agg": "sequence",
+   "score": "vim+gres",
+   "acc": 0.9465277777777777,
+   "macro_f1": 0.9469622993322153,
+   "aurc": 0.011793808862407199
+  },
+  {
+   "head": "sn_mca",
+   "agg": "image",
+   "score": "msp",
+   "acc": 0.9479166666666666,
+   "macro_f1": 0.9480176850094914,
+   "aurc": 0.0049165749836665475
+  },
+  {
+   "head": "sn_mca",
+   "agg": "image",
+   "score": "maxlogit",
+   "acc": 0.9479166666666666,
+   "macro_f1": 0.9480176850094914,
+   "aurc": 0.007242041223462462
+  },
+  {
+   "head": "sn_mca",
+   "agg": "image",
+   "score": "energy",
+   "acc": 0.9479166666666666,
+   "macro_f1": 0.9480176850094914,
+   "aurc": 0.007773240175966455
+  },
+  {
+   "head": "sn_mca",
+   "agg": "image",
+   "score": "negent",
+   "acc": 0.9479166666666666,
+   "macro_f1": 0.9480176850094914,
+   "aurc": 0.004914770778174337
+  },
+  {
+   "head": "sn_mca",
+   "agg": "image",
+   "score": "maha++",
+   "acc": 0.9479166666666666,
+   "macro_f1": 0.9480176850094914,
+   "aurc": 0.03075243458829041
+  },
+  {
+   "head": "sn_mca",
+   "agg": "image",
+   "score": "knn",
+   "acc": 0.9479166666666666,
+   "macro_f1": 0.9480176850094914,
+   "aurc": 0.014030069904666433
+  },
+  {
+   "head": "sn_mca",
+   "agg": "image",
+   "score": "nnguide",
+   "acc": 0.9479166666666666,
+   "macro_f1": 0.9480176850094914,
+   "aurc": 0.008672385928115249
+  },
+  {
+   "head": "sn_mca",
+   "agg": "image",
+   "score": "vim",
+   "acc": 0.9479166666666666,
+   "macro_f1": 0.9480176850094914,
+   "aurc": 0.015438784314052614
+  },
+  {
+   "head": "sn_mca",
+   "agg": "image",
+   "score": "gres",
+   "acc": 0.9479166666666666,
+   "macro_f1": 0.9480176850094914,
+   "aurc": 0.008563384491818302
+  },
+  {
+   "head": "sn_mca",
+   "agg": "image",
+   "score": "energy+gres",
+   "acc": 0.9479166666666666,
+   "macro_f1": 0.9480176850094914,
+   "aurc": 0.008256601851219774
+  },
+  {
+   "head": "sn_mca",
+   "agg": "image",
+   "score": "msp+gres",
+   "acc": 0.9479166666666666,
+   "macro_f1": 0.9480176850094914,
+   "aurc": 0.005218195108994437
+  },
+  {
+   "head": "sn_mca",
+   "agg": "image",
+   "score": "knn+gres",
+   "acc": 0.9479166666666666,
+   "macro_f1": 0.9480176850094914,
+   "aurc": 0.011174351027163788
+  },
+  {
+   "head": "sn_mca",
+   "agg": "image",
+   "score": "maha+++gres",
+   "acc": 0.9479166666666666,
+   "macro_f1": 0.9480176850094914,
+   "aurc": 0.019264545160689952
+  },
+  {
+   "head": "sn_mca",
+   "agg": "image",
+   "score": "vim+gres",
+   "acc": 0.9479166666666666,
+   "macro_f1": 0.9480176850094914,
+   "aurc": 0.011891387048661427
+  },
+  {
+   "head": "sn_mca",
+   "agg": "sequence",
+   "score": "msp",
+   "acc": 0.9527777777777777,
+   "macro_f1": 0.9527978980400638,
+   "aurc": 0.004557839532249818
+  },
+  {
+   "head": "sn_mca",
+   "agg": "sequence",
+   "score": "maxlogit",
+   "acc": 0.9527777777777777,
+   "macro_f1": 0.9527978980400638,
+   "aurc": 0.00613678633181114
+  },
+  {
+   "head": "sn_mca",
+   "agg": "sequence",
+   "score": "energy",
+   "acc": 0.9527777777777777,
+   "macro_f1": 0.9527978980400638,
+   "aurc": 0.0065195502729951255
+  },
+  {
+   "head": "sn_mca",
+   "agg": "sequence",
+   "score": "negent",
+   "acc": 0.9527777777777777,
+   "macro_f1": 0.9527978980400638,
+   "aurc": 0.00442710628039669
+  },
+  {
+   "head": "sn_mca",
+   "agg": "sequence",
+   "score": "maha++",
+   "acc": 0.9527777777777777,
+   "macro_f1": 0.9527978980400638,
+   "aurc": 0.026403106929574642
+  },
+  {
+   "head": "sn_mca",
+   "agg": "sequence",
+   "score": "knn",
+   "acc": 0.9527777777777777,
+   "macro_f1": 0.9527978980400638,
+   "aurc": 0.011449518725519485
+  },
+  {
+   "head": "sn_mca",
+   "agg": "sequence",
+   "score": "nnguide",
+   "acc": 0.9527777777777777,
+   "macro_f1": 0.9527978980400638,
+   "aurc": 0.006941484316328031
+  },
+  {
+   "head": "sn_mca",
+   "agg": "sequence",
+   "score": "vim",
+   "acc": 0.9527777777777777,
+   "macro_f1": 0.9527978980400638,
+   "aurc": 0.012531451473635396
+  },
+  {
+   "head": "sn_mca",
+   "agg": "sequence",
+   "score": "gres",
+   "acc": 0.9527777777777777,
+   "macro_f1": 0.9527978980400638,
+   "aurc": 0.007864392021308121
+  },
+  {
+   "head": "sn_mca",
+   "agg": "sequence",
+   "score": "energy+gres",
+   "acc": 0.9527777777777777,
+   "macro_f1": 0.9527978980400638,
+   "aurc": 0.00716310249017741
+  },
+  {
+   "head": "sn_mca",
+   "agg": "sequence",
+   "score": "msp+gres",
+   "acc": 0.9527777777777777,
+   "macro_f1": 0.9527978980400638,
+   "aurc": 0.004757723447703318
+  },
+  {
+   "head": "sn_mca",
+   "agg": "sequence",
+   "score": "knn+gres",
+   "acc": 0.9527777777777777,
+   "macro_f1": 0.9527978980400638,
+   "aurc": 0.009277495151216227
+  },
+  {
+   "head": "sn_mca",
+   "agg": "sequence",
+   "score": "maha+++gres",
+   "acc": 0.9527777777777777,
+   "macro_f1": 0.9527978980400638,
+   "aurc": 0.016431416766772837
+  },
+  {
+   "head": "sn_mca",
+   "agg": "sequence",
+   "score": "vim+gres",
+   "acc": 0.9527777777777777,
+   "macro_f1": 0.9527978980400638,
+   "aurc": 0.009826915303776168
+  },
+  {
+   "head": "sn_lin",
+   "agg": "image",
+   "score": "msp",
+   "acc": 0.94375,
+   "macro_f1": 0.9439790754456011,
+   "aurc": 0.005704485630847326
+  },
+  {
+   "head": "sn_lin",
+   "agg": "image",
+   "score": "maxlogit",
+   "acc": 0.94375,
+   "macro_f1": 0.9439790754456011,
+   "aurc": 0.0061489592799839465
+  },
+  {
+   "head": "sn_lin",
+   "agg": "image",
+   "score": "energy",
+   "acc": 0.94375,
+   "macro_f1": 0.9439790754456011,
+   "aurc": 0.006342255726945383
+  },
+  {
+   "head": "sn_lin",
+   "agg": "image",
+   "score": "negent",
+   "acc": 0.94375,
+   "macro_f1": 0.9439790754456011,
+   "aurc": 0.005775866810283192
+  },
+  {
+   "head": "sn_lin",
+   "agg": "image",
+   "score": "maha++",
+   "acc": 0.94375,
+   "macro_f1": 0.9439790754456011,
+   "aurc": 0.03474243614914612
+  },
+  {
+   "head": "sn_lin",
+   "agg": "image",
+   "score": "knn",
+   "acc": 0.94375,
+   "macro_f1": 0.9439790754456011,
+   "aurc": 0.016420249019279444
+  },
+  {
+   "head": "sn_lin",
+   "agg": "image",
+   "score": "nnguide",
+   "acc": 0.94375,
+   "macro_f1": 0.9439790754456011,
+   "aurc": 0.00679292901714378
+  },
+  {
+   "head": "sn_lin",
+   "agg": "image",
+   "score": "vim",
+   "acc": 0.94375,
+   "macro_f1": 0.9439790754456011,
+   "aurc": 0.013478195144687918
+  },
+  {
+   "head": "sn_lin",
+   "agg": "image",
+   "score": "gres",
+   "acc": 0.94375,
+   "macro_f1": 0.9439790754456011,
+   "aurc": 0.009971087409245651
+  },
+  {
+   "head": "sn_lin",
+   "agg": "image",
+   "score": "energy+gres",
+   "acc": 0.94375,
+   "macro_f1": 0.9439790754456011,
+   "aurc": 0.007576203163070363
+  },
+  {
+   "head": "sn_lin",
+   "agg": "image",
+   "score": "msp+gres",
+   "acc": 0.94375,
+   "macro_f1": 0.9439790754456011,
+   "aurc": 0.005823974849421005
+  },
+  {
+   "head": "sn_lin",
+   "agg": "image",
+   "score": "knn+gres",
+   "acc": 0.94375,
+   "macro_f1": 0.9439790754456011,
+   "aurc": 0.012380646838592193
+  },
+  {
+   "head": "sn_lin",
+   "agg": "image",
+   "score": "maha+++gres",
+   "acc": 0.94375,
+   "macro_f1": 0.9439790754456011,
+   "aurc": 0.020930007748356093
+  },
+  {
+   "head": "sn_lin",
+   "agg": "image",
+   "score": "vim+gres",
+   "acc": 0.94375,
+   "macro_f1": 0.9439790754456011,
+   "aurc": 0.010621601504375551
+  },
+  {
+   "head": "sn_lin",
+   "agg": "sequence",
+   "score": "msp",
+   "acc": 0.9493055555555555,
+   "macro_f1": 0.9493928825938438,
+   "aurc": 0.005393517094945746
+  },
+  {
+   "head": "sn_lin",
+   "agg": "sequence",
+   "score": "maxlogit",
+   "acc": 0.9493055555555555,
+   "macro_f1": 0.9493928825938438,
+   "aurc": 0.005093892439682756
+  },
+  {
+   "head": "sn_lin",
+   "agg": "sequence",
+   "score": "energy",
+   "acc": 0.9493055555555555,
+   "macro_f1": 0.9493928825938438,
+   "aurc": 0.005225424838538823
+  },
+  {
+   "head": "sn_lin",
+   "agg": "sequence",
+   "score": "negent",
+   "acc": 0.9493055555555555,
+   "macro_f1": 0.9493928825938438,
+   "aurc": 0.005354693356429348
+  },
+  {
+   "head": "sn_lin",
+   "agg": "sequence",
+   "score": "maha++",
+   "acc": 0.9493055555555555,
+   "macro_f1": 0.9493928825938438,
+   "aurc": 0.03068711473606054
+  },
+  {
+   "head": "sn_lin",
+   "agg": "sequence",
+   "score": "knn",
+   "acc": 0.9493055555555555,
+   "macro_f1": 0.9493928825938438,
+   "aurc": 0.013780274291853413
+  },
+  {
+   "head": "sn_lin",
+   "agg": "sequence",
+   "score": "nnguide",
+   "acc": 0.9493055555555555,
+   "macro_f1": 0.9493928825938438,
+   "aurc": 0.0054018778830067235
+  },
+  {
+   "head": "sn_lin",
+   "agg": "sequence",
+   "score": "vim",
+   "acc": 0.9493055555555555,
+   "macro_f1": 0.9493928825938438,
+   "aurc": 0.011019296898123537
+  },
+  {
+   "head": "sn_lin",
+   "agg": "sequence",
+   "score": "gres",
+   "acc": 0.9493055555555555,
+   "macro_f1": 0.9493928825938438,
+   "aurc": 0.009285938440767017
+  },
+  {
+   "head": "sn_lin",
+   "agg": "sequence",
+   "score": "energy+gres",
+   "acc": 0.9493055555555555,
+   "macro_f1": 0.9493928825938438,
+   "aurc": 0.006610661188563268
+  },
+  {
+   "head": "sn_lin",
+   "agg": "sequence",
+   "score": "msp+gres",
+   "acc": 0.9493055555555555,
+   "macro_f1": 0.9493928825938438,
+   "aurc": 0.005472424275299226
+  },
+  {
+   "head": "sn_lin",
+   "agg": "sequence",
+   "score": "knn+gres",
+   "acc": 0.9493055555555555,
+   "macro_f1": 0.9493928825938438,
+   "aurc": 0.011180437623073056
+  },
+  {
+   "head": "sn_lin",
+   "agg": "sequence",
+   "score": "maha+++gres",
+   "acc": 0.9493055555555555,
+   "macro_f1": 0.9493928825938438,
+   "aurc": 0.019842422472057523
+  },
+  {
+   "head": "sn_lin",
+   "agg": "sequence",
+   "score": "vim+gres",
+   "acc": 0.9493055555555555,
+   "macro_f1": 0.9493928825938438,
+   "aurc": 0.009317376905060896
+  },
+  {
+   "head": "dino_lin",
+   "agg": "image",
+   "score": "msp",
+   "acc": 0.7645833333333333,
+   "macro_f1": 0.764649830436599,
+   "aurc": 0.05907410790718578
+  },
+  {
+   "head": "dino_lin",
+   "agg": "image",
+   "score": "maxlogit",
+   "acc": 0.7645833333333333,
+   "macro_f1": 0.764649830436599,
+   "aurc": 0.0679866162128866
+  },
+  {
+   "head": "dino_lin",
+   "agg": "image",
+   "score": "energy",
+   "acc": 0.7645833333333333,
+   "macro_f1": 0.764649830436599,
+   "aurc": 0.07324397534808669
+  },
+  {
+   "head": "dino_lin",
+   "agg": "image",
+   "score": "negent",
+   "acc": 0.7645833333333333,
+   "macro_f1": 0.764649830436599,
+   "aurc": 0.060552752409756314
+  },
+  {
+   "head": "dino_lin",
+   "agg": "image",
+   "score": "maha++",
+   "acc": 0.7645833333333333,
+   "macro_f1": 0.764649830436599,
+   "aurc": 0.17204634094079285
+  },
+  {
+   "head": "dino_lin",
+   "agg": "image",
+   "score": "knn",
+   "acc": 0.7645833333333333,
+   "macro_f1": 0.764649830436599,
+   "aurc": 0.15683274138422953
+  },
+  {
+   "head": "dino_lin",
+   "agg": "image",
+   "score": "nnguide",
+   "acc": 0.7645833333333333,
+   "macro_f1": 0.764649830436599,
+   "aurc": 0.07404595418710035
+  },
+  {
+   "head": "dino_lin",
+   "agg": "image",
+   "score": "vim",
+   "acc": 0.7645833333333333,
+   "macro_f1": 0.764649830436599,
+   "aurc": 0.07564899137635309
+  },
+  {
+   "head": "dino_lin",
+   "agg": "image",
+   "score": "gres",
+   "acc": 0.7645833333333333,
+   "macro_f1": 0.764649830436599,
+   "aurc": 0.10093864245595965
+  },
+  {
+   "head": "dino_lin",
+   "agg": "image",
+   "score": "energy+gres",
+   "acc": 0.7645833333333333,
+   "macro_f1": 0.764649830436599,
+   "aurc": 0.07209525085359698
+  },
+  {
+   "head": "dino_lin",
+   "agg": "image",
+   "score": "msp+gres",
+   "acc": 0.7645833333333333,
+   "macro_f1": 0.764649830436599,
+   "aurc": 0.058475427305940374
+  },
+  {
+   "head": "dino_lin",
+   "agg": "image",
+   "score": "knn+gres",
+   "acc": 0.7645833333333333,
+   "macro_f1": 0.764649830436599,
+   "aurc": 0.13864737914627964
+  },
+  {
+   "head": "dino_lin",
+   "agg": "image",
+   "score": "maha+++gres",
+   "acc": 0.7645833333333333,
+   "macro_f1": 0.764649830436599,
+   "aurc": 0.14708998441893031
+  },
+  {
+   "head": "dino_lin",
+   "agg": "image",
+   "score": "vim+gres",
+   "acc": 0.7645833333333333,
+   "macro_f1": 0.764649830436599,
+   "aurc": 0.07467928199334181
+  },
+  {
+   "head": "dino_lin",
+   "agg": "sequence",
+   "score": "msp",
+   "acc": 0.7888888888888889,
+   "macro_f1": 0.7878899465565744,
+   "aurc": 0.05174138557480574
+  },
+  {
+   "head": "dino_lin",
+   "agg": "sequence",
+   "score": "maxlogit",
+   "acc": 0.7888888888888889,
+   "macro_f1": 0.7878899465565744,
+   "aurc": 0.05970570091813299
+  },
+  {
+   "head": "dino_lin",
+   "agg": "sequence",
+   "score": "energy",
+   "acc": 0.7888888888888889,
+   "macro_f1": 0.7878899465565744,
+   "aurc": 0.06411802843917201
+  },
+  {
+   "head": "dino_lin",
+   "agg": "sequence",
+   "score": "negent",
+   "acc": 0.7888888888888889,
+   "macro_f1": 0.7878899465565744,
+   "aurc": 0.05295930349891627
+  },
+  {
+   "head": "dino_lin",
+   "agg": "sequence",
+   "score": "maha++",
+   "acc": 0.7888888888888889,
+   "macro_f1": 0.7878899465565744,
+   "aurc": 0.1553392765909638
+  },
+  {
+   "head": "dino_lin",
+   "agg": "sequence",
+   "score": "knn",
+   "acc": 0.7888888888888889,
+   "macro_f1": 0.7878899465565744,
+   "aurc": 0.14020256278652493
+  },
+  {
+   "head": "dino_lin",
+   "agg": "sequence",
+   "score": "nnguide",
+   "acc": 0.7888888888888889,
+   "macro_f1": 0.7878899465565744,
+   "aurc": 0.06431855138339122
+  },
+  {
+   "head": "dino_lin",
+   "agg": "sequence",
+   "score": "vim",
+   "acc": 0.7888888888888889,
+   "macro_f1": 0.7878899465565744,
+   "aurc": 0.06631602096473818
+  },
+  {
+   "head": "dino_lin",
+   "agg": "sequence",
+   "score": "gres",
+   "acc": 0.7888888888888889,
+   "macro_f1": 0.7878899465565744,
+   "aurc": 0.08568160193793184
+  },
+  {
+   "head": "dino_lin",
+   "agg": "sequence",
+   "score": "energy+gres",
+   "acc": 0.7888888888888889,
+   "macro_f1": 0.7878899465565744,
+   "aurc": 0.06369951278907761
+  },
+  {
+   "head": "dino_lin",
+   "agg": "sequence",
+   "score": "msp+gres",
+   "acc": 0.7888888888888889,
+   "macro_f1": 0.7878899465565744,
+   "aurc": 0.05219809624639428
+  },
+  {
+   "head": "dino_lin",
+   "agg": "sequence",
+   "score": "knn+gres",
+   "acc": 0.7888888888888889,
+   "macro_f1": 0.7878899465565744,
+   "aurc": 0.12471158812854356
+  },
+  {
+   "head": "dino_lin",
+   "agg": "sequence",
+   "score": "maha+++gres",
+   "acc": 0.7888888888888889,
+   "macro_f1": 0.7878899465565744,
+   "aurc": 0.1340429005165518
+  },
+  {
+   "head": "dino_lin",
+   "agg": "sequence",
+   "score": "vim+gres",
+   "acc": 0.7888888888888889,
+   "macro_f1": 0.7878899465565744,
+   "aurc": 0.06618856392728965
+  },
+  {
+   "head": "bio_lin",
+   "agg": "image",
+   "score": "msp",
+   "acc": 0.7708333333333334,
+   "macro_f1": 0.7713551560825405,
+   "aurc": 0.0514551782520461
+  },
+  {
+   "head": "bio_lin",
+   "agg": "image",
+   "score": "maxlogit",
+   "acc": 0.7708333333333334,
+   "macro_f1": 0.7713551560825405,
+   "aurc": 0.06287934124798784
+  },
+  {
+   "head": "bio_lin",
+   "agg": "image",
+   "score": "energy",
+   "acc": 0.7708333333333334,
+   "macro_f1": 0.7713551560825405,
+   "aurc": 0.06642944044100815
+  },
+  {
+   "head": "bio_lin",
+   "agg": "image",
+   "score": "negent",
+   "acc": 0.7708333333333334,
+   "macro_f1": 0.7713551560825405,
+   "aurc": 0.053240207927237236
+  },
+  {
+   "head": "bio_lin",
+   "agg": "image",
+   "score": "maha++",
+   "acc": 0.7708333333333334,
+   "macro_f1": 0.7713551560825405,
+   "aurc": 0.11482497418343428
+  },
+  {
+   "head": "bio_lin",
+   "agg": "image",
+   "score": "knn",
+   "acc": 0.7708333333333334,
+   "macro_f1": 0.7713551560825405,
+   "aurc": 0.2231023211562155
+  },
+  {
+   "head": "bio_lin",
+   "agg": "image",
+   "score": "nnguide",
+   "acc": 0.7708333333333334,
+   "macro_f1": 0.7713551560825405,
+   "aurc": 0.06856187040559304
+  },
+  {
+   "head": "bio_lin",
+   "agg": "image",
+   "score": "vim",
+   "acc": 0.7708333333333334,
+   "macro_f1": 0.7713551560825405,
+   "aurc": 0.07156380003254115
+  },
+  {
+   "head": "bio_lin",
+   "agg": "image",
+   "score": "gres",
+   "acc": 0.7708333333333334,
+   "macro_f1": 0.7713551560825405,
+   "aurc": 0.09573882693336787
+  },
+  {
+   "head": "bio_lin",
+   "agg": "image",
+   "score": "energy+gres",
+   "acc": 0.7708333333333334,
+   "macro_f1": 0.7713551560825405,
+   "aurc": 0.06827426476496593
+  },
+  {
+   "head": "bio_lin",
+   "agg": "image",
+   "score": "msp+gres",
+   "acc": 0.7708333333333334,
+   "macro_f1": 0.7713551560825405,
+   "aurc": 0.053109973299302865
+  },
+  {
+   "head": "bio_lin",
+   "agg": "image",
+   "score": "knn+gres",
+   "acc": 0.7708333333333334,
+   "macro_f1": 0.7713551560825405,
+   "aurc": 0.16873603468056475
+  },
+  {
+   "head": "bio_lin",
+   "agg": "image",
+   "score": "maha+++gres",
+   "acc": 0.7708333333333334,
+   "macro_f1": 0.7713551560825405,
+   "aurc": 0.10335169141784163
+  },
+  {
+   "head": "bio_lin",
+   "agg": "image",
+   "score": "vim+gres",
+   "acc": 0.7708333333333334,
+   "macro_f1": 0.7713551560825405,
+   "aurc": 0.07246946056899974
+  },
+  {
+   "head": "bio_lin",
+   "agg": "sequence",
+   "score": "msp",
+   "acc": 0.8013888888888889,
+   "macro_f1": 0.8014592337681252,
+   "aurc": 0.044376167941641856
+  },
+  {
+   "head": "bio_lin",
+   "agg": "sequence",
+   "score": "maxlogit",
+   "acc": 0.8013888888888889,
+   "macro_f1": 0.8014592337681252,
+   "aurc": 0.05454201570777707
+  },
+  {
+   "head": "bio_lin",
+   "agg": "sequence",
+   "score": "energy",
+   "acc": 0.8013888888888889,
+   "macro_f1": 0.8014592337681252,
+   "aurc": 0.057485984278477696
+  },
+  {
+   "head": "bio_lin",
+   "agg": "sequence",
+   "score": "negent",
+   "acc": 0.8013888888888889,
+   "macro_f1": 0.8014592337681252,
+   "aurc": 0.046128047330005036
+  },
+  {
+   "head": "bio_lin",
+   "agg": "sequence",
+   "score": "maha++",
+   "acc": 0.8013888888888889,
+   "macro_f1": 0.8014592337681252,
+   "aurc": 0.10543990265486966
+  },
+  {
+   "head": "bio_lin",
+   "agg": "sequence",
+   "score": "knn",
+   "acc": 0.8013888888888889,
+   "macro_f1": 0.8014592337681252,
+   "aurc": 0.19814621883393888
+  },
+  {
+   "head": "bio_lin",
+   "agg": "sequence",
+   "score": "nnguide",
+   "acc": 0.8013888888888889,
+   "macro_f1": 0.8014592337681252,
+   "aurc": 0.05942633090966822
+  },
+  {
+   "head": "bio_lin",
+   "agg": "sequence",
+   "score": "vim",
+   "acc": 0.8013888888888889,
+   "macro_f1": 0.8014592337681252,
+   "aurc": 0.06252682294612705
+  },
+  {
+   "head": "bio_lin",
+   "agg": "sequence",
+   "score": "gres",
+   "acc": 0.8013888888888889,
+   "macro_f1": 0.8014592337681252,
+   "aurc": 0.08513527635018683
+  },
+  {
+   "head": "bio_lin",
+   "agg": "sequence",
+   "score": "energy+gres",
+   "acc": 0.8013888888888889,
+   "macro_f1": 0.8014592337681252,
+   "aurc": 0.05910265825631518
+  },
+  {
+   "head": "bio_lin",
+   "agg": "sequence",
+   "score": "msp+gres",
+   "acc": 0.8013888888888889,
+   "macro_f1": 0.8014592337681252,
+   "aurc": 0.04555495198746369
+  },
+  {
+   "head": "bio_lin",
+   "agg": "sequence",
+   "score": "knn+gres",
+   "acc": 0.8013888888888889,
+   "macro_f1": 0.8014592337681252,
+   "aurc": 0.1473604475792539
+  },
+  {
+   "head": "bio_lin",
+   "agg": "sequence",
+   "score": "maha+++gres",
+   "acc": 0.8013888888888889,
+   "macro_f1": 0.8014592337681252,
+   "aurc": 0.09355421989881658
+  },
+  {
+   "head": "bio_lin",
+   "agg": "sequence",
+   "score": "vim+gres",
+   "acc": 0.8013888888888889,
+   "macro_f1": 0.8014592337681252,
+   "aurc": 0.06316151437380674
+  }
+ ]
+}

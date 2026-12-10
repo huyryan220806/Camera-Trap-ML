@@ -1,0 +1,10 @@
+{
+  "source": "data/processed/comparison_v1/summary.json",
+  "unit": "ảnh cha",
+  "pilot": {
+    "train": 2800,
+    "validation": 600,
+    "test": 600
+  },
+  "split_seed": 42
+}

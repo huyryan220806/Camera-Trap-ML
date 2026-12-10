@@ -1,0 +1,68 @@
+{
+  "review_date": "2026-10-11",
+  "commits": {
+    "tv2": "8988d2812ab2ab22715f6fc686bf47cad74942a4",
+    "tv3": "268debe337a81faf82a35c43e6c2d1c757755131"
+  },
+  "tv3_v1_run02": {
+    "train": {
+      "selected_parent_images": 4000,
+      "crop_rows": 4120,
+      "parent_images_with_crops": 3673,
+      "fully_accounted_parents_in_metadata": 3673,
+      "unresolved_parents_in_metadata": 327,
+      "duplicate_crop_ids": 0,
+      "outside_selected_parent_ids": 0,
+      "annotation_mapping_mismatches": [],
+      "parent_images_in_tv1_v2": 560,
+      "error_rows": 327,
+      "error_reasons": {
+        "download_failed": 327
+      },
+      "crop_class_counts": {
+        "annamite_striped_rabbit": 162,
+        "chinese_serow": 46,
+        "common_palm_civet": 342,
+        "eurasian_wild_pig": 1618,
+        "large_antlered_muntjac": 1012,
+        "masked_palm_civet": 200,
+        "sambar": 380,
+        "silver_pheasant": 360
+      },
+      "crop_files_in_checkout": 0,
+      "run_meta_present": false,
+      "run_meta_matches_source": null
+    },
+    "val": {
+      "selected_parent_images": 1000,
+      "crop_rows": 1123,
+      "parent_images_with_crops": 993,
+      "fully_accounted_parents_in_metadata": 993,
+      "unresolved_parents_in_metadata": 7,
+      "duplicate_crop_ids": 0,
+      "outside_selected_parent_ids": 0,
+      "annotation_mapping_mismatches": [],
+      "parent_images_in_tv1_v2": 145,
+      "error_rows": 8,
+      "error_reasons": {
+        "download_failed": 7,
+        "invalid_box_geometry": 1
+      },
+      "crop_class_counts": {
+        "annamite_striped_rabbit": 19,
+        "chinese_serow": 47,
+        "common_palm_civet": 113,
+        "eurasian_wild_pig": 413,
+        "large_antlered_muntjac": 185,
+        "masked_palm_civet": 81,
+        "sambar": 141,
+        "silver_pheasant": 124
+      },
+      "crop_files_in_checkout": 0,
+      "run_meta_present": true,
+      "run_meta_matches_source": true
+    }
+  },
+  "tv2_exported_tv4_result_valid_against_handoff_schema": true,
+  "scope": "Metadata audit only for TV3; ignored crop JPEGs not downloaded or inspected."
+}

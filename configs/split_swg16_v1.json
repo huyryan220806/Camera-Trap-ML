@@ -1,0 +1,34 @@
+{
+  "dataset_version": "swg16_v1",
+  "seed": 43,
+  "images_per_class": {"train": 420, "val": 90, "test": 90},
+  "location_ratios": {"train": 0.70, "val": 0.15, "test": 0.15},
+  "search": {"restarts": 8, "steps": 60000, "margin_target": 1.5},
+  "min_sequences": 10,
+  "min_locations": 2,
+  "classes": [
+    "large_antlered_muntjac",
+    "annamite_striped_rabbit",
+    "sambar",
+    "chinese_serow",
+    "common_palm_civet",
+    "masked_palm_civet",
+    "silver_pheasant",
+    "eurasian_wild_pig",
+    "stump_tailed_macaque",
+    "ferret_badger",
+    "red_cheeked_squirrel",
+    "pig_tailed_macaque",
+    "yellow_throated_marten",
+    "crab_eating_mongoose",
+    "roosevelts_muntjac_group",
+    "asiatic_brush_tailed_porcupine"
+  ],
+  "allowed_review_taxonomy": {
+    "ferret_badger": "Melogale spp. (SWG does not separate M. moschata / M. personata); treated as a genus-level class",
+    "roosevelts_muntjac_group": "Annamite dark muntjac complex (M. rooseveltorum / M. truongsonensis); treated as a species-group class"
+  },
+  "policy": "boxed_eligible rows only (public, non-corrupt, one image label, all boxes valid and agreeing); every location assigned to exactly one split; exactly 600 images per class (420/90/90), sampled round-robin over locations then sequences",
+  "location_scope": "All locations that have any boxed_eligible image, including locations without any of the 16 classes, so a later open-set pool can be drawn only from test locations",
+  "selection_note": "Balanced at 600 images per class because annamite_striped_rabbit has only 602 eligible images. Replaces comparison_v1 for the 16-class study; results are not directly comparable with the 8-class benchmark."
+}

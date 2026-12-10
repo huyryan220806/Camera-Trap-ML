@@ -1,0 +1,57 @@
+{
+  "review_date": "2026-10-14",
+  "commit": "2c3c9928edb8f913f24df657464f47d480e3ae95",
+  "run": "v1_run03",
+  "train": {
+    "target_images": 4000,
+    "parent_images_with_crops": 4000,
+    "crop_rows": 4480,
+    "duplicate_crop_ids": 0,
+    "outside_target_ids": [],
+    "annotation_mapping_mismatches": [],
+    "run_meta_matches_source": true,
+    "error_reasons": {
+      "download_failed": 9
+    },
+    "unresolved_parent_ids": [],
+    "unresolved_count": 0,
+    "crop_class_counts": {
+      "annamite_striped_rabbit": 167,
+      "chinese_serow": 52,
+      "common_palm_civet": 357,
+      "eurasian_wild_pig": 1792,
+      "large_antlered_muntjac": 1121,
+      "masked_palm_civet": 208,
+      "sambar": 398,
+      "silver_pheasant": 385
+    },
+    "crop_jpegs_present_in_checkout": 0
+  },
+  "val": {
+    "target_images": 1000,
+    "parent_images_with_crops": 1000,
+    "crop_rows": 1131,
+    "duplicate_crop_ids": 0,
+    "outside_target_ids": [],
+    "annotation_mapping_mismatches": [],
+    "run_meta_matches_source": true,
+    "error_reasons": {
+      "invalid_box_geometry": 1
+    },
+    "unresolved_parent_ids": [],
+    "unresolved_count": 0,
+    "crop_class_counts": {
+      "annamite_striped_rabbit": 20,
+      "chinese_serow": 48,
+      "common_palm_civet": 114,
+      "eurasian_wild_pig": 416,
+      "large_antlered_muntjac": 186,
+      "masked_palm_civet": 81,
+      "sambar": 142,
+      "silver_pheasant": 124
+    },
+    "crop_jpegs_present_in_checkout": 0
+  },
+  "train_val_parent_overlap": 0,
+  "run02_missing_train_metadata_restored_and_hash_valid": true
+}

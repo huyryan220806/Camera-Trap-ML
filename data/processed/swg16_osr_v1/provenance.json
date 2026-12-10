@@ -1,0 +1,79 @@
+{
+  "config_path": "configs/osr_swg16_v1.json",
+  "config_sha256": "a9eb1ca9705bf16adf0fe3c50c9badb543064099bf19481d8b20d94479e408bd",
+  "config": {
+    "dataset_version": "swg16_osr_v1",
+    "parent": "data/processed/swg16_v1",
+    "seed": 43,
+    "split": "test",
+    "default_cap": 150,
+    "caps": {
+      "unidentified_murid": 300,
+      "unidentified_bird": 300
+    },
+    "levels": {
+      "near": {
+        "note": "same genus or family as a known class",
+        "species": {
+          "assam_or_rhesus_macaque": "Macaca; known: stump-tailed, pig-tailed macaque",
+          "red_shanked_douc": "Cercopithecidae; known: macaques",
+          "pallass_squirrel": "Sciuridae; known: red-cheeked squirrel",
+          "black_giant_squirrel": "Sciuridae; known: red-cheeked squirrel",
+          "malayan_porcupine": "Hystricidae; known: Asiatic brush-tailed porcupine",
+          "grey_peacock_pheasant": "Phasianidae; known: silver pheasant",
+          "red_junglefowl": "Phasianidae; known: silver pheasant",
+          "unidentified_partridge": "Phasianidae (family-level label); known: silver pheasant",
+          "red_muntjac": "Muntiacus; known: large-antlered muntjac, Roosevelt's muntjac group",
+          "large_indian_civet": "Viverridae; known: palm civets",
+          "hog_badger": "Mustelidae; known: ferret badger, yellow-throated marten"
+        }
+      },
+      "mid": {
+        "note": "same class (Mammalia), different family from every known class",
+        "species": {
+          "northern_treeshrew": "Scandentia",
+          "spotted_linsang": "Prionodontidae",
+          "unidentified_murid": "Rodentia: Muridae (coarse label)",
+          "chevrotain": "Tragulidae",
+          "asiatic_black_bear": "Ursidae",
+          "sun_bear": "Ursidae",
+          "pangolin": "Pholidota",
+          "bamboo_rat": "Rodentia: Spalacidae",
+          "leopard_cat": "Felidae"
+        }
+      },
+      "far": {
+        "note": "different class (Aves, non-galliform) from every known mammal; silver pheasant is the only known bird",
+        "species": {
+          "unidentified_bird": "Aves (coarse label; assumed mostly passerines, see risks)",
+          "blue_whistling_thrush": "Passeriformes",
+          "siberian_thrush": "Passeriformes",
+          "scaly_thrush": "Passeriformes",
+          "orange_headed_thrush": "Passeriformes",
+          "white_crowned_forktail": "Passeriformes",
+          "emerald_dove": "Columbiformes"
+        }
+      }
+    },
+    "excluded_ambiguous": [
+      "unidentified_muntjac",
+      "unidentified_macaque",
+      "macaque_not_stump_tailed",
+      "unidentified_squirrel",
+      "unidentified_palm_civet",
+      "unidentified_pheasant",
+      "unidentified_animal",
+      "unidentified_mammal",
+      "unidentified_small_mammal",
+      "unidentified_small_animal",
+      "unidentified_ungulates",
+      "unidentified_weasel"
+    ],
+    "policy": "Only locations assigned to test in swg16_v1; public, non-corrupt, one image label, all boxes valid and agreeing; per-species cap, sampled round-robin over locations then sequences. Excluded labels could hide a known class."
+  },
+  "parent_manifest_sha256": "586fd4da81c031b4d028a1e34562341e4e73dcb724d8e5ddd55fef65bd5f3c24",
+  "manifest_sha256": "1073177f8a7278c0ec823b56c14eae347aeb32ac4752d97f356e49517b0402e3",
+  "script_sha256": "46cc90ab56cd1114b0ff731d71e04890c7f102b805bcb8673510326cc5d314ee",
+  "test_locations": 135,
+  "use_policy": "evaluation only; never used to fit, select thresholds or tune any model"
+}

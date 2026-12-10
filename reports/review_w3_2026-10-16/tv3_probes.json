@@ -1,0 +1,112 @@
+{
+  "date": "2026-10-16",
+  "scope": "No official training, no test pixels, no member-code edits",
+  "checks": {
+    "default_path_failure": {
+      "gate_passed": true,
+      "error": "Kh\u00f4ng t\u00ecm th\u1ea5y class_map t\u1ea1i: D:\\VLU\\261\\ML\\CameraTrapML\\comparison_v1\\class_map.json",
+      "expected_directory": "D:\\VLU\\261\\ML\\CameraTrapML\\data\\processed\\comparison_v1",
+      "actual_directory": "D:\\VLU\\261\\ML\\CameraTrapML\\comparison_v1"
+    },
+    "fake_lock_accepted": true,
+    "duplicate_crop_accepted": {
+      "length": 2,
+      "weight_rewritten": 0.5
+    },
+    "mixed_species_same_image_accepted": {
+      "classes": [
+        0,
+        1
+      ]
+    },
+    "out_of_bounds_crop_accepted": {
+      "tensor_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    "wrong_source_hash_accepted_by_default": true,
+    "preflight_missing_hash_accepted": true,
+    "actual_epoch_coverage": {
+      "train_crops": 3125,
+      "seen_crops": 3104,
+      "omitted_crops": 21,
+      "parent_images": 2800,
+      "seen_parent_images": 2781,
+      "omitted_parent_images": [
+        "c92e41e4-8c29-11eb-b9a8-000d3a74c7de",
+        "c9bfaefd-8c29-11eb-bb67-000d3a74c7de",
+        "ca7c046b-8c29-11eb-8150-000d3a74c7de",
+        "caf808f2-8c29-11eb-8622-000d3a74c7de",
+        "cc13b90e-8c29-11eb-a25c-000d3a74c7de",
+        "cd094dc9-8c29-11eb-bdfb-000d3a74c7de",
+        "cefba04d-8c29-11eb-8d97-000d3a74c7de",
+        "cf28f559-8c29-11eb-94c2-000d3a74c7de",
+        "cfc6408d-8c29-11eb-aa3d-000d3a74c7de",
+        "d0b70f55-8c29-11eb-8224-000d3a74c7de",
+        "d0dd3406-8c29-11eb-884e-000d3a74c7de",
+        "d30d7d10-8c29-11eb-ab0a-000d3a74c7de",
+        "d49bae43-8c29-11eb-9996-000d3a74c7de",
+        "d4ea5c18-8c29-11eb-9a2e-000d3a74c7de",
+        "d5be8ef5-8c29-11eb-84c0-000d3a74c7de",
+        "d6c26a95-8c29-11eb-9502-000d3a74c7de",
+        "d981bdd9-8c29-11eb-b621-000d3a74c7de",
+        "d9900b9e-8c29-11eb-bcd5-000d3a74c7de",
+        "d9b8983b-8c29-11eb-8c00-000d3a74c7de"
+      ],
+      "drop_last": true,
+      "val_crops": 680,
+      "val_parent_images": 600
+    },
+    "per_image_weighting_singleton_batches": {
+      "gradients_A1_B_A2": [
+        -0.5,
+        -0.5,
+        -0.5
+      ],
+      "sum_abs_A": 1.0,
+      "sum_abs_B": 0.5,
+      "expected_equal_contribution": true
+    },
+    "smoke_overwrites_official_artifacts": {
+      "best_replaced": true,
+      "log_rows": [
+        {
+          "official": true
+        },
+        {
+          "epoch": 1,
+          "train_loss": 1.0,
+          "train_acc": 0.5,
+          "val_loss": 1.0,
+          "val_crop_f1": 0.8,
+          "val_image_acc": 1.0,
+          "val_image_f1": 0.8,
+          "lr": 5e-05,
+          "epoch_time_sec": 0.04
+        },
+        {
+          "epoch": 2,
+          "train_loss": 1.0,
+          "train_acc": 0.5,
+          "val_loss": 1.0,
+          "val_crop_f1": 0.2,
+          "val_image_acc": 1.0,
+          "val_image_f1": 0.2,
+          "lr": 0.0,
+          "epoch_time_sec": 0.0
+        }
+      ],
+      "report_has_smoke_marker": false,
+      "checkpoint_has_smoke_marker": false
+    },
+    "best_epoch_and_last_metrics": {
+      "actual_best_epoch": 1,
+      "report_best_epoch": 2,
+      "last_checkpoint_epoch": 2,
+      "last_checkpoint_f1": 0.8,
+      "actual_last_epoch_f1": 0.2
+    }
+  }
+}

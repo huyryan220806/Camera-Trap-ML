@@ -6,3 +6,9 @@
 requirements.txt text eol=crlf
 requirements-data-w6.txt text eol=lf
 reports/tv1_w6/*.txt -text whitespace=cr-at-eol
+# OSR16 / Colab provenance: PROTOCOL.json and the analysis JSONs hash working-tree bytes (some files are CRLF).
+scripts/osr16_*.py -text
+scripts/c18_fusion.py -text
+scripts/mca16_colab.py -text
+scripts/plot_colab_initial_history.py -text
+scripts/report_c18.py -text

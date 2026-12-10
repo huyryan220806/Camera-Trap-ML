@@ -1,0 +1,5656 @@
+{
+ "source": "reports/osr16/osr16_test.json (scored once); this file is post-hoc",
+ "binding": {
+  "script": "ac842dd127b6660d08a9c6578c1261225a6125f546ceca1fec88cad2a7164aa2",
+  "rows": "43b97afa64b146deae70611a9bb46b48d7da0811e8046c4023394f407382929d",
+  "features": {
+   "speciesnet": "c3dfa3f9719fae02400a30dc7030332f928e8963fb8b6c0b691c5ec76d5029dc",
+   "dinov3": "df989db0f81eaf729bfc4f9cd4175532348f38c4515fd0ebea3632d777463568",
+   "bioclip": "540135badbddc19eb78de0122ba7ba4b0f069e528e355ec3c55c14b650f1d4ea"
+  },
+  "mca_outputs": "754cef61c0db75944eb593c200add96d538981c5ae43ee17f48fec71da8856c5",
+  "mca_head": "48e4881df97839f1e63979c57ebbb82fee9726450123bfbdb6966c90462cc36e",
+  "osr_manifest": "761cb0da00c353ee7f2ea74bafb6404c2c7ba08a50c510309a4b680fb87f1c6e",
+  "known_manifest": "b87965a82b924d5058c66eb549264cf4ed7ee99e48bbd1cdaa9f8c5a2983604d"
+ },
+ "boot": 4000,
+ "seed": 43,
+ "species": {
+  "overall": {
+   "unknown_images": 1363,
+   "named": 0.83492296404989,
+   "same_genus": 0.8606016140865738,
+   "top1_known16": 0.07116654438738078,
+   "known_test_top1_correct": 0.88125
+  },
+  "per_species": [
+   {
+    "label": "asiatic_black_bear",
+    "level": "mid",
+    "n_images": 3,
+    "speciesnet_named": 0.3333333333333333,
+    "speciesnet_same_genus": 1.0,
+    "speciesnet_top1_known16": 0.0,
+    "speciesnet_top1": [
+     [
+      "american black bear",
+      2
+     ],
+     [
+      "asiatic black bear",
+      1
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "chinese_serow",
+      2
+     ],
+     [
+      "eurasian_wild_pig",
+      1
+     ]
+    ],
+    "median_mass16": 0.00039781031266004777,
+    "accepted_at_gres_fpr95": 0.0,
+    "accepted_at_energy_fpr95": 0.3333333333333333,
+    "auroc_sn_zs_msp": 0.9136574074074073,
+    "auroc_sn_zs_energy": 0.9745370370370371,
+    "auroc_sn_zs_gres": 0.9842592592592594,
+    "auroc_sn_mca_gres": 0.9925925925925926,
+    "auroc_dino_lin_knn": 0.8550925925925926,
+    "auroc_bio_lin_maha++": 0.8722222222222221
+   },
+   {
+    "label": "assam_or_rhesus_macaque",
+    "level": "near",
+    "n_images": 105,
+    "speciesnet_named": 0.7333333333333333,
+    "speciesnet_same_genus": 0.9523809523809523,
+    "speciesnet_top1_known16": 0.2571428571428571,
+    "speciesnet_top1": [
+     [
+      "macaque species",
+      77
+     ],
+     [
+      "southern pig-tailed macaque",
+      15
+     ],
+     [
+      "stump-tailed macaque",
+      8
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "pig_tailed_macaque",
+      62
+     ],
+     [
+      "stump_tailed_macaque",
+      38
+     ]
+    ],
+    "median_mass16": 0.15182554979087418,
+    "accepted_at_gres_fpr95": 0.47619047619047616,
+    "accepted_at_energy_fpr95": 0.9523809523809523,
+    "auroc_sn_zs_msp": 0.8564087301587302,
+    "auroc_sn_zs_energy": 0.8288756613756614,
+    "auroc_sn_zs_gres": 0.9362037037037038,
+    "auroc_sn_mca_gres": 0.9383597883597884,
+    "auroc_dino_lin_knn": 0.5791931216931218,
+    "auroc_bio_lin_maha++": 0.5325132275132275
+   },
+   {
+    "label": "bamboo_rat",
+    "level": "mid",
+    "n_images": 6,
+    "speciesnet_named": 0.0,
+    "speciesnet_same_genus": 0.0,
+    "speciesnet_top1_known16": 0.5,
+    "speciesnet_top1": [
+     [
+      "capybara",
+      3
+     ],
+     [
+      "ferret badger species",
+      2
+     ],
+     [
+      "wild boar",
+      1
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "asiatic_brush_tailed_porcupine",
+      3
+     ],
+     [
+      "ferret_badger",
+      2
+     ]
+    ],
+    "median_mass16": 0.3444207267049834,
+    "accepted_at_gres_fpr95": 0.6666666666666666,
+    "accepted_at_energy_fpr95": 0.3333333333333333,
+    "auroc_sn_zs_msp": 0.912037037037037,
+    "auroc_sn_zs_energy": 0.9648148148148148,
+    "auroc_sn_zs_gres": 0.8986111111111111,
+    "auroc_sn_mca_gres": 0.9150462962962962,
+    "auroc_dino_lin_knn": 0.3559027777777778,
+    "auroc_bio_lin_maha++": 0.6978009259259259
+   },
+   {
+    "label": "black_giant_squirrel",
+    "level": "near",
+    "n_images": 12,
+    "speciesnet_named": 0.3333333333333333,
+    "speciesnet_same_genus": 0.3333333333333333,
+    "speciesnet_top1_known16": 0.25,
+    "speciesnet_top1": [
+     [
+      "black giant squirrel",
+      4
+     ],
+     [
+      "tayra",
+      2
+     ],
+     [
+      "yellow-throated marten",
+      2
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "yellow_throated_marten",
+      10
+     ],
+     [
+      "stump_tailed_macaque",
+      2
+     ]
+    ],
+    "median_mass16": 0.1687528564247165,
+    "accepted_at_gres_fpr95": 0.5833333333333334,
+    "accepted_at_energy_fpr95": 0.9166666666666666,
+    "auroc_sn_zs_msp": 0.8157986111111111,
+    "auroc_sn_zs_energy": 0.9006944444444445,
+    "auroc_sn_zs_gres": 0.9309027777777779,
+    "auroc_sn_mca_gres": 0.9516782407407408,
+    "auroc_dino_lin_knn": 0.6916666666666667,
+    "auroc_bio_lin_maha++": 0.6632523148148147
+   },
+   {
+    "label": "blue_whistling_thrush",
+    "level": "far",
+    "n_images": 55,
+    "speciesnet_named": 0.9818181818181818,
+    "speciesnet_same_genus": 0.9818181818181818,
+    "speciesnet_top1_known16": 0.01818181818181818,
+    "speciesnet_top1": [
+     [
+      "blue whistling-thrush",
+      54
+     ],
+     [
+      "red-cheeked squirrel",
+      1
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "red_cheeked_squirrel",
+      26
+     ],
+     [
+      "chinese_serow",
+      15
+     ]
+    ],
+    "median_mass16": 8.600528025077918e-05,
+    "accepted_at_gres_fpr95": 0.03636363636363636,
+    "accepted_at_energy_fpr95": 0.03636363636363636,
+    "auroc_sn_zs_msp": 0.9648358585858586,
+    "auroc_sn_zs_energy": 0.989570707070707,
+    "auroc_sn_zs_gres": 0.995239898989899,
+    "auroc_sn_mca_gres": 0.9964898989898989,
+    "auroc_dino_lin_knn": 0.9591792929292929,
+    "auroc_bio_lin_maha++": 0.953409090909091
+   },
+   {
+    "label": "chevrotain",
+    "level": "mid",
+    "n_images": 19,
+    "speciesnet_named": 0.7894736842105263,
+    "speciesnet_same_genus": 0.7894736842105263,
+    "speciesnet_top1_known16": 0.0,
+    "speciesnet_top1": [
+     [
+      "white-spotted chevrotain",
+      15
+     ],
+     [
+      "mammal",
+      2
+     ],
+     [
+      "blank",
+      1
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "large_antlered_muntjac",
+      9
+     ],
+     [
+      "annamite_striped_rabbit",
+      4
+     ]
+    ],
+    "median_mass16": 0.008920864437129434,
+    "accepted_at_gres_fpr95": 0.15789473684210525,
+    "accepted_at_energy_fpr95": 0.3684210526315789,
+    "auroc_sn_zs_msp": 0.9135599415204678,
+    "auroc_sn_zs_energy": 0.9581505847953217,
+    "auroc_sn_zs_gres": 0.9798611111111111,
+    "auroc_sn_mca_gres": 0.9880482456140351,
+    "auroc_dino_lin_knn": 0.5740862573099415,
+    "auroc_bio_lin_maha++": 0.5417397660818714
+   },
+   {
+    "label": "grey_peacock_pheasant",
+    "level": "near",
+    "n_images": 48,
+    "speciesnet_named": 0.9375,
+    "speciesnet_same_genus": 0.9375,
+    "speciesnet_top1_known16": 0.041666666666666664,
+    "speciesnet_top1": [
+     [
+      "grey peacock-pheasant",
+      45
+     ],
+     [
+      "silver pheasant",
+      2
+     ],
+     [
+      "blank",
+      1
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "silver_pheasant",
+      43
+     ],
+     [
+      "eurasian_wild_pig",
+      3
+     ]
+    ],
+    "median_mass16": 0.003225313040746986,
+    "accepted_at_gres_fpr95": 0.08333333333333333,
+    "accepted_at_energy_fpr95": 0.5625,
+    "auroc_sn_zs_msp": 0.8456886574074075,
+    "auroc_sn_zs_energy": 0.9253906250000001,
+    "auroc_sn_zs_gres": 0.9851562500000001,
+    "auroc_sn_mca_gres": 0.9869068287037037,
+    "auroc_dino_lin_knn": 0.8892939814814814,
+    "auroc_bio_lin_maha++": 0.8395688657407407
+   },
+   {
+    "label": "hog_badger",
+    "level": "near",
+    "n_images": 6,
+    "speciesnet_named": 0.6666666666666666,
+    "speciesnet_same_genus": 0.6666666666666666,
+    "speciesnet_top1_known16": 0.3333333333333333,
+    "speciesnet_top1": [
+     [
+      "greater hog badger",
+      4
+     ],
+     [
+      "crab-eating mongoose",
+      2
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "crab_eating_mongoose",
+      5
+     ],
+     [
+      "eurasian_wild_pig",
+      1
+     ]
+    ],
+    "median_mass16": 0.25773377472674297,
+    "accepted_at_gres_fpr95": 0.6666666666666666,
+    "accepted_at_energy_fpr95": 1.0,
+    "auroc_sn_zs_msp": 0.6188657407407407,
+    "auroc_sn_zs_energy": 0.6342592592592592,
+    "auroc_sn_zs_gres": 0.9096064814814815,
+    "auroc_sn_mca_gres": 0.9159722222222223,
+    "auroc_dino_lin_knn": 0.6653935185185185,
+    "auroc_bio_lin_maha++": 0.4668981481481482
+   },
+   {
+    "label": "large_indian_civet",
+    "level": "near",
+    "n_images": 13,
+    "speciesnet_named": 0.9230769230769231,
+    "speciesnet_same_genus": 0.9230769230769231,
+    "speciesnet_top1_known16": 0.0,
+    "speciesnet_top1": [
+     [
+      "large indian civet",
+      12
+     ],
+     [
+      "northern raccoon",
+      1
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "masked_palm_civet",
+      6
+     ],
+     [
+      "annamite_striped_rabbit",
+      5
+     ]
+    ],
+    "median_mass16": 5.931656087237148e-05,
+    "accepted_at_gres_fpr95": 0.0,
+    "accepted_at_energy_fpr95": 0.23076923076923078,
+    "auroc_sn_zs_msp": 0.9120192307692309,
+    "auroc_sn_zs_energy": 0.9724893162393162,
+    "auroc_sn_zs_gres": 0.9980769230769231,
+    "auroc_sn_mca_gres": 0.9985576923076923,
+    "auroc_dino_lin_knn": 0.8756410256410256,
+    "auroc_bio_lin_maha++": 0.7240918803418803
+   },
+   {
+    "label": "leopard_cat",
+    "level": "mid",
+    "n_images": 7,
+    "speciesnet_named": 0.8571428571428571,
+    "speciesnet_same_genus": 0.8571428571428571,
+    "speciesnet_top1_known16": 0.0,
+    "speciesnet_top1": [
+     [
+      "leopard cat",
+      6
+     ],
+     [
+      "blank",
+      1
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "common_palm_civet",
+      6
+     ],
+     [
+      "annamite_striped_rabbit",
+      1
+     ]
+    ],
+    "median_mass16": 0.0007934490956599012,
+    "accepted_at_gres_fpr95": 0.0,
+    "accepted_at_energy_fpr95": 0.2857142857142857,
+    "auroc_sn_zs_msp": 0.7501984126984127,
+    "auroc_sn_zs_energy": 0.9695436507936508,
+    "auroc_sn_zs_gres": 0.9958333333333333,
+    "auroc_sn_mca_gres": 0.9954365079365078,
+    "auroc_dino_lin_knn": 0.8823412698412698,
+    "auroc_bio_lin_maha++": 0.771031746031746
+   },
+   {
+    "label": "malayan_porcupine",
+    "level": "near",
+    "n_images": 47,
+    "speciesnet_named": 0.9787234042553191,
+    "speciesnet_same_genus": 0.9787234042553191,
+    "speciesnet_top1_known16": 0.02127659574468085,
+    "speciesnet_top1": [
+     [
+      "malayan porcupine",
+      46
+     ],
+     [
+      "asiatic brush-tailed porcupine",
+      1
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "asiatic_brush_tailed_porcupine",
+      44
+     ],
+     [
+      "eurasian_wild_pig",
+      3
+     ]
+    ],
+    "median_mass16": 0.006717669041799785,
+    "accepted_at_gres_fpr95": 0.06382978723404255,
+    "accepted_at_energy_fpr95": 0.5531914893617021,
+    "auroc_sn_zs_msp": 0.8180112293144207,
+    "auroc_sn_zs_energy": 0.9145094562647756,
+    "auroc_sn_zs_gres": 0.9852393617021276,
+    "auroc_sn_mca_gres": 0.9912825059101654,
+    "auroc_dino_lin_knn": 0.7035904255319149,
+    "auroc_bio_lin_maha++": 0.8431294326241134
+   },
+   {
+    "label": "northern_treeshrew",
+    "level": "mid",
+    "n_images": 38,
+    "speciesnet_named": 0.5263157894736842,
+    "speciesnet_same_genus": 0.5263157894736842,
+    "speciesnet_top1_known16": 0.2631578947368421,
+    "speciesnet_top1": [
+     [
+      "northern treeshrew",
+      20
+     ],
+     [
+      "red-cheeked squirrel",
+      10
+     ],
+     [
+      "pallas's squirrel",
+      3
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "red_cheeked_squirrel",
+      34
+     ],
+     [
+      "crab_eating_mongoose",
+      3
+     ]
+    ],
+    "median_mass16": 0.13799566590130574,
+    "accepted_at_gres_fpr95": 0.47368421052631576,
+    "accepted_at_energy_fpr95": 0.868421052631579,
+    "auroc_sn_zs_msp": 0.7510233918128655,
+    "auroc_sn_zs_energy": 0.8618238304093567,
+    "auroc_sn_zs_gres": 0.938998538011696,
+    "auroc_sn_mca_gres": 0.953015350877193,
+    "auroc_dino_lin_knn": 0.6143823099415204,
+    "auroc_bio_lin_maha++": 0.6557200292397661
+   },
+   {
+    "label": "orange_headed_thrush",
+    "level": "far",
+    "n_images": 1,
+    "speciesnet_named": 0.0,
+    "speciesnet_same_genus": 0.0,
+    "speciesnet_top1_known16": 0.0,
+    "speciesnet_top1": [
+     [
+      "bird",
+      1
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "annamite_striped_rabbit",
+      1
+     ]
+    ],
+    "median_mass16": 0.0009529303412870448,
+    "accepted_at_gres_fpr95": 0.0,
+    "accepted_at_energy_fpr95": 0.0,
+    "auroc_sn_zs_msp": 0.9902777777777778,
+    "auroc_sn_zs_energy": 1.0,
+    "auroc_sn_zs_gres": 0.9979166666666667,
+    "auroc_sn_mca_gres": 0.9993055555555556,
+    "auroc_dino_lin_knn": 0.9979166666666667,
+    "auroc_bio_lin_maha++": 0.9805555555555555
+   },
+   {
+    "label": "pallass_squirrel",
+    "level": "near",
+    "n_images": 131,
+    "speciesnet_named": 0.7633587786259542,
+    "speciesnet_same_genus": 0.7633587786259542,
+    "speciesnet_top1_known16": 0.12213740458015267,
+    "speciesnet_top1": [
+     [
+      "pallas's squirrel",
+      100
+     ],
+     [
+      "red-cheeked squirrel",
+      13
+     ],
+     [
+      "sciurus species",
+      8
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "red_cheeked_squirrel",
+      118
+     ],
+     [
+      "eurasian_wild_pig",
+      5
+     ]
+    ],
+    "median_mass16": 0.04333405141665301,
+    "accepted_at_gres_fpr95": 0.2366412213740458,
+    "accepted_at_energy_fpr95": 0.6793893129770993,
+    "auroc_sn_zs_msp": 0.7502862595419847,
+    "auroc_sn_zs_energy": 0.9157813825275657,
+    "auroc_sn_zs_gres": 0.9659775233248514,
+    "auroc_sn_mca_gres": 0.9737065309584394,
+    "auroc_dino_lin_knn": 0.6030057251908397,
+    "auroc_bio_lin_maha++": 0.6539440203562341
+   },
+   {
+    "label": "pangolin",
+    "level": "mid",
+    "n_images": 7,
+    "speciesnet_named": 0.8571428571428571,
+    "speciesnet_same_genus": 0.8571428571428571,
+    "speciesnet_top1_known16": 0.14285714285714285,
+    "speciesnet_top1": [
+     [
+      "sunda pangolin",
+      3
+     ],
+     [
+      "pangolin species",
+      3
+     ],
+     [
+      "crab-eating mongoose",
+      1
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "crab_eating_mongoose",
+      3
+     ],
+     [
+      "eurasian_wild_pig",
+      1
+     ]
+    ],
+    "median_mass16": 0.001281795533106101,
+    "accepted_at_gres_fpr95": 0.2857142857142857,
+    "accepted_at_energy_fpr95": 0.2857142857142857,
+    "auroc_sn_zs_msp": 0.933829365079365,
+    "auroc_sn_zs_energy": 0.9742063492063492,
+    "auroc_sn_zs_gres": 0.9713293650793651,
+    "auroc_sn_mca_gres": 0.9825396825396825,
+    "auroc_dino_lin_knn": 0.7846230158730159,
+    "auroc_bio_lin_maha++": 0.7467261904761906
+   },
+   {
+    "label": "red_junglefowl",
+    "level": "near",
+    "n_images": 54,
+    "speciesnet_named": 0.9629629629629629,
+    "speciesnet_same_genus": 0.9629629629629629,
+    "speciesnet_top1_known16": 0.018518518518518517,
+    "speciesnet_top1": [
+     [
+      "red junglefowl",
+      52
+     ],
+     [
+      "blank",
+      1
+     ],
+     [
+      "wild boar",
+      1
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "silver_pheasant",
+      25
+     ],
+     [
+      "large_antlered_muntjac",
+      10
+     ]
+    ],
+    "median_mass16": 0.00241077958081244,
+    "accepted_at_gres_fpr95": 0.037037037037037035,
+    "accepted_at_energy_fpr95": 0.6666666666666666,
+    "auroc_sn_zs_msp": 0.9287551440329218,
+    "auroc_sn_zs_energy": 0.9342335390946502,
+    "auroc_sn_zs_gres": 0.9899562757201645,
+    "auroc_sn_mca_gres": 0.9922453703703704,
+    "auroc_dino_lin_knn": 0.9088605967078189,
+    "auroc_bio_lin_maha++": 0.907741769547325
+   },
+   {
+    "label": "red_muntjac",
+    "level": "near",
+    "n_images": 20,
+    "speciesnet_named": 0.6,
+    "speciesnet_same_genus": 1.0,
+    "speciesnet_top1_known16": 0.4,
+    "speciesnet_top1": [
+     [
+      "southern red muntjac",
+      12
+     ],
+     [
+      "roosevelts' muntjac",
+      7
+     ],
+     [
+      "large-antlered muntjac",
+      1
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "roosevelts_muntjac_group",
+      16
+     ],
+     [
+      "large_antlered_muntjac",
+      4
+     ]
+    ],
+    "median_mass16": 0.3189533251628991,
+    "accepted_at_gres_fpr95": 0.75,
+    "accepted_at_energy_fpr95": 1.0,
+    "auroc_sn_zs_msp": 0.7622569444444445,
+    "auroc_sn_zs_energy": 0.7361458333333333,
+    "auroc_sn_zs_gres": 0.8667361111111112,
+    "auroc_sn_mca_gres": 0.8718055555555556,
+    "auroc_dino_lin_knn": 0.3117361111111111,
+    "auroc_bio_lin_maha++": 0.3654861111111111
+   },
+   {
+    "label": "red_shanked_douc",
+    "level": "near",
+    "n_images": 17,
+    "speciesnet_named": 0.6470588235294118,
+    "speciesnet_same_genus": 0.6470588235294118,
+    "speciesnet_top1_known16": 0.29411764705882354,
+    "speciesnet_top1": [
+     [
+      "red-shanked douc langur",
+      11
+     ],
+     [
+      "red-cheeked squirrel",
+      3
+     ],
+     [
+      "stump-tailed macaque",
+      2
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "yellow_throated_marten",
+      4
+     ],
+     [
+      "red_cheeked_squirrel",
+      4
+     ]
+    ],
+    "median_mass16": 0.01889559296258184,
+    "accepted_at_gres_fpr95": 0.4117647058823529,
+    "accepted_at_energy_fpr95": 0.4117647058823529,
+    "auroc_sn_zs_msp": 0.8786764705882353,
+    "auroc_sn_zs_energy": 0.9171977124183006,
+    "auroc_sn_zs_gres": 0.9431372549019609,
+    "auroc_sn_mca_gres": 0.9506535947712419,
+    "auroc_dino_lin_knn": 0.7808006535947712,
+    "auroc_bio_lin_maha++": 0.7598039215686275
+   },
+   {
+    "label": "scaly_thrush",
+    "level": "far",
+    "n_images": 17,
+    "speciesnet_named": 0.9411764705882353,
+    "speciesnet_same_genus": 0.9411764705882353,
+    "speciesnet_top1_known16": 0.0,
+    "speciesnet_top1": [
+     [
+      "scaly thrush",
+      16
+     ],
+     [
+      "ocelot",
+      1
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "red_cheeked_squirrel",
+      11
+     ],
+     [
+      "eurasian_wild_pig",
+      3
+     ]
+    ],
+    "median_mass16": 0.0009523092313895396,
+    "accepted_at_gres_fpr95": 0.0,
+    "accepted_at_energy_fpr95": 0.0,
+    "auroc_sn_zs_msp": 0.9212009803921569,
+    "auroc_sn_zs_energy": 0.9858251633986929,
+    "auroc_sn_zs_gres": 0.9957924836601307,
+    "auroc_sn_mca_gres": 0.9983251633986927,
+    "auroc_dino_lin_knn": 0.9555555555555556,
+    "auroc_bio_lin_maha++": 0.9197712418300654
+   },
+   {
+    "label": "siberian_thrush",
+    "level": "far",
+    "n_images": 6,
+    "speciesnet_named": 0.16666666666666666,
+    "speciesnet_same_genus": 0.16666666666666666,
+    "speciesnet_top1_known16": 0.16666666666666666,
+    "speciesnet_top1": [
+     [
+      "bird",
+      2
+     ],
+     [
+      "blank",
+      2
+     ],
+     [
+      "siberian thrush",
+      1
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "red_cheeked_squirrel",
+      4
+     ],
+     [
+      "chinese_serow",
+      1
+     ]
+    ],
+    "median_mass16": 0.017759429047971793,
+    "accepted_at_gres_fpr95": 0.16666666666666666,
+    "accepted_at_energy_fpr95": 0.5,
+    "auroc_sn_zs_msp": 0.9179398148148148,
+    "auroc_sn_zs_energy": 0.9493055555555556,
+    "auroc_sn_zs_gres": 0.9715277777777779,
+    "auroc_sn_mca_gres": 0.9762731481481481,
+    "auroc_dino_lin_knn": 0.7261574074074074,
+    "auroc_bio_lin_maha++": 0.9033564814814814
+   },
+   {
+    "label": "spotted_linsang",
+    "level": "mid",
+    "n_images": 55,
+    "speciesnet_named": 0.8181818181818182,
+    "speciesnet_same_genus": 0.8181818181818182,
+    "speciesnet_top1_known16": 0.03636363636363636,
+    "speciesnet_top1": [
+     [
+      "spotted linsang",
+      45
+     ],
+     [
+      "blank",
+      7
+     ],
+     [
+      "south american coati",
+      1
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "annamite_striped_rabbit",
+      29
+     ],
+     [
+      "common_palm_civet",
+      19
+     ]
+    ],
+    "median_mass16": 0.00038213110542128213,
+    "accepted_at_gres_fpr95": 0.07272727272727272,
+    "accepted_at_energy_fpr95": 0.18181818181818182,
+    "auroc_sn_zs_msp": 0.9240909090909091,
+    "auroc_sn_zs_energy": 0.9727272727272728,
+    "auroc_sn_zs_gres": 0.9892297979797979,
+    "auroc_sn_mca_gres": 0.990820707070707,
+    "auroc_dino_lin_knn": 0.8757449494949495,
+    "auroc_bio_lin_maha++": 0.7857828282828282
+   },
+   {
+    "label": "sun_bear",
+    "level": "mid",
+    "n_images": 3,
+    "speciesnet_named": 1.0,
+    "speciesnet_same_genus": 1.0,
+    "speciesnet_top1_known16": 0.0,
+    "speciesnet_top1": [
+     [
+      "sun bear",
+      3
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "masked_palm_civet",
+      3
+     ]
+    ],
+    "median_mass16": 1.577170359827883e-05,
+    "accepted_at_gres_fpr95": 0.0,
+    "accepted_at_energy_fpr95": 0.0,
+    "auroc_sn_zs_msp": 0.7937500000000001,
+    "auroc_sn_zs_energy": 0.9990740740740741,
+    "auroc_sn_zs_gres": 0.9993055555555556,
+    "auroc_sn_mca_gres": 0.999537037037037,
+    "auroc_dino_lin_knn": 0.7740740740740741,
+    "auroc_bio_lin_maha++": 0.7905092592592592
+   },
+   {
+    "label": "unidentified_bird",
+    "level": "far",
+    "n_images": 300,
+    "speciesnet_named": 0.8533333333333334,
+    "speciesnet_same_genus": 0.86,
+    "speciesnet_top1_known16": 0.03,
+    "speciesnet_top1": [
+     [
+      "bird",
+      243
+     ],
+     [
+      "blank",
+      33
+     ],
+     [
+      "blue whistling-thrush",
+      4
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "red_cheeked_squirrel",
+      116
+     ],
+     [
+      "eurasian_wild_pig",
+      68
+     ]
+    ],
+    "median_mass16": 0.0014145139619588824,
+    "accepted_at_gres_fpr95": 0.05,
+    "accepted_at_energy_fpr95": 0.043333333333333335,
+    "auroc_sn_zs_msp": 0.9458865740740741,
+    "auroc_sn_zs_energy": 0.9868796296296295,
+    "auroc_sn_zs_gres": 0.9882175925925927,
+    "auroc_sn_mca_gres": 0.9898217592592593,
+    "auroc_dino_lin_knn": 0.8890844907407407,
+    "auroc_bio_lin_maha++": 0.9267662037037037
+   },
+   {
+    "label": "unidentified_murid",
+    "level": "mid",
+    "n_images": 300,
+    "speciesnet_named": 0.8833333333333333,
+    "speciesnet_same_genus": 0.8833333333333333,
+    "speciesnet_top1_known16": 0.016666666666666666,
+    "speciesnet_top1": [
+     [
+      "muridae family",
+      265
+     ],
+     [
+      "blank",
+      15
+     ],
+     [
+      "mammal",
+      9
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "ferret_badger",
+      253
+     ],
+     [
+      "asiatic_brush_tailed_porcupine",
+      19
+     ]
+    ],
+    "median_mass16": 0.004817295297221879,
+    "accepted_at_gres_fpr95": 0.04666666666666667,
+    "accepted_at_energy_fpr95": 0.7366666666666667,
+    "auroc_sn_zs_msp": 0.8950833333333333,
+    "auroc_sn_zs_energy": 0.9102893518518518,
+    "auroc_sn_zs_gres": 0.9875625000000001,
+    "auroc_sn_mca_gres": 0.9895231481481481,
+    "auroc_dino_lin_knn": 0.515837962962963,
+    "auroc_bio_lin_maha++": 0.6680949074074074
+   },
+   {
+    "label": "unidentified_partridge",
+    "level": "near",
+    "n_images": 93,
+    "speciesnet_named": 0.9354838709677419,
+    "speciesnet_same_genus": 0.9354838709677419,
+    "speciesnet_top1_known16": 0.0,
+    "speciesnet_top1": [
+     [
+      "phasianidae family",
+      87
+     ],
+     [
+      "blank",
+      4
+     ],
+     [
+      "bird",
+      2
+     ]
+    ],
+    "absorbed_by_16": [
+     [
+      "red_cheeked_squirrel",
+      41
+     ],
+     [
+      "silver_pheasant",
+      33
+     ]
+    ],
+    "median_mass16": 0.0011179246997413805,
+    "accepted_at_gres_fpr95": 0.021505376344086023,
+    "accepted_at_energy_fpr95": 0.15053763440860216,
+    "auroc_sn_zs_msp": 0.8952956989247314,
+    "auroc_sn_zs_energy": 0.9764336917562724,
+    "auroc_sn_zs_gres": 0.9948402031063321,
+    "auroc_sn_mca_gres": 0.996602449223417,
+    "auroc_dino_lin_knn": 0.8914949223416966,
+    "auroc_bio_lin_maha++": 0.8463037634408601
+   }
+  ],
+  "split": {
+   "named": {
+    "n_images": 1138,
+    "by_level": {
+     "near": 450,
+     "mid": 361,
+     "far": 327
+    },
+    "sn_zs_energy": {
+     "auroc": 0.9388290861159929,
+     "ci": [
+      0.9252796332673091,
+      0.9509081229960197
+     ]
+    },
+    "sn_zs_msp": {
+     "auroc": 0.8848613552040617,
+     "ci": [
+      0.8614479172846905,
+      0.904911310913182
+     ]
+    },
+    "sn_zs_gres": {
+     "auroc": 0.9887015475493067,
+     "ci": [
+      0.9841223124492535,
+      0.9924042144066869
+     ]
+    },
+    "sn_mca_gres": {
+     "auroc": 0.9916996192149972,
+     "ci": [
+      0.9878746649965218,
+      0.9946905762691229
+     ]
+    },
+    "sn_lin_vim": {
+     "auroc": 0.9329287492677211,
+     "ci": [
+      0.9177120829183557,
+      0.9471801767010845
+     ]
+    },
+    "dino_lin_knn": {
+     "auroc": 0.7298290739113454,
+     "ci": [
+      0.682058792025286,
+      0.7725911452816714
+     ]
+    },
+    "bio_lin_maha++": {
+     "auroc": 0.7655877758250341,
+     "ci": [
+      0.7312213281178127,
+      0.7990450280312009
+     ]
+    },
+    "paired_sn_zs_gres_minus_sn_zs_energy": {
+     "delta": 0.04987246143331381,
+     "ci": [
+      0.03987115251770882,
+      0.06095541391958486
+     ],
+     "p": 0.0
+    },
+    "paired_sn_mca_gres_minus_sn_zs_energy": {
+     "delta": 0.05287053309900425,
+     "ci": [
+      0.042536609040153356,
+      0.06426013702840969
+     ],
+     "p": 0.0
+    }
+   },
+   "not_named": {
+    "n_images": 225,
+    "by_level": {
+     "near": 96,
+     "mid": 77,
+     "far": 52
+    },
+    "sn_zs_energy": {
+     "auroc": 0.8961913580246913,
+     "ci": [
+      0.8706943257804926,
+      0.9202264620978617
+     ]
+    },
+    "sn_zs_msp": {
+     "auroc": 0.870462962962963,
+     "ci": [
+      0.8425708087531033,
+      0.8977348116110263
+     ]
+    },
+    "sn_zs_gres": {
+     "auroc": 0.9212993827160494,
+     "ci": [
+      0.9024082886128105,
+      0.9395249941075401
+     ]
+    },
+    "sn_mca_gres": {
+     "auroc": 0.9265987654320988,
+     "ci": [
+      0.9074887421761693,
+      0.944504489363757
+     ]
+    },
+    "sn_lin_vim": {
+     "auroc": 0.7965493827160492,
+     "ci": [
+      0.7557121936280893,
+      0.8334346772620478
+     ]
+    },
+    "dino_lin_knn": {
+     "auroc": 0.6983672839506172,
+     "ci": [
+      0.6471559207136101,
+      0.7463238021215384
+     ]
+    },
+    "bio_lin_maha++": {
+     "auroc": 0.7535679012345678,
+     "ci": [
+      0.7152110540115536,
+      0.7925993437744704
+     ]
+    },
+    "paired_sn_zs_gres_minus_sn_zs_energy": {
+     "delta": 0.02510802469135809,
+     "ci": [
+      0.013271195456265905,
+      0.037393336409238004
+     ],
+     "p": 0.0
+    },
+    "paired_sn_mca_gres_minus_sn_zs_energy": {
+     "delta": 0.03040740740740755,
+     "ci": [
+      0.018554075200666566,
+      0.04304935615238543
+     ],
+     "p": 0.0
+    }
+   },
+   "named_species_level": {
+    "n_images": 509,
+    "by_level": {
+     "near": 363,
+     "mid": 75,
+     "far": 71
+    },
+    "sn_zs_energy": {
+     "auroc": 0.921394073346431,
+     "ci": [
+      0.8993260046323936,
+      0.9414117199785591
+     ]
+    },
+    "sn_zs_msp": {
+     "auroc": 0.847170377646802,
+     "ci": [
+      0.8050480435510253,
+      0.8838553875025008
+     ]
+    },
+    "sn_zs_gres": {
+     "auroc": 0.9841137306265008,
+     "ci": [
+      0.9776880141144434,
+      0.9889662374829621
+     ]
+    },
+    "sn_mca_gres": {
+     "auroc": 0.9879993451211526,
+     "ci": [
+      0.9823413727427623,
+      0.9922559757154453
+     ]
+    },
+    "sn_lin_vim": {
+     "auroc": 0.9138493232918578,
+     "ci": [
+      0.885212318775661,
+      0.9385638468233011
+     ]
+    },
+    "dino_lin_knn": {
+     "auroc": 0.7342310630866624,
+     "ci": [
+      0.6472135930540125,
+      0.8155578025706756
+     ]
+    },
+    "bio_lin_maha++": {
+     "auroc": 0.7299893582187296,
+     "ci": [
+      0.669971100392146,
+      0.7902808608554657
+     ]
+    },
+    "paired_sn_zs_gres_minus_sn_zs_energy": {
+     "delta": 0.06271965728006978,
+     "ci": [
+      0.04639173905361649,
+      0.08069223380251099
+     ],
+     "p": 0.0
+    },
+    "paired_sn_mca_gres_minus_sn_zs_energy": {
+     "delta": 0.06660527177472164,
+     "ci": [
+      0.049720664825714654,
+      0.08493000051931938
+     ],
+     "p": 0.0
+    }
+   },
+   "top1_is_known16": {
+    "n_images": 97,
+    "by_level": {
+     "near": 65,
+     "mid": 21,
+     "far": 11
+    },
+    "sn_zs_energy": {
+     "auroc": 0.8076746849942726,
+     "ci": [
+      0.7715672092939898,
+      0.8421879168110555
+     ]
+    },
+    "sn_zs_msp": {
+     "auroc": 0.7822451317296678,
+     "ci": [
+      0.7404662980430171,
+      0.8214627922759862
+     ]
+    },
+    "sn_zs_gres": {
+     "auroc": 0.8506300114547537,
+     "ci": [
+      0.8246716371423802,
+      0.8756064424094612
+     ]
+    },
+    "sn_mca_gres": {
+     "auroc": 0.8592139175257731,
+     "ci": [
+      0.8332140815259202,
+      0.884328210982361
+     ]
+    },
+    "sn_lin_vim": {
+     "auroc": 0.6958333333333333,
+     "ci": [
+      0.6313564991400112,
+      0.756149019565717
+     ]
+    },
+    "dino_lin_knn": {
+     "auroc": 0.6531214203894617,
+     "ci": [
+      0.5727232047087752,
+      0.7279090196680224
+     ]
+    },
+    "bio_lin_maha++": {
+     "auroc": 0.6800687285223368,
+     "ci": [
+      0.6285967674059831,
+      0.7315652651567692
+     ]
+    },
+    "paired_sn_zs_gres_minus_sn_zs_energy": {
+     "delta": 0.04295532646048106,
+     "ci": [
+      0.022526565522620463,
+      0.06402001967755838
+     ],
+     "p": 0.0
+    },
+    "paired_sn_mca_gres_minus_sn_zs_energy": {
+     "delta": 0.0515392325315005,
+     "ci": [
+      0.03154037085621388,
+      0.07320582367203483
+     ],
+     "p": 0.0
+    }
+   },
+   "identified_species": {
+    "n_images": 670,
+    "by_level": {
+     "near": 453,
+     "mid": 138,
+     "far": 79
+    },
+    "sn_zs_energy": {
+     "auroc": 0.9105545190713102,
+     "ci": [
+      0.8871239357512335,
+      0.9315832511688662
+     ]
+    },
+    "sn_zs_msp": {
+     "auroc": 0.8466759950248756,
+     "ci": [
+      0.8120196409556188,
+      0.8774123440066365
+     ]
+    },
+    "sn_zs_gres": {
+     "auroc": 0.9659411276948591,
+     "ci": [
+      0.9543801292333778,
+      0.9753157952148586
+     ]
+    },
+    "sn_mca_gres": {
+     "auroc": 0.9709722222222221,
+     "ci": [
+      0.9599759255880181,
+      0.9798349112217521
+     ]
+    },
+    "sn_lin_vim": {
+     "auroc": 0.8847574626865672,
+     "ci": [
+      0.8513887568133042,
+      0.913016621013637
+     ]
+    },
+    "dino_lin_knn": {
+     "auroc": 0.7213318822553898,
+     "ci": [
+      0.6510597976091537,
+      0.7881155039253634
+     ]
+    },
+    "bio_lin_maha++": {
+     "auroc": 0.7218314676616915,
+     "ci": [
+      0.6688245104827111,
+      0.7759698108729305
+     ]
+    },
+    "paired_sn_zs_gres_minus_sn_zs_energy": {
+     "delta": 0.05538660862354883,
+     "ci": [
+      0.04163878893315017,
+      0.07063237142107082
+     ],
+     "p": 0.0
+    },
+    "paired_sn_mca_gres_minus_sn_zs_energy": {
+     "delta": 0.06041770315091188,
+     "ci": [
+      0.046465271701430666,
+      0.07592818299457209
+     ],
+     "p": 0.0
+    }
+   },
+   "unidentified_groups": {
+    "n_images": 693,
+    "by_level": {
+     "near": 93,
+     "mid": 300,
+     "far": 300
+    },
+    "sn_zs_energy": {
+     "auroc": 0.9523218294051627,
+     "ci": [
+      0.9405426092191467,
+      0.9626137771276061
+     ]
+    },
+    "sn_zs_msp": {
+     "auroc": 0.9171045775212441,
+     "ci": [
+      0.9014586708033362,
+      0.9307076017094262
+     ]
+    },
+    "sn_zs_gres": {
+     "auroc": 0.9888227513227513,
+     "ci": [
+      0.9841519230703384,
+      0.992565174535132
+     ]
+    },
+    "sn_mca_gres": {
+     "auroc": 0.9906024531024531,
+     "ci": [
+      0.986526795960187,
+      0.993874959033712
+     ]
+    },
+    "sn_lin_vim": {
+     "auroc": 0.9352222623055957,
+     "ci": [
+      0.9202036301789239,
+      0.948563125810449
+     ]
+    },
+    "dino_lin_knn": {
+     "auroc": 0.7278293851210519,
+     "ci": [
+      0.6879672880256802,
+      0.7618311564480966
+     ]
+    },
+    "bio_lin_maha++": {
+     "auroc": 0.8039892977392977,
+     "ci": [
+      0.7746165391066593,
+      0.830388382049696
+     ]
+    },
+    "paired_sn_zs_gres_minus_sn_zs_energy": {
+     "delta": 0.03650092191758858,
+     "ci": [
+      0.02794886805915033,
+      0.04617402488829722
+     ],
+     "p": 0.0
+    },
+    "paired_sn_mca_gres_minus_sn_zs_energy": {
+     "delta": 0.03828062369729035,
+     "ci": [
+      0.029506534162751438,
+      0.0482558161913821
+     ],
+     "p": 0.0
+    }
+   }
+  },
+  "note": "image level; SpeciesNet top-1 over its own 2498 classes, softmax averaged over crops"
+ },
+ "paired": {
+  "families": {
+   "H1_combo_vs_base": [
+    {
+     "comparison": "sn_zs: msp+gres - msp",
+     "level": "all",
+     "a": [
+      "sn_zs",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "msp",
+      "image"
+     ],
+     "delta": 0.08289108991603489,
+     "ci": [
+      0.06916490508108546,
+      0.09950036061476024
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: msp+gres - msp",
+     "level": "near",
+     "a": [
+      "sn_zs",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "msp",
+      "image"
+     ],
+     "delta": 0.11135149572649561,
+     "ci": [
+      0.0863923071848695,
+      0.1420447075521243
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: msp+gres - msp",
+     "level": "mid",
+     "a": [
+      "sn_zs",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "msp",
+      "image"
+     ],
+     "delta": 0.08439402587519018,
+     "ci": [
+      0.0718620649571888,
+      0.09746575192353614
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: msp+gres - msp",
+     "level": "far",
+     "a": [
+      "sn_zs",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "msp",
+      "image"
+     ],
+     "delta": 0.0401531808853709,
+     "ci": [
+      0.030831045448271317,
+      0.0494879033684655
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: energy+gres - energy",
+     "level": "all",
+     "a": [
+      "sn_zs",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "energy",
+      "image"
+     ],
+     "delta": 0.04162998288089992,
+     "ci": [
+      0.03377714865358,
+      0.05016102069793676
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: energy+gres - energy",
+     "level": "near",
+     "a": [
+      "sn_zs",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "energy",
+      "image"
+     ],
+     "delta": 0.054198463573463584,
+     "ci": [
+      0.043584061444669614,
+      0.06477832354576268
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: energy+gres - energy",
+     "level": "mid",
+     "a": [
+      "sn_zs",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "energy",
+      "image"
+     ],
+     "delta": 0.058967529173008515,
+     "ci": [
+      0.0469607997631718,
+      0.07226111960788999
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: energy+gres - energy",
+     "level": "far",
+     "a": [
+      "sn_zs",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "energy",
+      "image"
+     ],
+     "delta": 0.003486880680152571,
+     "ci": [
+      0.000197769212744095,
+      0.006729926654120372
+     ],
+     "p": 0.0355,
+     "p_holm": 0.0355
+    },
+    {
+     "comparison": "sn_zs: knn+gres - knn",
+     "level": "all",
+     "a": [
+      "sn_zs",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "knn",
+      "image"
+     ],
+     "delta": 0.10547378128311735,
+     "ci": [
+      0.08907782866423324,
+      0.12390878572478535
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: knn+gres - knn",
+     "level": "near",
+     "a": [
+      "sn_zs",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "knn",
+      "image"
+     ],
+     "delta": 0.09340532153032144,
+     "ci": [
+      0.07406914372666888,
+      0.11475071216898655
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: knn+gres - knn",
+     "level": "mid",
+     "a": [
+      "sn_zs",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "knn",
+      "image"
+     ],
+     "delta": 0.18133958016235407,
+     "ci": [
+      0.15349744319147363,
+      0.21139531595316707
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: knn+gres - knn",
+     "level": "far",
+     "a": [
+      "sn_zs",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "knn",
+      "image"
+     ],
+     "delta": 0.035183963647024474,
+     "ci": [
+      0.02332436880190996,
+      0.05023590435187138
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: maha+++gres - maha++",
+     "level": "all",
+     "a": [
+      "sn_zs",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.13095805820494,
+     "ci": [
+      0.11198875988367492,
+      0.15121576339906231
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: maha+++gres - maha++",
+     "level": "near",
+     "a": [
+      "sn_zs",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.12166768416768425,
+     "ci": [
+      0.09930040352590914,
+      0.1446245755176651
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: maha+++gres - maha++",
+     "level": "mid",
+     "a": [
+      "sn_zs",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.21611491628614898,
+     "ci": [
+      0.18341375764435985,
+      0.25170637411168845
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: maha+++gres - maha++",
+     "level": "far",
+     "a": [
+      "sn_zs",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.04592861330987985,
+     "ci": [
+      0.029783915728080847,
+      0.06659429626031217
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: vim+gres - vim",
+     "level": "all",
+     "a": [
+      "sn_zs",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "vim",
+      "image"
+     ],
+     "delta": 0.04870995353387153,
+     "ci": [
+      0.03718339083615364,
+      0.06095668909363741
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: vim+gres - vim",
+     "level": "near",
+     "a": [
+      "sn_zs",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "vim",
+      "image"
+     ],
+     "delta": 0.040327380952380865,
+     "ci": [
+      0.028809333207472414,
+      0.05313551251305098
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: vim+gres - vim",
+     "level": "mid",
+     "a": [
+      "sn_zs",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "vim",
+      "image"
+     ],
+     "delta": 0.0886352105530186,
+     "ci": [
+      0.06946966568922068,
+      0.1098494460411329
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: vim+gres - vim",
+     "level": "far",
+     "a": [
+      "sn_zs",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "vim",
+      "image"
+     ],
+     "delta": 0.014645631779536816,
+     "ci": [
+      0.007669632625422288,
+      0.02377320324611046
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: msp+gres - msp",
+     "level": "all",
+     "a": [
+      "sn_mca",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "msp",
+      "image"
+     ],
+     "delta": 0.10083557512024133,
+     "ci": [
+      0.08490440491099309,
+      0.11969698517042059
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: msp+gres - msp",
+     "level": "near",
+     "a": [
+      "sn_mca",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "msp",
+      "image"
+     ],
+     "delta": 0.1363782051282051,
+     "ci": [
+      0.10823525471461742,
+      0.16940485174146366
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: msp+gres - msp",
+     "level": "mid",
+     "a": [
+      "sn_mca",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "msp",
+      "image"
+     ],
+     "delta": 0.10158390410958895,
+     "ci": [
+      0.08760884560602349,
+      0.1162597149502757
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: msp+gres - msp",
+     "level": "far",
+     "a": [
+      "sn_mca",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "msp",
+      "image"
+     ],
+     "delta": 0.048766857226619664,
+     "ci": [
+      0.03847268377359941,
+      0.05990765148807831
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: energy+gres - energy",
+     "level": "all",
+     "a": [
+      "sn_mca",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "energy",
+      "image"
+     ],
+     "delta": 0.04833241623868911,
+     "ci": [
+      0.03942464934156847,
+      0.05785235075767598
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: energy+gres - energy",
+     "level": "near",
+     "a": [
+      "sn_mca",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "energy",
+      "image"
+     ],
+     "delta": 0.06400335775335775,
+     "ci": [
+      0.05100727202156903,
+      0.07713989943714732
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: energy+gres - energy",
+     "level": "mid",
+     "a": [
+      "sn_mca",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "energy",
+      "image"
+     ],
+     "delta": 0.06708047945205498,
+     "ci": [
+      0.05460437691604851,
+      0.08104229647873704
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: energy+gres - energy",
+     "level": "far",
+     "a": [
+      "sn_mca",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "energy",
+      "image"
+     ],
+     "delta": 0.004089709762532867,
+     "ci": [
+      0.0013144982276777767,
+      0.007030032847723587
+     ],
+     "p": 0.002,
+     "p_holm": 0.004
+    },
+    {
+     "comparison": "sn_mca: knn+gres - knn",
+     "level": "all",
+     "a": [
+      "sn_mca",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "knn",
+      "image"
+     ],
+     "delta": 0.10529673106709059,
+     "ci": [
+      0.08902324463916068,
+      0.12394185182617565
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: knn+gres - knn",
+     "level": "near",
+     "a": [
+      "sn_mca",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "knn",
+      "image"
+     ],
+     "delta": 0.09903846153846152,
+     "ci": [
+      0.07838445828703497,
+      0.121300343072524
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: knn+gres - knn",
+     "level": "mid",
+     "a": [
+      "sn_mca",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "knn",
+      "image"
+     ],
+     "delta": 0.1767456240487062,
+     "ci": [
+      0.1496055138142792,
+      0.2070610770433974
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: knn+gres - knn",
+     "level": "far",
+     "a": [
+      "sn_mca",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "knn",
+      "image"
+     ],
+     "delta": 0.03174105834066254,
+     "ci": [
+      0.021139311264566602,
+      0.044573563047298495
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: maha+++gres - maha++",
+     "level": "all",
+     "a": [
+      "sn_mca",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.12994008314991445,
+     "ci": [
+      0.11093051613559142,
+      0.15031308353526163
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: maha+++gres - maha++",
+     "level": "near",
+     "a": [
+      "sn_mca",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.12324226699226681,
+     "ci": [
+      0.10067101976454916,
+      0.14626441163947138
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: maha+++gres - maha++",
+     "level": "mid",
+     "a": [
+      "sn_mca",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.21389840182648412,
+     "ci": [
+      0.1812126828646702,
+      0.24906059768208524
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: maha+++gres - maha++",
+     "level": "far",
+     "a": [
+      "sn_mca",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.042560832600410436,
+     "ci": [
+      0.027677447263399775,
+      0.06154910937836698
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: vim+gres - vim",
+     "level": "all",
+     "a": [
+      "sn_mca",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "vim",
+      "image"
+     ],
+     "delta": 0.052041554577321514,
+     "ci": [
+      0.041015459502819485,
+      0.06387156721616885
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: vim+gres - vim",
+     "level": "near",
+     "a": [
+      "sn_mca",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "vim",
+      "image"
+     ],
+     "delta": 0.04512489824989818,
+     "ci": [
+      0.033801395262808925,
+      0.057991250710076034
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: vim+gres - vim",
+     "level": "mid",
+     "a": [
+      "sn_mca",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "vim",
+      "image"
+     ],
+     "delta": 0.09381659056316594,
+     "ci": [
+      0.07438113805918038,
+      0.11480925730557054
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: vim+gres - vim",
+     "level": "far",
+     "a": [
+      "sn_mca",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "vim",
+      "image"
+     ],
+     "delta": 0.013727645851656423,
+     "ci": [
+      0.007301024208364057,
+      0.022244003489357327
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: msp+gres - msp",
+     "level": "all",
+     "a": [
+      "sn_lin",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.12585340751610008,
+     "ci": [
+      0.10616833469344546,
+      0.14880863924383564
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: msp+gres - msp",
+     "level": "near",
+     "a": [
+      "sn_lin",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.1756868131868129,
+     "ci": [
+      0.1423760603723319,
+      0.21425103975861046
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: msp+gres - msp",
+     "level": "mid",
+     "a": [
+      "sn_lin",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.11871353373921867,
+     "ci": [
+      0.10303693283427617,
+      0.13559325098845018
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: msp+gres - msp",
+     "level": "far",
+     "a": [
+      "sn_lin",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.06231310466138984,
+     "ci": [
+      0.049532561914762435,
+      0.07677451897864762
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: energy+gres - energy",
+     "level": "all",
+     "a": [
+      "sn_lin",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.10965904459117959,
+     "ci": [
+      0.09049909826422221,
+      0.13133914950091413
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: energy+gres - energy",
+     "level": "near",
+     "a": [
+      "sn_lin",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.16055911680911672,
+     "ci": [
+      0.12860908676884436,
+      0.19781852653638451
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: energy+gres - energy",
+     "level": "mid",
+     "a": [
+      "sn_lin",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.1015664637239978,
+     "ci": [
+      0.08578845598991279,
+      0.11874114613261968
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: energy+gres - energy",
+     "level": "far",
+     "a": [
+      "sn_lin",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.04568308413954836,
+     "ci": [
+      0.03536662664724437,
+      0.05785284157030227
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: knn+gres - knn",
+     "level": "all",
+     "a": [
+      "sn_lin",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "knn",
+      "image"
+     ],
+     "delta": 0.10547378128311735,
+     "ci": [
+      0.08907782866423324,
+      0.12390878572478535
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: knn+gres - knn",
+     "level": "near",
+     "a": [
+      "sn_lin",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "knn",
+      "image"
+     ],
+     "delta": 0.09340532153032144,
+     "ci": [
+      0.07406914372666888,
+      0.11475071216898655
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: knn+gres - knn",
+     "level": "mid",
+     "a": [
+      "sn_lin",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "knn",
+      "image"
+     ],
+     "delta": 0.18133958016235407,
+     "ci": [
+      0.15349744319147363,
+      0.21139531595316707
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: knn+gres - knn",
+     "level": "far",
+     "a": [
+      "sn_lin",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "knn",
+      "image"
+     ],
+     "delta": 0.035183963647024474,
+     "ci": [
+      0.02332436880190996,
+      0.05023590435187138
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: maha+++gres - maha++",
+     "level": "all",
+     "a": [
+      "sn_lin",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.13095805820494,
+     "ci": [
+      0.11198875988367492,
+      0.15121576339906231
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: maha+++gres - maha++",
+     "level": "near",
+     "a": [
+      "sn_lin",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.12166768416768425,
+     "ci": [
+      0.09930040352590914,
+      0.1446245755176651
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: maha+++gres - maha++",
+     "level": "mid",
+     "a": [
+      "sn_lin",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.21611491628614898,
+     "ci": [
+      0.18341375764435985,
+      0.25170637411168845
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: maha+++gres - maha++",
+     "level": "far",
+     "a": [
+      "sn_lin",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.04592861330987985,
+     "ci": [
+      0.029783915728080847,
+      0.06659429626031217
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: vim+gres - vim",
+     "level": "all",
+     "a": [
+      "sn_lin",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "vim",
+      "image"
+     ],
+     "delta": 0.05869915219695121,
+     "ci": [
+      0.04752126783354822,
+      0.07079219052225616
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: vim+gres - vim",
+     "level": "near",
+     "a": [
+      "sn_lin",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "vim",
+      "image"
+     ],
+     "delta": 0.06683073870573875,
+     "ci": [
+      0.05084870933422003,
+      0.08377264568101503
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: vim+gres - vim",
+     "level": "mid",
+     "a": [
+      "sn_lin",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "vim",
+      "image"
+     ],
+     "delta": 0.08592402333840699,
+     "ci": [
+      0.06844448419343381,
+      0.10429989983326902
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: vim+gres - vim",
+     "level": "far",
+     "a": [
+      "sn_lin",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "vim",
+      "image"
+     ],
+     "delta": 0.015521474640867727,
+     "ci": [
+      0.008433027345130443,
+      0.02504129345197782
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: msp+gres - msp",
+     "level": "all",
+     "a": [
+      "dino_lin",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.3680061343441754,
+     "ci": [
+      0.33755858508733855,
+      0.3976765864767205
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: msp+gres - msp",
+     "level": "near",
+     "a": [
+      "dino_lin",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.380953652828653,
+     "ci": [
+      0.3394119153331972,
+      0.41443391719146583
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: msp+gres - msp",
+     "level": "mid",
+     "a": [
+      "dino_lin",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.33131817605276515,
+     "ci": [
+      0.30186446828840763,
+      0.3607205531638751
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: msp+gres - msp",
+     "level": "far",
+     "a": [
+      "dino_lin",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.39175278510700673,
+     "ci": [
+      0.33562995041954324,
+      0.43829121535405413
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: energy+gres - energy",
+     "level": "all",
+     "a": [
+      "dino_lin",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.34223934132224665,
+     "ci": [
+      0.31462066563859736,
+      0.3687664216555009
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: energy+gres - energy",
+     "level": "near",
+     "a": [
+      "dino_lin",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.37908526658526676,
+     "ci": [
+      0.3393295556223292,
+      0.4125750175816831
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: energy+gres - energy",
+     "level": "mid",
+     "a": [
+      "dino_lin",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.28931697108066967,
+     "ci": [
+      0.25939017695355704,
+      0.3185518203942988
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: energy+gres - energy",
+     "level": "far",
+     "a": [
+      "dino_lin",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.3503188214599826,
+     "ci": [
+      0.30467922367057365,
+      0.390558201707548
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: knn+gres - knn",
+     "level": "all",
+     "a": [
+      "dino_lin",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "knn",
+      "image"
+     ],
+     "delta": 0.23470413507785115,
+     "ci": [
+      0.20045938255830023,
+      0.27313526186415654
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: knn+gres - knn",
+     "level": "near",
+     "a": [
+      "dino_lin",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "knn",
+      "image"
+     ],
+     "delta": 0.22275641025641013,
+     "ci": [
+      0.1610608478334434,
+      0.2919163032202278
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: knn+gres - knn",
+     "level": "mid",
+     "a": [
+      "dino_lin",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "knn",
+      "image"
+     ],
+     "delta": 0.3792158168442413,
+     "ci": [
+      0.3406303419528311,
+      0.4204660897882869
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: knn+gres - knn",
+     "level": "far",
+     "a": [
+      "dino_lin",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "knn",
+      "image"
+     ],
+     "delta": 0.08490820140721178,
+     "ci": [
+      0.06307822865359108,
+      0.11307655508167581
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: maha+++gres - maha++",
+     "level": "all",
+     "a": [
+      "dino_lin",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.24264439145675387,
+     "ci": [
+      0.21314823175239941,
+      0.27444073816684134
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: maha+++gres - maha++",
+     "level": "near",
+     "a": [
+      "dino_lin",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.22784391534391513,
+     "ci": [
+      0.1863957048296691,
+      0.27233245481474777
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: maha+++gres - maha++",
+     "level": "mid",
+     "a": [
+      "dino_lin",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.37165144596651456,
+     "ci": [
+      0.3314724429736308,
+      0.41229606556097986
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: maha+++gres - maha++",
+     "level": "far",
+     "a": [
+      "dino_lin",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.11487650249193782,
+     "ci": [
+      0.09009878540951734,
+      0.1484501865488782
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: vim+gres - vim",
+     "level": "all",
+     "a": [
+      "dino_lin",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "vim",
+      "image"
+     ],
+     "delta": 0.31440806635689256,
+     "ci": [
+      0.28808887221132684,
+      0.3396857367235901
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: vim+gres - vim",
+     "level": "near",
+     "a": [
+      "dino_lin",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "vim",
+      "image"
+     ],
+     "delta": 0.35942078754578755,
+     "ci": [
+      0.3188332025277704,
+      0.3943705945140635
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: vim+gres - vim",
+     "level": "mid",
+     "a": [
+      "dino_lin",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "vim",
+      "image"
+     ],
+     "delta": 0.2803240740740741,
+     "ci": [
+      0.25209179565071266,
+      0.308623056339646
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: vim+gres - vim",
+     "level": "far",
+     "a": [
+      "dino_lin",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "vim",
+      "image"
+     ],
+     "delta": 0.2889511873350922,
+     "ci": [
+      0.24851374914326801,
+      0.3241236188554344
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: msp+gres - msp",
+     "level": "all",
+     "a": [
+      "bio_lin",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.3213086940572266,
+     "ci": [
+      0.29477139809396397,
+      0.3498069387230185
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: msp+gres - msp",
+     "level": "near",
+     "a": [
+      "bio_lin",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.3907674501424502,
+     "ci": [
+      0.3475249713581545,
+      0.4305759808879797
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: msp+gres - msp",
+     "level": "mid",
+     "a": [
+      "bio_lin",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.2782851344495181,
+     "ci": [
+      0.2512376812801258,
+      0.30564224516434235
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: msp+gres - msp",
+     "level": "far",
+     "a": [
+      "bio_lin",
+      "msp+gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.2709652594547054,
+     "ci": [
+      0.23945578911031093,
+      0.3029247726975907
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: energy+gres - energy",
+     "level": "all",
+     "a": [
+      "bio_lin",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.2870409431808918,
+     "ci": [
+      0.2599010719041855,
+      0.3160075770246715
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: energy+gres - energy",
+     "level": "near",
+     "a": [
+      "bio_lin",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.36071047008546997,
+     "ci": [
+      0.3215897632123752,
+      0.4008925743800551
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: energy+gres - energy",
+     "level": "mid",
+     "a": [
+      "bio_lin",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.25548579401319127,
+     "ci": [
+      0.22687315042161335,
+      0.28531131815169913
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: energy+gres - energy",
+     "level": "far",
+     "a": [
+      "bio_lin",
+      "energy+gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.21737760187628263,
+     "ci": [
+      0.19148597788362398,
+      0.24457408081109774
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: knn+gres - knn",
+     "level": "all",
+     "a": [
+      "bio_lin",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "knn",
+      "image"
+     ],
+     "delta": 0.21082528328034567,
+     "ci": [
+      0.18599289093291976,
+      0.23971026899493633
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: knn+gres - knn",
+     "level": "near",
+     "a": [
+      "bio_lin",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "knn",
+      "image"
+     ],
+     "delta": 0.15584172771672766,
+     "ci": [
+      0.12413599170083225,
+      0.18975407438219763
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: knn+gres - knn",
+     "level": "mid",
+     "a": [
+      "bio_lin",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "knn",
+      "image"
+     ],
+     "delta": 0.38368689751395235,
+     "ci": [
+      0.3399215567656667,
+      0.43098291072957334
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: knn+gres - knn",
+     "level": "far",
+     "a": [
+      "bio_lin",
+      "knn+gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "knn",
+      "image"
+     ],
+     "delta": 0.09026495162708892,
+     "ci": [
+      0.06514696502040153,
+      0.11673557205395353
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: maha+++gres - maha++",
+     "level": "all",
+     "a": [
+      "bio_lin",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.19763287682399966,
+     "ci": [
+      0.17241835803276861,
+      0.22403345860595933
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: maha+++gres - maha++",
+     "level": "near",
+     "a": [
+      "bio_lin",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.2243195461945462,
+     "ci": [
+      0.18967223862925828,
+      0.2583514670500073
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: maha+++gres - maha++",
+     "level": "mid",
+     "a": [
+      "bio_lin",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.2862760020294266,
+     "ci": [
+      0.2519444150222844,
+      0.32252531181445415
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: maha+++gres - maha++",
+     "level": "far",
+     "a": [
+      "bio_lin",
+      "maha+++gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "maha++",
+      "image"
+     ],
+     "delta": 0.0567447229551451,
+     "ci": [
+      0.0434525976825694,
+      0.07157210976418653
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: vim+gres - vim",
+     "level": "all",
+     "a": [
+      "bio_lin",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "vim",
+      "image"
+     ],
+     "delta": 0.25114076383793926,
+     "ci": [
+      0.2229771129218863,
+      0.28163820115962657
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: vim+gres - vim",
+     "level": "near",
+     "a": [
+      "bio_lin",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "vim",
+      "image"
+     ],
+     "delta": 0.3335648148148148,
+     "ci": [
+      0.2929171124080067,
+      0.37589824363302027
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: vim+gres - vim",
+     "level": "mid",
+     "a": [
+      "bio_lin",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "vim",
+      "image"
+     ],
+     "delta": 0.2539288432267883,
+     "ci": [
+      0.22563368996489744,
+      0.2832261678474014
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: vim+gres - vim",
+     "level": "far",
+     "a": [
+      "bio_lin",
+      "vim+gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "vim",
+      "image"
+     ],
+     "delta": 0.1291758282028732,
+     "ci": [
+      0.10852414755539397,
+      0.15082787278439053
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    }
+   ],
+   "H1_gres_vs_combo": [
+    {
+     "comparison": "sn_zs: gres - energy+gres",
+     "level": "all",
+     "a": [
+      "sn_zs",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.004154438738077637,
+     "ci": [
+      0.0025075974236747596,
+      0.006188943783132931
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: gres - energy+gres",
+     "level": "near",
+     "a": [
+      "sn_zs",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.008363858363858445,
+     "ci": [
+      0.005026007230174939,
+      0.012594867262254922
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: gres - energy+gres",
+     "level": "mid",
+     "a": [
+      "sn_zs",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.0032042744799594125,
+     "ci": [
+      0.0013054365841285499,
+      0.005345043989375415
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: gres - energy+gres",
+     "level": "far",
+     "a": [
+      "sn_zs",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "energy+gres",
+      "image"
+     ],
+     "delta": -0.000811712107886442,
+     "ci": [
+      -0.0019232498742411952,
+      -4.615690507344797e-06
+     ],
+     "p": 0.05,
+     "p_holm": 0.25
+    },
+    {
+     "comparison": "sn_mca: gres - energy+gres",
+     "level": "all",
+     "a": [
+      "sn_mca",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.004963520013043232,
+     "ci": [
+      0.00315076529806303,
+      0.007249472977884569
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: gres - energy+gres",
+     "level": "near",
+     "a": [
+      "sn_mca",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.01026785714285705,
+     "ci": [
+      0.006306151025117493,
+      0.015562893775323695
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: gres - energy+gres",
+     "level": "mid",
+     "a": [
+      "sn_mca",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.0029902333840687856,
+     "ci": [
+      0.0013829167200298115,
+      0.0048755333016449135
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: gres - energy+gres",
+     "level": "far",
+     "a": [
+      "sn_mca",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_mca",
+      "energy+gres",
+      "image"
+     ],
+     "delta": -0.0003976106713573513,
+     "ci": [
+      -0.0013024426982961913,
+      0.00027016745512828134
+     ],
+     "p": 0.2545,
+     "p_holm": 0.6705
+    },
+    {
+     "comparison": "sn_lin: gres - energy+gres",
+     "level": "all",
+     "a": [
+      "sn_lin",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.007754035216434141,
+     "ci": [
+      0.005282936344990474,
+      0.010726540142458555
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: gres - energy+gres",
+     "level": "near",
+     "a": [
+      "sn_lin",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.013985551485551584,
+     "ci": [
+      0.009149821873199926,
+      0.020396573091558134
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: gres - energy+gres",
+     "level": "mid",
+     "a": [
+      "sn_lin",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.006730403348554015,
+     "ci": [
+      0.003266747186151556,
+      0.011030446416103243
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: gres - energy+gres",
+     "level": "far",
+     "a": [
+      "sn_lin",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": -4.031075930821526e-05,
+     "ci": [
+      -0.0020581024859759266,
+      0.001602737754396669
+     ],
+     "p": 0.894,
+     "p_holm": 0.894
+    },
+    {
+     "comparison": "dino_lin: gres - energy+gres",
+     "level": "all",
+     "a": [
+      "dino_lin",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.0130930545365614,
+     "ci": [
+      0.009175087665934892,
+      0.01758985967763666
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: gres - energy+gres",
+     "level": "near",
+     "a": [
+      "dino_lin",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.02520985958485944,
+     "ci": [
+      0.017475430783638564,
+      0.034351079302197114
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: gres - energy+gres",
+     "level": "mid",
+     "a": [
+      "dino_lin",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.00739630898021304,
+     "ci": [
+      0.00308565571566177,
+      0.013179067116747897
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: gres - energy+gres",
+     "level": "far",
+     "a": [
+      "dino_lin",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "dino_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.002220756376429045,
+     "ci": [
+      0.00031575417593897873,
+      0.004021816391359515
+     ],
+     "p": 0.016,
+     "p_holm": 0.096
+    },
+    {
+     "comparison": "bio_lin: gres - energy+gres",
+     "level": "all",
+     "a": [
+      "bio_lin",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.015545263715659785,
+     "ci": [
+      0.010669677528020824,
+      0.021509914678190186
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: gres - energy+gres",
+     "level": "near",
+     "a": [
+      "bio_lin",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.03326210826210829,
+     "ci": [
+      0.023150047801268926,
+      0.046592645534743474
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: gres - energy+gres",
+     "level": "mid",
+     "a": [
+      "bio_lin",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.00628329528158289,
+     "ci": [
+      0.0028128702012077066,
+      0.010299468251548996
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: gres - energy+gres",
+     "level": "far",
+     "a": [
+      "bio_lin",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "bio_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.0007255936675460983,
+     "ci": [
+      -0.00014559559107096275,
+      0.0014935205322012147
+     ],
+     "p": 0.1035,
+     "p_holm": 0.414
+    },
+    {
+     "comparison": "sn_zs: gres - energy (best base)",
+     "level": "all",
+     "a": [
+      "sn_zs",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "energy",
+      "image"
+     ],
+     "delta": 0.045784421618977555,
+     "ci": [
+      0.03666854665848504,
+      0.05566450125253816
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: gres - energy (best base)",
+     "level": "near",
+     "a": [
+      "sn_zs",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "energy",
+      "image"
+     ],
+     "delta": 0.06256232193732203,
+     "ci": [
+      0.04984729565727269,
+      0.07593709630450239
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: gres - energy (best base)",
+     "level": "mid",
+     "a": [
+      "sn_zs",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "energy",
+      "image"
+     ],
+     "delta": 0.06217180365296793,
+     "ci": [
+      0.048965673356865656,
+      0.07662316227335648
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: gres - energy (best base)",
+     "level": "far",
+     "a": [
+      "sn_zs",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "energy",
+      "image"
+     ],
+     "delta": 0.002675168572266129,
+     "ci": [
+      -0.0014893591009306289,
+      0.006633922629742245
+     ],
+     "p": 0.2235,
+     "p_holm": 0.6705
+    }
+   ],
+   "H2_sequence_vs_image": [
+    {
+     "comparison": "sn_zs: msp sequence - image",
+     "level": "all",
+     "a": [
+      "sn_zs",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "msp",
+      "image"
+     ],
+     "delta": 0.006677468003586817,
+     "ci": [
+      0.0032693670908762323,
+      0.009669139110528878
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: msp sequence - image",
+     "level": "near",
+     "a": [
+      "sn_zs",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "msp",
+      "image"
+     ],
+     "delta": 0.006730769230769318,
+     "ci": [
+      -0.0003353571100799007,
+      0.013800689982903326
+     ],
+     "p": 0.0575,
+     "p_holm": 0.46
+    },
+    {
+     "comparison": "sn_zs: msp sequence - image",
+     "level": "mid",
+     "a": [
+      "sn_zs",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "msp",
+      "image"
+     ],
+     "delta": 0.004815131912734749,
+     "ci": [
+      0.001084073128618171,
+      0.008447076054397588
+     ],
+     "p": 0.0075,
+     "p_holm": 0.08249999999999999
+    },
+    {
+     "comparison": "sn_zs: msp sequence - image",
+     "level": "far",
+     "a": [
+      "sn_zs",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "msp",
+      "image"
+     ],
+     "delta": 0.008752931691585975,
+     "ci": [
+      0.005188017952037133,
+      0.012178588351231888
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: energy sequence - image",
+     "level": "all",
+     "a": [
+      "sn_zs",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "energy",
+      "image"
+     ],
+     "delta": 0.010054923779245106,
+     "ci": [
+      0.007330157209550173,
+      0.01308093882323432
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: energy sequence - image",
+     "level": "near",
+     "a": [
+      "sn_zs",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "energy",
+      "image"
+     ],
+     "delta": 0.013139753764753848,
+     "ci": [
+      0.00962106382206394,
+      0.017044886580912185
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: energy sequence - image",
+     "level": "mid",
+     "a": [
+      "sn_zs",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "energy",
+      "image"
+     ],
+     "delta": 0.01161529680365292,
+     "ci": [
+      0.007873375369838096,
+      0.015885606216581364
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: energy sequence - image",
+     "level": "far",
+     "a": [
+      "sn_zs",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "energy",
+      "image"
+     ],
+     "delta": 0.0038075344473761374,
+     "ci": [
+      0.0015275646618498535,
+      0.006217585338003873
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: energy+gres sequence - image",
+     "level": "all",
+     "a": [
+      "sn_zs",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.005721651585554821,
+     "ci": [
+      0.004037656847252202,
+      0.007724574134189735
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: energy+gres sequence - image",
+     "level": "near",
+     "a": [
+      "sn_zs",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.009415700040700137,
+     "ci": [
+      0.006086277877037497,
+      0.013639849899038305
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: energy+gres sequence - image",
+     "level": "mid",
+     "a": [
+      "sn_zs",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.003602232369355751,
+     "ci": [
+      0.0022639784955794467,
+      0.005170742842552179
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: energy+gres sequence - image",
+     "level": "far",
+     "a": [
+      "sn_zs",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.0028492377601877505,
+     "ci": [
+      0.0007812558613471216,
+      0.00493472373223697
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: gres sequence - image",
+     "level": "all",
+     "a": [
+      "sn_zs",
+      "gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "gres",
+      "image"
+     ],
+     "delta": 0.004341933643107754,
+     "ci": [
+      0.002936731802303866,
+      0.005939880490584035
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: gres sequence - image",
+     "level": "near",
+     "a": [
+      "sn_zs",
+      "gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "gres",
+      "image"
+     ],
+     "delta": 0.006842694342694355,
+     "ci": [
+      0.004416673319639047,
+      0.009752898192745574
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: gres sequence - image",
+     "level": "mid",
+     "a": [
+      "sn_zs",
+      "gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "gres",
+      "image"
+     ],
+     "delta": 0.0028507102993405864,
+     "ci": [
+      0.0014941543742910818,
+      0.004347152833237627
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_zs: gres sequence - image",
+     "level": "far",
+     "a": [
+      "sn_zs",
+      "gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "gres",
+      "image"
+     ],
+     "delta": 0.0024626209322781145,
+     "ci": [
+      0.0004436413556759306,
+      0.004450989951042265
+     ],
+     "p": 0.006,
+     "p_holm": 0.078
+    },
+    {
+     "comparison": "sn_mca: msp sequence - image",
+     "level": "all",
+     "a": [
+      "sn_mca",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "sn_mca",
+      "msp",
+      "image"
+     ],
+     "delta": 0.005751202412977774,
+     "ci": [
+      0.001879511537303752,
+      0.009266324359124606
+     ],
+     "p": 0.002,
+     "p_holm": 0.03
+    },
+    {
+     "comparison": "sn_mca: msp sequence - image",
+     "level": "near",
+     "a": [
+      "sn_mca",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "sn_mca",
+      "msp",
+      "image"
+     ],
+     "delta": 0.007795329670329587,
+     "ci": [
+      -0.00027005803111370677,
+      0.016154811636753
+     ],
+     "p": 0.061,
+     "p_holm": 0.46
+    },
+    {
+     "comparison": "sn_mca: msp sequence - image",
+     "level": "mid",
+     "a": [
+      "sn_mca",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "sn_mca",
+      "msp",
+      "image"
+     ],
+     "delta": 0.0017694063926939618,
+     "ci": [
+      -0.0021232871770977433,
+      0.005674765839239444
+     ],
+     "p": 0.376,
+     "p_holm": 1.0
+    },
+    {
+     "comparison": "sn_mca: msp sequence - image",
+     "level": "far",
+     "a": [
+      "sn_mca",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "sn_mca",
+      "msp",
+      "image"
+     ],
+     "delta": 0.0074080181764878406,
+     "ci": [
+      0.004105850286056217,
+      0.010484932785967302
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: energy sequence - image",
+     "level": "all",
+     "a": [
+      "sn_mca",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "sn_mca",
+      "energy",
+      "image"
+     ],
+     "delta": 0.008991093992011034,
+     "ci": [
+      0.006543079292230791,
+      0.011699965246264125
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: energy sequence - image",
+     "level": "near",
+     "a": [
+      "sn_mca",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "sn_mca",
+      "energy",
+      "image"
+     ],
+     "delta": 0.011998880748880558,
+     "ci": [
+      0.008822502768070468,
+      0.015506644640266761
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: energy sequence - image",
+     "level": "mid",
+     "a": [
+      "sn_mca",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "sn_mca",
+      "energy",
+      "image"
+     ],
+     "delta": 0.010581557584982249,
+     "ci": [
+      0.006920849194637371,
+      0.01464186424960459
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: energy sequence - image",
+     "level": "far",
+     "a": [
+      "sn_mca",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "sn_mca",
+      "energy",
+      "image"
+     ],
+     "delta": 0.0028199208443271395,
+     "ci": [
+      0.0012232928487448751,
+      0.00441880931631989
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: energy+gres sequence - image",
+     "level": "all",
+     "a": [
+      "sn_mca",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_mca",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.005299278552213238,
+     "ci": [
+      0.003522172173364632,
+      0.007491403273694057
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: energy+gres sequence - image",
+     "level": "near",
+     "a": [
+      "sn_mca",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_mca",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.009372456247455974,
+     "ci": [
+      0.00564901817170464,
+      0.014171578570319338
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: energy+gres sequence - image",
+     "level": "mid",
+     "a": [
+      "sn_mca",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_mca",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.002669964485032761,
+     "ci": [
+      0.001624937644442398,
+      0.0038959415514410625
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: energy+gres sequence - image",
+     "level": "far",
+     "a": [
+      "sn_mca",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_mca",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.002469950161243073,
+     "ci": [
+      0.0006332790743373617,
+      0.0045261601499990145
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: gres sequence - image",
+     "level": "all",
+     "a": [
+      "sn_mca",
+      "gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_mca",
+      "gres",
+      "image"
+     ],
+     "delta": 0.0039012187168826484,
+     "ci": [
+      0.0024877094785348804,
+      0.005512025138161353
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: gres sequence - image",
+     "level": "near",
+     "a": [
+      "sn_mca",
+      "gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_mca",
+      "gres",
+      "image"
+     ],
+     "delta": 0.006447140822140818,
+     "ci": [
+      0.003870185483212324,
+      0.009613996313503716
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: gres sequence - image",
+     "level": "mid",
+     "a": [
+      "sn_mca",
+      "gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_mca",
+      "gres",
+      "image"
+     ],
+     "delta": 0.0023164003044139347,
+     "ci": [
+      0.0011005894799722248,
+      0.003741529742889432
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_mca: gres sequence - image",
+     "level": "far",
+     "a": [
+      "sn_mca",
+      "gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_mca",
+      "gres",
+      "image"
+     ],
+     "delta": 0.0020650102609207632,
+     "ci": [
+      0.00026566235439839106,
+      0.003975286117152411
+     ],
+     "p": 0.012,
+     "p_holm": 0.12
+    },
+    {
+     "comparison": "sn_lin: msp sequence - image",
+     "level": "all",
+     "a": [
+      "sn_lin",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "sn_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.0033000122279285282,
+     "ci": [
+      -0.0010649754256890436,
+      0.007447961148618998
+     ],
+     "p": 0.138,
+     "p_holm": 0.8280000000000001
+    },
+    {
+     "comparison": "sn_lin: msp sequence - image",
+     "level": "near",
+     "a": [
+      "sn_lin",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "sn_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.004580026455026198,
+     "ci": [
+      -0.004152566184374912,
+      0.013860091806711928
+     ],
+     "p": 0.293,
+     "p_holm": 1.0
+    },
+    {
+     "comparison": "sn_lin: msp sequence - image",
+     "level": "mid",
+     "a": [
+      "sn_lin",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "sn_lin",
+      "msp",
+      "image"
+     ],
+     "delta": -0.00034246575342478103,
+     "ci": [
+      -0.0056632495131336055,
+      0.004661452595510182
+     ],
+     "p": 0.903,
+     "p_holm": 1.0
+    },
+    {
+     "comparison": "sn_lin: msp sequence - image",
+     "level": "far",
+     "a": [
+      "sn_lin",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "sn_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.005665493990032355,
+     "ci": [
+      0.002215865139372941,
+      0.008438158889256073
+     ],
+     "p": 0.0005,
+     "p_holm": 0.008
+    },
+    {
+     "comparison": "sn_lin: energy sequence - image",
+     "level": "all",
+     "a": [
+      "sn_lin",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "sn_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.014580276351186083,
+     "ci": [
+      0.010996485835066374,
+      0.0185566402050243
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: energy sequence - image",
+     "level": "near",
+     "a": [
+      "sn_lin",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "sn_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.016556013431013428,
+     "ci": [
+      0.012637471980584552,
+      0.021118054579575576
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: energy sequence - image",
+     "level": "mid",
+     "a": [
+      "sn_lin",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "sn_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.015533041603247089,
+     "ci": [
+      0.01049799507177621,
+      0.021035339696187417
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: energy sequence - image",
+     "level": "far",
+     "a": [
+      "sn_lin",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "sn_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.01063287892113729,
+     "ci": [
+      0.006633906103365794,
+      0.014955315440214324
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: energy+gres sequence - image",
+     "level": "all",
+     "a": [
+      "sn_lin",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.006652502649384662,
+     "ci": [
+      0.004880319466693597,
+      0.008709905636757245
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: energy+gres sequence - image",
+     "level": "near",
+     "a": [
+      "sn_lin",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.010641788766788784,
+     "ci": [
+      0.0071367974104255966,
+      0.015159551164141648
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: energy+gres sequence - image",
+     "level": "mid",
+     "a": [
+      "sn_lin",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.004412417554540804,
+     "ci": [
+      0.0027821823999755802,
+      0.006274074082322121
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "sn_lin: energy+gres sequence - image",
+     "level": "far",
+     "a": [
+      "sn_lin",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.0034942099091175294,
+     "ci": [
+      0.0009153362642273843,
+      0.006192903279144682
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: msp sequence - image",
+     "level": "all",
+     "a": [
+      "dino_lin",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "dino_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.00727256052824643,
+     "ci": [
+      0.00397789387837903,
+      0.010443483048970723
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: msp sequence - image",
+     "level": "near",
+     "a": [
+      "dino_lin",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "dino_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.009418243793243741,
+     "ci": [
+      0.004046111886661955,
+      0.015776027376348853
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: msp sequence - image",
+     "level": "mid",
+     "a": [
+      "dino_lin",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "dino_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.005322488584474927,
+     "ci": [
+      0.0014342262875142397,
+      0.009305456606726426
+     ],
+     "p": 0.006,
+     "p_holm": 0.078
+    },
+    {
+     "comparison": "dino_lin: msp sequence - image",
+     "level": "far",
+     "a": [
+      "dino_lin",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "dino_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.006435063031369093,
+     "ci": [
+      0.0011238998772177238,
+      0.010882126249473073
+     ],
+     "p": 0.0165,
+     "p_holm": 0.14850000000000002
+    },
+    {
+     "comparison": "dino_lin: energy sequence - image",
+     "level": "all",
+     "a": [
+      "dino_lin",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "dino_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.006658107116654488,
+     "ci": [
+      0.002834325288802661,
+      0.010760664377393743
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: energy sequence - image",
+     "level": "near",
+     "a": [
+      "dino_lin",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "dino_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.0018327737077736828,
+     "ci": [
+      -0.0031322571918584977,
+      0.007011687920031332
+     ],
+     "p": 0.4525,
+     "p_holm": 1.0
+    },
+    {
+     "comparison": "dino_lin: energy sequence - image",
+     "level": "mid",
+     "a": [
+      "dino_lin",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "dino_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.011360032978183554,
+     "ci": [
+      0.007472771195672181,
+      0.015444104126247976
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: energy sequence - image",
+     "level": "far",
+     "a": [
+      "dino_lin",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "dino_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.008175754910583533,
+     "ci": [
+      0.004145163884150019,
+      0.012751805657960144
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: energy+gres sequence - image",
+     "level": "all",
+     "a": [
+      "dino_lin",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "dino_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.008806146572104101,
+     "ci": [
+      0.006311781579483422,
+      0.011808260605056263
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: energy+gres sequence - image",
+     "level": "near",
+     "a": [
+      "dino_lin",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "dino_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.014748677248677233,
+     "ci": [
+      0.009652452647762816,
+      0.021271780527274603
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: energy+gres sequence - image",
+     "level": "mid",
+     "a": [
+      "dino_lin",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "dino_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.005703006088280227,
+     "ci": [
+      0.0029730533443114078,
+      0.008855901163933538
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "dino_lin: energy+gres sequence - image",
+     "level": "far",
+     "a": [
+      "dino_lin",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "dino_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.0038313544415127243,
+     "ci": [
+      0.001011747962956236,
+      0.006830455259782683
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: msp sequence - image",
+     "level": "all",
+     "a": [
+      "bio_lin",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "bio_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.008897856036520602,
+     "ci": [
+      0.006077801546974027,
+      0.012060821400986067
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: msp sequence - image",
+     "level": "near",
+     "a": [
+      "bio_lin",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "bio_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.009336843711843734,
+     "ci": [
+      0.002726985823795404,
+      0.01610344021660609
+     ],
+     "p": 0.0055,
+     "p_holm": 0.077
+    },
+    {
+     "comparison": "bio_lin: msp sequence - image",
+     "level": "mid",
+     "a": [
+      "bio_lin",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "bio_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.007887810755961344,
+     "ci": [
+      0.004913766114125834,
+      0.011323860577100853
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: msp sequence - image",
+     "level": "far",
+     "a": [
+      "bio_lin",
+      "msp",
+      "sequence"
+     ],
+     "b": [
+      "bio_lin",
+      "msp",
+      "image"
+     ],
+     "delta": 0.009432717678100278,
+     "ci": [
+      0.005096597945025469,
+      0.014270689417525063
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: energy sequence - image",
+     "level": "all",
+     "a": [
+      "bio_lin",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "bio_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.010543021928751894,
+     "ci": [
+      0.00628063649624461,
+      0.015183061177872942
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: energy sequence - image",
+     "level": "near",
+     "a": [
+      "bio_lin",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "bio_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.0032076719576719093,
+     "ci": [
+      -0.0016901245745227693,
+      0.0082630083674652
+     ],
+     "p": 0.1995,
+     "p_holm": 0.9975
+    },
+    {
+     "comparison": "bio_lin: energy sequence - image",
+     "level": "mid",
+     "a": [
+      "bio_lin",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "bio_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.0127314814814814,
+     "ci": [
+      0.008116891691876859,
+      0.017805842160487254
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: energy sequence - image",
+     "level": "far",
+     "a": [
+      "bio_lin",
+      "energy",
+      "sequence"
+     ],
+     "b": [
+      "bio_lin",
+      "energy",
+      "image"
+     ],
+     "delta": 0.018581427733802336,
+     "ci": [
+      0.012346445720453344,
+      0.024957112603761506
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: energy+gres sequence - image",
+     "level": "all",
+     "a": [
+      "bio_lin",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "bio_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.008642088530203096,
+     "ci": [
+      0.006010268143343922,
+      0.011686251815867776
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: energy+gres sequence - image",
+     "level": "near",
+     "a": [
+      "bio_lin",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "bio_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.015352818477818442,
+     "ci": [
+      0.010041055705353246,
+      0.021757216189758066
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: energy+gres sequence - image",
+     "level": "mid",
+     "a": [
+      "bio_lin",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "bio_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.004957825976661501,
+     "ci": [
+      0.002737836494239307,
+      0.007359686438955575
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "bio_lin: energy+gres sequence - image",
+     "level": "far",
+     "a": [
+      "bio_lin",
+      "energy+gres",
+      "sequence"
+     ],
+     "b": [
+      "bio_lin",
+      "energy+gres",
+      "image"
+     ],
+     "delta": 0.00323218997361463,
+     "ci": [
+      0.001008463320203537,
+      0.005508482803922801
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    }
+   ],
+   "MCA_gres": [
+    {
+     "comparison": "gres: MCA - zero-shot (image)",
+     "level": "all",
+     "a": [
+      "sn_mca",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "gres",
+      "image"
+     ],
+     "delta": 0.003377965272683081,
+     "ci": [
+      0.0020839967582546525,
+      0.004730114020242489
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "gres: MCA - zero-shot (sequence)",
+     "level": "all",
+     "a": [
+      "sn_mca",
+      "gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "gres",
+      "sequence"
+     ],
+     "delta": 0.0029372503464579758,
+     "ci": [
+      0.0017103666746831254,
+      0.004238353498102038
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "gres: MCA - zero-shot (image)",
+     "level": "near",
+     "a": [
+      "sn_mca",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "gres",
+      "image"
+     ],
+     "delta": 0.004427401302401268,
+     "ci": [
+      0.002287211906475195,
+      0.006582884479303758
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "gres: MCA - zero-shot (sequence)",
+     "level": "near",
+     "a": [
+      "sn_mca",
+      "gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "gres",
+      "sequence"
+     ],
+     "delta": 0.0040318477818477305,
+     "ci": [
+      0.0021234236265518154,
+      0.006217086875907202
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "gres: MCA - zero-shot (image)",
+     "level": "mid",
+     "a": [
+      "sn_mca",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "gres",
+      "image"
+     ],
+     "delta": 0.003570522577371893,
+     "ci": [
+      0.002133192087030819,
+      0.005120789878690441
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "gres: MCA - zero-shot (sequence)",
+     "level": "mid",
+     "a": [
+      "sn_mca",
+      "gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "gres",
+      "sequence"
+     ],
+     "delta": 0.0030362125824452413,
+     "ci": [
+      0.0016108467317635267,
+      0.0046015290991200065
+     ],
+     "p": 0.0,
+     "p_holm": 0.0
+    },
+    {
+     "comparison": "gres: MCA - zero-shot (image)",
+     "level": "far",
+     "a": [
+      "sn_mca",
+      "gres",
+      "image"
+     ],
+     "b": [
+      "sn_zs",
+      "gres",
+      "image"
+     ],
+     "delta": 0.001643579595426603,
+     "ci": [
+      0.0005978131197003551,
+      0.002943368265313179
+     ],
+     "p": 0.002,
+     "p_holm": 0.004
+    },
+    {
+     "comparison": "gres: MCA - zero-shot (sequence)",
+     "level": "far",
+     "a": [
+      "sn_mca",
+      "gres",
+      "sequence"
+     ],
+     "b": [
+      "sn_zs",
+      "gres",
+      "sequence"
+     ],
+     "delta": 0.0012459689240692517,
+     "ci": [
+      0.00015638389874163828,
+      0.002443112377308293
+     ],
+     "p": 0.027,
+     "p_holm": 0.027
+    }
+   ]
+  },
+  "note": "delta = difference of the point AUROCs; CI = paired bootstrap percentiles; two-sided bootstrap p (resolution 1/boot), Holm within family"
+ }
+}

@@ -1,0 +1,126 @@
+{
+  "review_date": "2026-10-14",
+  "commit": "d2b5c0ab0a88a6ebf9f17fe91d764a5e09348365",
+  "run": "v1_run03",
+  "train": {
+    "target_images": 4000,
+    "parent_images_with_crops": 3991,
+    "crop_rows": 4471,
+    "duplicate_crop_ids": 0,
+    "outside_target_ids": [],
+    "annotation_mapping_mismatches": [],
+    "run_meta_matches_source": true,
+    "error_reasons": {
+      "download_failed": 9
+    },
+    "unresolved_parent_ids": [
+      "c7f12564-8c29-11eb-a284-000d3a74c7de",
+      "c8280758-8c29-11eb-8a56-000d3a74c7de",
+      "c82cc97e-8c29-11eb-a8e4-000d3a74c7de",
+      "c889c180-8c29-11eb-bafe-000d3a74c7de",
+      "c88c2405-8c29-11eb-b6ae-000d3a74c7de",
+      "c8f503dc-8c29-11eb-b4d7-000d3a74c7de",
+      "c8f50491-8c29-11eb-959e-000d3a74c7de",
+      "c8fc2ac8-8c29-11eb-a714-000d3a74c7de",
+      "c98d9984-8c29-11eb-90d0-000d3a74c7de"
+    ],
+    "unresolved_count": 9,
+    "crop_class_counts": {
+      "annamite_striped_rabbit": 167,
+      "chinese_serow": 52,
+      "common_palm_civet": 357,
+      "eurasian_wild_pig": 1786,
+      "large_antlered_muntjac": 1120,
+      "masked_palm_civet": 207,
+      "sambar": 397,
+      "silver_pheasant": 385
+    },
+    "crop_jpegs_present_in_checkout": 0
+  },
+  "val": {
+    "target_images": 1000,
+    "parent_images_with_crops": 1000,
+    "crop_rows": 1131,
+    "duplicate_crop_ids": 0,
+    "outside_target_ids": [],
+    "annotation_mapping_mismatches": [],
+    "run_meta_matches_source": true,
+    "error_reasons": {
+      "invalid_box_geometry": 1
+    },
+    "unresolved_parent_ids": [],
+    "unresolved_count": 0,
+    "crop_class_counts": {
+      "annamite_striped_rabbit": 20,
+      "chinese_serow": 48,
+      "common_palm_civet": 114,
+      "eurasian_wild_pig": 416,
+      "large_antlered_muntjac": 186,
+      "masked_palm_civet": 81,
+      "sambar": 142,
+      "silver_pheasant": 124
+    },
+    "crop_jpegs_present_in_checkout": 0
+  },
+  "train_val_parent_overlap": 0,
+  "run02_missing_train_metadata_restored_and_hash_valid": true,
+  "real_train_spot_check": [
+    {
+      "label": "annamite_striped_rabbit",
+      "image_id": "c820d26d-8c29-11eb-b63e-000d3a74c7de",
+      "crop_count": 1,
+      "errors": [],
+      "matching_committed_crop_hashes": 1
+    },
+    {
+      "label": "chinese_serow",
+      "image_id": "c82f2637-8c29-11eb-a144-000d3a74c7de",
+      "crop_count": 1,
+      "errors": [],
+      "matching_committed_crop_hashes": 1
+    },
+    {
+      "label": "common_palm_civet",
+      "image_id": "c7a284b5-8c29-11eb-beac-000d3a74c7de",
+      "crop_count": 1,
+      "errors": [],
+      "matching_committed_crop_hashes": 1
+    },
+    {
+      "label": "eurasian_wild_pig",
+      "image_id": "c7eec2de-8c29-11eb-b3b8-000d3a74c7de",
+      "crop_count": 1,
+      "errors": [],
+      "matching_committed_crop_hashes": 1
+    },
+    {
+      "label": "large_antlered_muntjac",
+      "image_id": "c7ff729e-8c29-11eb-abf8-000d3a74c7de",
+      "crop_count": 1,
+      "errors": [],
+      "matching_committed_crop_hashes": 1
+    },
+    {
+      "label": "masked_palm_civet",
+      "image_id": "c7e79972-8c29-11eb-8c9f-000d3a74c7de",
+      "crop_count": 1,
+      "errors": [],
+      "matching_committed_crop_hashes": 1
+    },
+    {
+      "label": "sambar",
+      "image_id": "c7e5376a-8c29-11eb-a691-000d3a74c7de",
+      "crop_count": 1,
+      "errors": [],
+      "matching_committed_crop_hashes": 1
+    },
+    {
+      "label": "silver_pheasant",
+      "image_id": "c7d949c2-8c29-11eb-b04d-000d3a74c7de",
+      "crop_count": 1,
+      "errors": [],
+      "matching_committed_crop_hashes": 1
+    }
+  ],
+  "spot_check_scope": "One locally available train image per class, original source SHA verified against TV1 v2; recropped temporarily and compared with run03 hashes. No HTTP or validation/test image inference."
+}

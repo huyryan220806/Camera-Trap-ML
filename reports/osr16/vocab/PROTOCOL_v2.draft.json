@@ -1,0 +1,153 @@
+{
+ "status": "DRAFT (not locked; reviewer must inspect and lock as PROTOCOL_v2.json before running --split test)",
+ "purpose": "SWG-16 open-set BioCLIP 2.5 vocabulary residual (bgres) evaluation on test + osr pool",
+ "binding": {
+  "script": "68d7a7e5d70a3c53ec85bdf53ec0044a03b47deec274813e8b85a972937db628",
+  "eval_script": "ac842dd127b6660d08a9c6578c1261225a6125f546ceca1fec88cad2a7164aa2",
+  "analysis_script": "018fc0094408ea05631615d9ea2c15c3e197b052630904b4b9037713fadf730e",
+  "rows": "43b97afa64b146deae70611a9bb46b48d7da0811e8046c4023394f407382929d",
+  "features": {
+   "speciesnet": "c3dfa3f9719fae02400a30dc7030332f928e8963fb8b6c0b691c5ec76d5029dc",
+   "dinov3": "df989db0f81eaf729bfc4f9cd4175532348f38c4515fd0ebea3632d777463568",
+   "bioclip": "540135badbddc19eb78de0122ba7ba4b0f069e528e355ec3c55c14b650f1d4ea"
+  },
+  "speciesnet_labels": "e0c41415d9b29dfd6d2e2494205d1197d28595cc6f69cb129495f9827155547e",
+  "bioclip_weights": "ac2e37c2f89ef8e6b889176a9a3f418970ad9db15a218bd29e3321e95c46ae97",
+  "bioclip_config": "4c131846348300c77b5bee06690b0e94ee85ca9ce9a30a853b36084d00dcd25c",
+  "bioclip_text_npz": "4f07bba513533544464ac22c139927079bd05919567e2619dced53f92067d9b9",
+  "bioclip_text_json": "455cf5ac3aa72ab68d40dbe09d6ab8f1997ef892cd6088b6e02379ada041fb8e",
+  "osr_manifest": "761cb0da00c353ee7f2ea74bafb6404c2c7ba08a50c510309a4b680fb87f1c6e",
+  "known_manifest": "b87965a82b924d5058c66eb549264cf4ed7ee99e48bbd1cdaa9f8c5a2983604d"
+ },
+ "boot": 4000,
+ "seed": 43,
+ "random_seeds": [
+  43,
+  44,
+  45,
+  46,
+  47
+ ],
+ "prompt_template": "a photo of Animalia <Phylum> <Class> <Order> <Family> <Genus> <species> with common name <common>.",
+ "phylum_map": {
+  "mammalia": "Chordata",
+  "aves": "Chordata",
+  "reptilia": "Chordata",
+  "amphibia": "Chordata",
+  "arachnida": "Arthropoda",
+  "insecta": "Arthropoda",
+  "diplopoda": "Arthropoda",
+  "malacostraca": "Arthropoda",
+  "gastropoda": "Mollusca"
+ },
+ "vocab_size": 2495,
+ "n_dropped_rows": 3,
+ "dropped_rows": [
+  {
+   "sn_index": 916,
+   "uuid": "990ae9dd-7a59-4344-afcb-1b7b21368000",
+   "common": "human",
+   "raw": "990ae9dd-7a59-4344-afcb-1b7b21368000;mammalia;primates;hominidae;homo;sapiens;human",
+   "reason": "human"
+  },
+  {
+   "sn_index": 1683,
+   "uuid": "e2895ed5-780b-48f6-8a11-9e27cb594511",
+   "common": "vehicle",
+   "raw": "e2895ed5-780b-48f6-8a11-9e27cb594511;;;;;;vehicle",
+   "reason": "non-animal / empty taxonomy (vehicle)"
+  },
+  {
+   "sn_index": 2246,
+   "uuid": "f1856211-cfb7-4a5b-9158-c0f72fd09ee6",
+   "common": "blank",
+   "raw": "f1856211-cfb7-4a5b-9158-c0f72fd09ee6;;;;;;blank",
+   "reason": "non-animal / empty taxonomy (blank)"
+  }
+ ],
+ "logit_scale": 98.86447768050158,
+ "logit_scale_log": 4.59375,
+ "image_embedding": "outputs/swg16_v1_1/features/bioclip.npz['crop'] (L2-normalised)",
+ "bio_lin_embedding": "outputs/swg16_v1_1/features/bioclip.npz['features'] (identical to osr16_eval.py)",
+ "removal_set_sizes": {
+  "full": 0,
+  "R_species": 1425,
+  "R_genus": 1463,
+  "R_family": 1758,
+  "R_random": 1463
+ },
+ "val_choices": {
+  "bio_lin": {
+   "C": 0.001,
+   "T": 0.6563193586341403
+  },
+  "bio_zs": {
+   "T": 3.5459579173558358
+  }
+ },
+ "val_zscore_stats": {
+  "bgres": {
+   "mean": -4.8923875028640476,
+   "std": 3.2958986950727724
+  },
+  "bio_lin:energy": {
+   "mean": 7.535502987773166,
+   "std": 2.8632289690294743
+  },
+  "bio_lin:msp": {
+   "mean": 0.7490622407230696,
+   "std": 0.26969500339474706
+  },
+  "bio_lin:knn": {
+   "mean": 0.80626575212978,
+   "std": 0.04947010948694564
+  },
+  "bio_lin:maha++": {
+   "mean": -1013.0495293289086,
+   "std": 441.20533556588225
+  },
+  "bio_lin:vim": {
+   "mean": 0.33064702899043724,
+   "std": 1.8306020330131136
+  }
+ },
+ "scores_to_report": {
+  "bio_zs": [
+   "msp",
+   "maxlogit",
+   "energy",
+   "negent",
+   "bgres",
+   "bgres_R_species",
+   "bgres_R_genus",
+   "bgres_R_family",
+   "bgres_R_random (5 seeds, mean & range)"
+  ],
+  "bio_lin": [
+   "msp",
+   "maxlogit",
+   "energy",
+   "negent",
+   "maha++",
+   "knn",
+   "nnguide",
+   "vim",
+   "bgres",
+   "energy+bgres",
+   "msp+bgres",
+   "knn+bgres",
+   "maha+++bgres",
+   "vim+bgres"
+  ]
+ },
+ "aggregation": [
+  "image (mean over own-label crops)",
+  "sequence (mean over images sharing seq_id in pooled test+osr)"
+ ],
+ "primary": "AUROC known-test vs unknown, all and per level near/mid/far, with 4000-draw paired location bootstrap 95% CI",
+ "hypotheses": {
+  "V1": "bgres beats BioCLIP's best base score (maha++) on all levels.",
+  "V2": "gres / bgres keep AUROC above the best non-vocabulary score after removing R_species."
+ },
+ "selection_rule": "Nothing chosen on unknown images; prompt template fixed before viewing any numbers; bio_lin C/T and combo z-score mean/std fitted on val known crops only."
+}

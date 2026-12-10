@@ -1,0 +1,35 @@
+{
+  "review_date": "2026-10-14",
+  "branch": "feat/crop-classifier",
+  "commit": "2c3c9928edb8f913f24df657464f47d480e3ae95",
+  "baseline": "d2b5c0ab0a88a6ebf9f17fe91d764a5e09348365",
+  "main_commit": "4e7ad47f75b2e1dd1e7e42c624347627fb2f3d5c",
+  "changed_files": ["data/crops/v1_run03/crop_manifest_train.jsonl"],
+  "added_lines": 9,
+  "unit_suite": {
+    "command": "python -X utf8 -m unittest discover -s tests -v",
+    "tests_run": 67,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 7.878,
+    "exit_code": 0
+  },
+  "independent_regression_tests_passed": 8,
+  "new_crops_recreated_and_verified": 9,
+  "merge_tree_check": {
+    "command": "git merge-tree --write-tree origin/main origin/feat/crop-classifier",
+    "exit_code": 0,
+    "conflicts": [],
+    "result_tree": "a1f229071321c01f8c2eb34d1faaf8942ef94f9f"
+  },
+  "remote_refs_rechecked": true,
+  "tv3_worktree_clean": true,
+  "member_code_modified": false,
+  "merged": false,
+  "pushed": false,
+  "limitations": [
+    "Full JPEG crop handoff not present in Git checkout; only nine new crops recreated in this round.",
+    "No training or post-merge integration tests performed."
+  ]
+}

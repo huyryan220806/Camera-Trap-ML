@@ -1,0 +1,6 @@
+# Install torch==2.6.0 and torchvision==0.21.0 from the official cu124 index first.
+# Tested local scientific packages; runtime differences from R6 are logged.
+numpy==2.5.3
+Pillow==12.2.0
+scikit-learn==1.7.2
+matplotlib==3.11.2
